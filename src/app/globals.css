@@ -1,26 +1,215 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --font-display: "Newsreader", "Noto Sans JP", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans JP", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-jp: "Noto Sans JP", "Plus Jakarta Sans", sans-serif;
+
+  --color-clover-deep: #1B5C20;
+  --color-clover-mid: #24782B;
+  --color-clover: #2A8A24;
+  --color-clover-bright: #C6F3BF;
+  --color-clover-tint: #EAF4E8;
+  --color-washi: #F7F6F0;
+  --color-washi-warm: #EFECE2;
+  --color-sumi: #141E16;
+  --color-moss: #5B665D;
+  --color-line: #DAD9D0;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 5rem;
+    background-color: #FFFFFF;
+    color: #141E16;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Subtle traditional Japanese Wagara background textures */
+.bg-wagara-seigaiha {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40' viewBox='0 0 80 40'%3E%3Cg fill='none' stroke='%232A8A24' stroke-opacity='0.045' stroke-width='1'%3E%3Ccircle cx='40' cy='40' r='36'/%3E%3Ccircle cx='40' cy='40' r='28'/%3E%3Ccircle cx='40' cy='40' r='20'/%3E%3Ccircle cx='40' cy='40' r='12'/%3E%3Ccircle cx='0' cy='40' r='36'/%3E%3Ccircle cx='0' cy='40' r='28'/%3E%3Ccircle cx='0' cy='40' r='20'/%3E%3Ccircle cx='0' cy='40' r='12'/%3E%3Ccircle cx='80' cy='40' r='36'/%3E%3Ccircle cx='80' cy='40' r='28'/%3E%3Ccircle cx='80' cy='40' r='20'/%3E%3Ccircle cx='80' cy='40' r='12'/%3E%3Ccircle cx='40' cy='0' r='36'/%3E%3Ccircle cx='40' cy='0' r='28'/%3E%3Ccircle cx='40' cy='0' r='20'/%3E%3Ccircle cx='40' cy='0' r='12'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 80px 40px;
+}
+
+.bg-wagara-asanoha {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%232A8A24' stroke-opacity='0.045' stroke-width='1'%3E%3Cpath d='M32 0L64 32L32 64L0 32Z'/%3E%3Cpath d='M32 0V64M0 32H64'/%3E%3Cpath d='M0 0L64 64M64 0L0 64'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 64px 64px;
+}
+
+.bg-wagara-shippo {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%232A8A24' stroke-opacity='0.04' stroke-width='1'%3E%3Ccircle cx='30' cy='30' r='30'/%3E%3Ccircle cx='0' cy='0' r='30'/%3E%3Ccircle cx='60' cy='0' r='30'/%3E%3Ccircle cx='0' cy='60' r='30'/%3E%3Ccircle cx='60' cy='60' r='30'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 60px 60px;
+}
+
+.bg-wagara-kikko {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='96' viewBox='0 0 56 96'%3E%3Cg fill='none' stroke='%232A8A24' stroke-opacity='0.038' stroke-width='1'%3E%3Cpath d='M28 0L56 16V48L28 64L0 48V16Z'/%3E%3Cpath d='M28 64V96M0 48L28 64M56 48L28 64'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 56px 96px;
+}
+
+/* Lightweight GPU-composited editorial motion (transform & opacity only) */
+@keyframes hero-fade-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.hero-enter {
+  animation: hero-fade-up 0.56s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.hero-delay-1 {
+  animation-delay: 75ms;
+}
+
+.hero-delay-2 {
+  animation-delay: 145ms;
+}
+
+.hero-delay-3 {
+  animation-delay: 210ms;
+}
+
+@keyframes panel-fade-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.panel-pop {
+  animation: panel-fade-in 0.22s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes gentle-sway {
+  from {
+    transform: translate3d(0, -2px, 0) rotate(-1.2deg);
+  }
+  to {
+    transform: translate3d(0, 2px, 0) rotate(1.2deg);
+  }
+}
+
+.ornament-sway {
+  transform-origin: center;
+  animation: gentle-sway 14s ease-in-out infinite alternate;
+}
+
+/* Scroll reveal sections & staggered grid children */
+.reveal-section {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition:
+    opacity 0.52s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.52s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-section.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.reveal-section .reveal-stagger > * {
+  opacity: 0;
+  transform: translate3d(0, 12px, 0);
+  transition:
+    opacity 0.48s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.48s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-section.is-visible .reveal-stagger > * {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.reveal-section.is-visible .reveal-stagger > *:nth-child(1) { transition-delay: 40ms; }
+.reveal-section.is-visible .reveal-stagger > *:nth-child(2) { transition-delay: 95ms; }
+.reveal-section.is-visible .reveal-stagger > *:nth-child(3) { transition-delay: 150ms; }
+.reveal-section.is-visible .reveal-stagger > *:nth-child(4) { transition-delay: 205ms; }
+.reveal-section.is-visible .reveal-stagger > *:nth-child(5) { transition-delay: 260ms; }
+
+/* Zero-reflow CSS Grid accordion */
+.accordion-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.22s ease;
+}
+
+.accordion-panel.is-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.accordion-panel > div {
+  overflow: hidden;
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-enter,
+  .panel-pop,
+  .ornament-sway,
+  .marquee-track {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .reveal-section,
+  .reveal-section .reveal-stagger > * {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .accordion-panel {
+    transition: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Static mirror overrides: reveal sections visible without JS; accordions stay collapsible */
+.reveal-section,
+.reveal-section .reveal-stagger > * {
+  opacity: 1 !important;
+  transform: none !important;
 }

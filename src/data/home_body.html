@@ -1,0 +1,2212 @@
+
+    
+    <!-- Top Navigation Bar (3-Zone Contract — Airy Light Mist Header) -->
+    <header class="sticky top-0 z-40 border-b border-[#DAD9D0]/80 bg-white/90 backdrop-blur-md">
+      <div class="mx-auto flex h-20 max-w-7xl items-center justify-between gap-8 px-4 sm:px-8 lg:px-12">
+        <!-- Zone 1: Official Clover Logo (nama lembaga tampil di bawah navbar) -->
+        <a
+          href="#beranda"
+          class="flex items-center whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#2A8A24]"
+          aria-label="LPK Yotsu Bagumi"
+        >
+          <img
+            src="/uploads/cms/brand/20261204011604-7pmr80fChAXe.webp"
+            alt="Logo LPK Yotsu Bagumi"
+            referrerpolicy="no-referrer"
+            class="h-16 w-16 rounded-full border border-[#2A8A24]/30 bg-white object-cover"
+          />
+          <span class="sr-only">LPK Yotsu Bagumi</span>
+        </a>
+
+        <!-- Zone 2: Single-line nav links with Tentang Kami Sub-Menu -->
+        <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-8">
+          <div class="relative flex h-20 items-center" id="about-dropdown-wrap">
+            <a
+              id="about-dropdown-btn"
+              href="#about"
+              aria-expanded="false"
+              aria-haspopup="true"
+              class="inline-flex items-center gap-1.5 py-2 text-sm font-medium text-[#141E16] transition-colors duration-150 hover:text-[#1B5C20] whitespace-nowrap shrink-0"
+            >
+              <span>Tentang Kami</span>
+              <svg class="h-3.5 w-3.5 text-[#2A8A24] transition-transform duration-150" id="about-dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </a>
+
+            <div
+              id="about-dropdown-menu"
+              role="menu"
+              class="panel-pop hidden absolute left-0 top-full z-50 -mt-1 w-64 pt-2"
+            >
+              <div class="border border-[#DAD9D0] bg-white py-1.5 text-[#141E16] shadow-xl">
+                <a
+                  href="#about"
+                  role="menuitem"
+                  class="about-dropdown-link block px-4 py-2.5 text-sm font-medium text-[#141E16] transition-colors hover:bg-[#EAF4E8] hover:text-[#1B5C20]"
+                >
+                  Profil &amp; Tentang Kami
+                </a>
+                <a
+                  href="/direksi"
+                  role="menuitem"
+                  class="about-dropdown-link block px-4 py-2.5 text-sm font-medium text-[#141E16] transition-colors hover:bg-[#EAF4E8] hover:text-[#1B5C20]"
+                >
+                  Jajaran Direksi &amp; Pengajar
+                </a>
+                <a
+                  href="/galeri"
+                  role="menuitem"
+                  class="about-dropdown-link block px-4 py-2.5 text-sm font-medium text-[#141E16] transition-colors hover:bg-[#EAF4E8] hover:text-[#1B5C20]"
+                >
+                  Galeri Kegiatan
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a
+            href="#program"
+            class="relative py-1 text-sm font-medium text-[#141E16] transition-colors duration-150 hover:text-[#1B5C20] after:absolute after:inset-x-0 after:bottom-0 after:h-[1.5px] after:origin-left after:scale-x-0 after:bg-[#2A8A24] after:transition-transform after:duration-200 hover:after:scale-x-100 whitespace-nowrap shrink-0"
+          >
+            Program
+          </a>
+          <a
+            href="#testimoni"
+            class="relative py-1 text-sm font-medium text-[#141E16] transition-colors duration-150 hover:text-[#1B5C20] after:absolute after:inset-x-0 after:bottom-0 after:h-[1.5px] after:origin-left after:scale-x-0 after:bg-[#2A8A24] after:transition-transform after:duration-200 hover:after:scale-x-100 whitespace-nowrap shrink-0"
+          >
+            Testimoni
+          </a>
+          <a
+            href="#faq"
+            class="relative py-1 text-sm font-medium text-[#141E16] transition-colors duration-150 hover:text-[#1B5C20] after:absolute after:inset-x-0 after:bottom-0 after:h-[1.5px] after:origin-left after:scale-x-0 after:bg-[#2A8A24] after:transition-transform after:duration-200 hover:after:scale-x-100 whitespace-nowrap shrink-0"
+          >
+            FAQ
+          </a>
+        </nav>
+
+        <!-- Zone 3: 1 Primary CTA -->
+        <div class="flex items-center gap-3 shrink-0">
+          <a
+            href="#kontak"
+            class="hidden sm:inline-flex items-center gap-2 bg-[#1B5C20] px-4 py-2 text-xs font-bold tracking-wide text-white transition-colors duration-150 hover:bg-[#2A8A24] whitespace-nowrap shrink-0"
+          >
+            <span>Daftar Sekarang</span>
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M7 17L17 7M7 7h10v10" />
+            </svg>
+          </a>
+
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Buka menu navigasi"
+            class="inline-flex h-11 w-11 items-center justify-center border border-[#DAD9D0] bg-white text-[#141E16] transition-colors hover:border-[#2A8A24] hover:text-[#1B5C20] md:hidden"
+          >
+            <svg id="icon-menu-open" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="icon-menu-close" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden border-t border-[#DAD9D0] bg-white px-4 py-4 md:hidden">
+        <nav aria-label="Navigasi seluler" class="flex flex-col gap-1">
+          <a href="#about" class="mobile-nav-link flex min-h-[44px] items-center px-3 text-sm font-medium text-[#141E16] hover:bg-[#EAF4E8] hover:text-[#1B5C20]">Tentang Kami</a>
+          <div class="ml-4 flex flex-col border-l border-[#2A8A24]/30 pl-3">
+            <a href="/direksi" class="mobile-nav-link flex min-h-[40px] items-center px-3 text-xs font-medium text-[#5B665D] hover:bg-[#EAF4E8] hover:text-[#1B5C20]">Jajaran Direksi &amp; Pengajar</a>
+            <a href="/galeri" class="mobile-nav-link flex min-h-[40px] items-center px-3 text-xs font-medium text-[#5B665D] hover:bg-[#EAF4E8] hover:text-[#1B5C20]">Galeri Kegiatan</a>
+          </div>
+          <a href="#program" class="mobile-nav-link flex min-h-[44px] items-center px-3 text-sm font-medium text-[#141E16] hover:bg-[#EAF4E8] hover:text-[#1B5C20]">Program</a>
+          <a href="#testimoni" class="mobile-nav-link flex min-h-[44px] items-center px-3 text-sm font-medium text-[#141E16] hover:bg-[#EAF4E8] hover:text-[#1B5C20]">Testimoni</a>
+          <a href="#faq" class="mobile-nav-link flex min-h-[44px] items-center px-3 text-sm font-medium text-[#141E16] hover:bg-[#EAF4E8] hover:text-[#1B5C20]">FAQ</a>
+          <a
+            href="#kontak"
+            class="mobile-nav-link mt-2 flex min-h-[44px] items-center justify-center gap-2 bg-[#1B5C20] px-4 text-sm font-bold text-white hover:bg-[#2A8A24]"
+          >
+            <span>Daftar Sekarang</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Atmospheric Japanese Horizon Hero with Gallery-Matted Real LPK Photo -->
+      <section id="beranda" class="relative overflow-hidden bg-[#F4F6F3]">
+        <div class="absolute inset-0">
+          <img
+            src="/assets/images/hero_japan_mist_1796222041024.webp"
+            alt=""
+            aria-hidden="true"
+            referrerpolicy="no-referrer"
+            class="h-full w-full object-cover object-[72%_50%] opacity-85"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-white/90 via-white/65 to-white/25"
+            aria-hidden="true"
+          ></div>
+          <div
+            class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-white via-white/85 to-transparent sm:h-40"
+            aria-hidden="true"
+          ></div>
+        </div>
+
+        <div class="relative mx-auto max-w-7xl px-4 pt-8 pb-16 sm:px-8 lg:px-12 lg:pt-12 lg:pb-20">
+          <!-- Quiet Top Coordinate Strip -->
+          <div class="mb-8 flex w-full items-center justify-between gap-4 text-[11px] font-medium tracking-[0.18em] text-[#1B5C20] lg:mb-10">
+            <div class="flex min-w-0 flex-wrap items-baseline gap-x-3 gap-y-1">
+              <span class="font-display text-lg font-bold tracking-[0.08em] text-[#141E16] sm:text-xl">LPK YOTSU BAGUMI</span>
+              <span class="font-[var(--font-jp)] text-xs font-medium text-[#1B5C20]">四つ葉組メダン · 日本へ</span>
+            </div>
+            <span class="hidden shrink-0 sm:inline">INDONESIA — JAPAN</span>
+          </div>
+
+          <!-- Balanced 2-Column Editorial Hero Split -->
+          <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
+            <!-- Left Column: Editorial Serif Typography -->
+            <div class="flex flex-col justify-center lg:col-span-6">
+              <p class="hero-enter text-[11px] font-semibold tracking-[0.22em] text-[#1B5C20]">
+                TERDAFTAR RESMI KEMENKUMHAM RI · SK AHU 2024
+              </p>
+
+              <h1 class="hero-enter hero-delay-1 mt-4 font-display text-[clamp(2.45rem,4.5vw,4.15rem)] font-medium leading-[1.08] tracking-[-0.02em] text-[#141E16] text-balance">
+                Mengembangkan Skill,
+                                  <span class="block italic text-[#1B5C20]">Membangun Masa Depan.</span>
+                              </h1>
+
+              <p class="hero-enter hero-delay-2 mt-5 max-w-lg text-sm leading-[1.75] text-[#2B372D] sm:text-[15px]">
+                Lembaga pelatihan bahasa Jepang, pembinaan disiplin 5S, dan penempatan kerja resmi melalui jalur Ginou Jisshuu serta Tokutei Ginou.
+              </p>
+
+              <div class="hero-enter hero-delay-3 mt-8 flex flex-wrap items-center gap-4">
+                <a
+                  href="#kontak"
+                  class="inline-flex min-h-[46px] items-center gap-3 bg-[#1B5C20] px-7 py-3 text-sm font-bold text-white shadow-sm transition-all duration-150 hover:-translate-y-0.5 hover:bg-[#2A8A24] whitespace-nowrap shrink-0"
+                >
+                  <span>Daftar Sekarang</span>
+                  <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10" />
+                  </svg>
+                </a>
+                <a
+                  href="#program"
+                  class="inline-flex min-h-[46px] items-center gap-2 border border-[#1B5C20]/35 bg-white/90 px-6 py-3 text-sm font-semibold text-[#141E16] backdrop-blur-xs transition-colors duration-150 hover:border-[#1B5C20] hover:text-[#1B5C20] whitespace-nowrap shrink-0"
+                >
+                  <span>Lihat Program</span>
+                  <svg class="h-4 w-4 text-[#2A8A24]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 5v14M19 12l-7 7-7-7" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Real LPK Group Photo Framed in Gallery White Mat & Clover Offset Wireframe -->
+            <div class="hero-enter hero-delay-2 lg:col-span-6">
+              <div class="relative mx-auto max-w-xl lg:max-w-none">
+                <div
+                  aria-hidden="true"
+                  class="pointer-events-none absolute -top-3.5 right-3.5 bottom-3.5 -left-3.5 hidden border border-[#2A8A24]/50 sm:block"
+                ></div>
+
+                <div class="relative border border-[#DAD9D0] bg-white/95 p-2.5 shadow-[0_22px_50px_-15px_rgba(20,30,22,0.18)] backdrop-blur-xs">
+                  <div class="overflow-hidden bg-[#EAF4E8]">
+                    <img
+                      src="/uploads/cms/heroes/20261204005555-SsIOchbXaCKF.webp"
+                      alt="Peserta pelatihan dan instruktur LPK Yotsu Bagumi Medan di depan gedung lembaga"
+                      referrerpolicy="no-referrer"
+                      class="aspect-[6/5] w-full object-cover object-center transition-transform duration-700 ease-out hover:scale-[1.02]"
+                    />
+                  </div>
+                  <div class="mt-2.5 flex items-center justify-between px-1 pb-0.5 text-[10px] font-medium tracking-[0.16em] text-[#5B665D]">
+                    <span>LPK YOTSU BAGUMI MEDAN</span>
+                    <span class="font-[var(--font-jp)] text-[#1B5C20]">四つ葉組メダン</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quiet Scroll Cue Seated Inside the Mist Transition -->
+          <div class="mt-12 flex items-center justify-center gap-3 text-[11px] font-medium tracking-[0.2em] text-[#5B665D]">
+            <span class="inline-block h-[1px] w-8 bg-[#2A8A24]/50" aria-hidden="true"></span>
+            <span class="font-[var(--font-jp)]">未来へ、一歩ずつ</span>
+            <span class="inline-block h-[1px] w-8 bg-[#2A8A24]/50" aria-hidden="true"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Architectural Quick Path Strip -->
+      <section aria-label="Akses cepat informasi" class="border-y border-[#DAD9D0] bg-white">
+        <div class="mx-auto grid max-w-6xl grid-cols-1 divide-y divide-[#DAD9D0] sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+          <a
+            href="#about"
+            class="group flex items-center justify-between gap-4 px-6 py-5 transition-colors hover:bg-[#EAF4E8]/45"
+          >
+            <div>
+              <span class="block font-mono text-[10px] font-semibold tracking-[0.18em] text-[#2A8A24]">01 · PROFIL LEMBAGA</span>
+              <span class="mt-1 block font-display text-lg font-medium text-[#141E16]">Tentang Yotsu Bagumi</span>
+            </div>
+            <span class="text-sm font-semibold text-[#2A8A24] transition-transform group-hover:translate-x-0.5">↗</span>
+          </a>
+
+          <a
+            href="#program"
+            class="group flex items-center justify-between gap-4 px-6 py-5 transition-colors hover:bg-[#EAF4E8]/45"
+          >
+            <div>
+              <span class="block font-mono text-[10px] font-semibold tracking-[0.18em] text-[#2A8A24]">02 · JALUR RESMI</span>
+              <span class="mt-1 block font-display text-lg font-medium text-[#141E16]">Ginou Jisshuu &amp; SSW</span>
+            </div>
+            <span class="text-sm font-semibold text-[#2A8A24] transition-transform group-hover:translate-x-0.5">↗</span>
+          </a>
+
+          <a
+            href="#testimoni"
+            class="group flex items-center justify-between gap-4 px-6 py-5 transition-colors hover:bg-[#EAF4E8]/45"
+          >
+            <div>
+              <span class="block font-mono text-[10px] font-semibold tracking-[0.18em] text-[#2A8A24]">03 · ALUMNI DI JEPANG</span>
+              <span class="mt-1 block font-display text-lg font-medium text-[#141E16]">Cerita &amp; Penempatan Kerja</span>
+            </div>
+            <span class="text-sm font-semibold text-[#2A8A24] transition-transform group-hover:translate-x-0.5">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 01 · Tentang Kami -->
+      <section id="about" class="relative overflow-hidden bg-white py-20 lg:py-28">
+        <div class="bg-wagara-shippo pointer-events-none absolute inset-0 opacity-45" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.94)_35%,rgba(255,255,255,0.55)_100%)]" aria-hidden="true"></div>
+        <svg
+          class="ornament-sway pointer-events-none absolute top-10 right-6 hidden h-44 w-44 text-[#2A8A24] opacity-[0.13] md:block lg:right-12"
+          viewBox="0 0 180 180"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.2"
+          aria-hidden="true"
+        >
+          <path d="M128 164C126 122 116 92 88 64" stroke-linecap="round" />
+          <path d="M88 64C76 48 60 44 54 54C48 64 60 76 88 64Z" />
+          <path d="M88 64C74 78 72 96 82 100C92 104 102 90 88 64Z" />
+          <path d="M88 64C102 48 118 44 124 54C130 64 118 76 88 64Z" />
+          <path d="M88 64C98 42 94 26 84 26C74 26 74 42 88 64Z" />
+          <circle cx="144" cy="40" r="3.5" />
+          <circle cx="42" cy="112" r="2.5" />
+        </svg>
+        <svg
+          class="pointer-events-none absolute bottom-10 left-4 hidden h-36 w-36 text-[#1B5C20] opacity-[0.11] md:block lg:left-10"
+          viewBox="0 0 140 140"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.1"
+          aria-hidden="true"
+        >
+          <path d="M12 128V36M12 128H104" />
+          <path d="M12 82L58 36L104 82L58 128Z" />
+          <path d="M35 105L81 59M35 59L81 105" stroke-dasharray="3 3" />
+          <circle cx="58" cy="82" r="9" />
+        </svg>
+        <div class="relative mx-auto max-w-6xl px-4 sm:px-8 lg:px-12">
+          <div class="reveal-section">
+            <div class="mx-auto max-w-2xl text-center">
+              <div class="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+                <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+                <span>01 · TENTANG KAMI · 私たちについて</span>
+                <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+              </div>
+              <h2 class="mt-4 font-display text-[clamp(2rem,3.6vw,3rem)] font-medium leading-[1.15] tracking-[-0.02em] text-[#141E16] text-balance">
+                Membentuk tenaga kerja yang siap bekerja dan <span class="text-[#2A8A24]">bertahan di Jepang.</span>
+              </h2>
+              <p class="mt-3 font-display text-base italic text-[#5B665D]">
+                Berstatus Lembaga Pelatihan Kerja Resmi (non-Sending Organization) bermitra dengan SO berizin resmi.
+              </p>
+            </div>
+
+            <!-- Editorial Spread A -->
+            <div class="mt-16 grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
+              <div class="relative mx-auto w-full max-w-md lg:col-span-6 lg:max-w-none">
+                <div
+                  aria-hidden="true"
+                  class="pointer-events-none absolute -top-3.5 right-3.5 bottom-3.5 -left-3.5 hidden border border-[#2A8A24]/45 sm:block"
+                ></div>
+                <div
+                  class="relative overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8]"
+                  data-logo-slideshow
+                  data-dot-active="w-6 bg-white"
+                  data-dot-inactive="w-1.5 bg-white/60"
+                >
+                  <div class="relative aspect-[6/5] w-full">
+                                          <img
+                        src="/assets/aistudio/galeri-gedung-lpk.webp"
+                        alt="Gedung kantor LPK Yotsu Bagumi Medan"
+                        referrerpolicy="no-referrer"
+                        data-logo-slide
+                        class="absolute inset-0 h-full w-full object-cover object-center transition-opacity duration-700 ease-out opacity-100"
+                                              />
+                                          <img
+                        src="/assets/aistudio/galeri-gathering-angkatan.webp"
+                        alt="Kegiatan gathering angkatan peserta LPK Yotsu Bagumi Medan"
+                        referrerpolicy="no-referrer"
+                        data-logo-slide
+                        class="absolute inset-0 h-full w-full object-cover object-center transition-opacity duration-700 ease-out opacity-0"
+                         aria-hidden="true"                       />
+                                          <img
+                        src="/assets/aistudio/galeri-siswa-prestasi.webp"
+                        alt="Peserta berprestasi LPK Yotsu Bagumi Medan"
+                        referrerpolicy="no-referrer"
+                        data-logo-slide
+                        class="absolute inset-0 h-full w-full object-cover object-center transition-opacity duration-700 ease-out opacity-0"
+                         aria-hidden="true"                       />
+                                      </div>
+
+                                      <div class="pointer-events-none absolute inset-0 flex items-center justify-between p-3">
+                      <button
+                        type="button"
+                        data-slide-prev
+                        aria-label="Tampilkan foto sebelumnya"
+                        class="pointer-events-auto inline-flex h-9 w-9 items-center justify-center border border-white/60 bg-black/25 text-white backdrop-blur-xs transition-colors hover:bg-black/45 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                      >
+                        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                          <path d="M15 18l-6-6 6-6" />
+                        </svg>
+                      </button>
+                      <button
+                        type="button"
+                        data-slide-next
+                        aria-label="Tampilkan foto berikutnya"
+                        class="pointer-events-auto inline-flex h-9 w-9 items-center justify-center border border-white/60 bg-black/25 text-white backdrop-blur-xs transition-colors hover:bg-black/45 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                      >
+                        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                          <path d="M9 18l6-6-6-6" />
+                        </svg>
+                      </button>
+                    </div>
+
+                    <div class="absolute inset-x-0 bottom-0 flex items-center justify-center gap-2 bg-gradient-to-t from-black/35 to-transparent pb-3 pt-8">
+                                              <button
+                          type="button"
+                          data-logo-dot
+                          aria-label="Tampilkan foto 1"
+                          class="h-1.5 rounded-full transition-all duration-300 w-6 bg-white"
+                        ></button>
+                                              <button
+                          type="button"
+                          data-logo-dot
+                          aria-label="Tampilkan foto 2"
+                          class="h-1.5 rounded-full transition-all duration-300 w-1.5 bg-white/60 hover:bg-white/85"
+                        ></button>
+                                              <button
+                          type="button"
+                          data-logo-dot
+                          aria-label="Tampilkan foto 3"
+                          class="h-1.5 rounded-full transition-all duration-300 w-1.5 bg-white/60 hover:bg-white/85"
+                        ></button>
+                                          </div>
+                                  </div>
+                <p class="mt-3 flex items-center justify-between text-[11px] font-medium tracking-[0.14em] text-[#5B665D]">
+                  <span>KEGIATAN &amp; GEDUNG LPK</span>
+                  <span class="font-[var(--font-jp)] text-[#1B5C20]">四つ葉組メダン</span>
+                </p>
+              </div>
+
+              <div class="lg:col-span-6">
+                <span class="text-[11px] font-semibold tracking-[0.18em] text-[#2A8A24]">FILOSOFI &amp; PEMBINAAN</span>
+                <h3 class="mt-3 font-display text-[clamp(1.6rem,2.6vw,2.2rem)] font-medium leading-snug text-[#141E16]">
+                  Pembinaan menyeluruh dari dasar hingga kesiapan penempatan.
+                </h3>
+                <p class="mt-4 text-sm leading-[1.8] text-[#5B665D] sm:text-[15px]">
+                  Pelatihan di LPK Yotsu Bagumi Medan memadukan pengajaran bahasa Jepang dari nol, pembentukan mental disiplin kerja 5S, simulasi wawancara perusahaan penerima (matching job), hingga pengurusan dokumen resmi.
+                </p>
+
+                <div class="mt-8 border-t border-[#DAD9D0] pt-6">
+                  <div class="flex flex-wrap items-center gap-x-7 gap-y-3">
+                    <a
+                      href="#profile"
+                      class="inline-flex items-center gap-2 border-b border-[#2A8A24] pb-1 text-sm font-semibold text-[#1B5C20] transition-colors hover:text-[#2A8A24]"
+                    >
+                      <span>Profil lengkap lembaga</span>
+                      <span>↗</span>
+                    </a>
+                    <a
+                      href="/direksi"
+                      class="inline-flex items-center gap-1.5 border-b border-transparent pb-1 text-sm font-semibold text-[#141E16] transition-colors hover:border-[#2A8A24] hover:text-[#1B5C20]"
+                    >
+                      <span>Jajaran Direksi &amp; Pengajar ↗</span>
+                    </a>
+                    <a
+                      href="/galeri"
+                      class="inline-flex items-center gap-1.5 border-b border-transparent pb-1 text-sm font-semibold text-[#141E16] transition-colors hover:border-[#2A8A24] hover:text-[#1B5C20]"
+                    >
+                      <span>Galeri Kegiatan ↗</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Editorial Spread B -->
+            <div class="mt-20 grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
+              <div class="order-2 lg:order-1 lg:col-span-6">
+                <span class="text-[11px] font-semibold tracking-[0.18em] text-[#2A8A24]">KEUNGGULAN LEMBAGA</span>
+                <h3 class="mt-3 font-display text-[clamp(1.55rem,2.4vw,2.05rem)] font-medium leading-snug text-[#141E16]">
+                  Siap bersaing di dunia kerja internasional.
+                </h3>
+
+                <div class="mt-7 divide-y divide-[#DAD9D0] border-y border-[#DAD9D0]">
+                  <div class="py-4">
+                    <strong class="block font-display text-lg font-medium text-[#141E16]">
+                      01. Pengajar Berpengalaman
+                    </strong>
+                    <span class="mt-1 block text-sm leading-relaxed text-[#5B665D]">
+                      Dibimbing alumni magang Jepang serta praktisi dan pelaku dunia usaha yang memahami budaya kerja Jepang.
+                    </span>
+                  </div>
+                  <div class="py-4">
+                    <strong class="block font-display text-lg font-medium text-[#141E16]">
+                      02. Kurikulum Terarah dan Intensif
+                    </strong>
+                    <span class="mt-1 block text-sm leading-relaxed text-[#5B665D]">
+                      Materi bahasa Jepang, matematika, fisik, wawancara, budaya, hingga disiplin dan mental disusun bertahap.
+                    </span>
+                  </div>
+                  <div class="py-4">
+                    <strong class="block font-display text-lg font-medium text-[#141E16]">
+                      03. Pendampingan Hingga Proses Kerja
+                    </strong>
+                    <span class="mt-1 block text-sm leading-relaxed text-[#5B665D]">
+                      Pendampingan dari persiapan berkas, wawancara (matching job), MCU, hingga penempatan kerja di Jepang.
+                    </span>
+                  </div>
+                  <div class="py-4">
+                    <strong class="block font-display text-lg font-medium text-[#141E16]">
+                      04. Lingkungan Pelatihan yang Disiplin
+                    </strong>
+                    <span class="mt-1 block text-sm leading-relaxed text-[#5B665D]">
+                      Membiasakan kedisiplinan, tanggung jawab, dan etos kerja Jepang dalam keseharian peserta.
+                    </span>
+                  </div>
+                  <div class="py-4">
+                    <strong class="block font-display text-lg font-medium text-[#1B5C20]">
+                      05. Fokus pada Kesiapan Kerja Peserta
+                    </strong>
+                    <span class="mt-1 block text-sm leading-relaxed text-[#5B665D]">
+                      Program dirancang agar lulusan memahami etos kerja, mampu berkomunikasi aktif, dan siap berkontribusi secara profesional maupun membangun ekonomi keluarga setelah purna tugas.
+                    </span>
+                  </div>
+                </div>
+
+                <div class="mt-6 border-l-2 border-[#2A8A24] bg-[#FAFBF8] p-5">
+                  <span class="text-[11px] font-semibold tracking-[0.18em] text-[#2A8A24]">KOMITMEN KAMI</span>
+                  <p class="mt-2 text-sm leading-relaxed text-[#5B665D]">
+                    LPK Yotsu Bagumi Medan berkomitmen memberikan pelayanan pelatihan terbaik dengan mengutamakan kualitas, integritas, dan tanggung jawab dalam membentuk sumber daya manusia yang siap kerja dan siap bersaing di Jepang.
+                  </p>
+                </div>
+              </div>
+
+              <div class="relative order-1 mx-auto w-full max-w-md lg:order-2 lg:col-span-6 lg:max-w-none">
+                <div
+                  aria-hidden="true"
+                  class="pointer-events-none absolute -top-4 -right-4 bottom-5 left-5 hidden border border-[#2A8A24]/45 sm:block"
+                ></div>
+                <div class="relative overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8]" data-about-slideshow>
+                  <div class="relative aspect-[6/5] w-full">
+                                          <img
+                        src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.48__1__b314ba55.webp"
+                        alt="Penyerahan kontrak kerja resmi ke Jepang bersama peserta dan orang tua di kantor LPK Yotsu Bagumi Medan"
+                        referrerpolicy="no-referrer"
+                        data-about-slide
+                        data-caption="PENYERAHAN KONTRAK KERJA &amp; PENDAMPINGAN KELUARGA"
+                        class="absolute inset-0 h-full w-full object-cover object-[50%_22%] transition-opacity duration-700 ease-out opacity-100"
+                                              />
+                                          <img
+                        src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.47__2__638c53aa.webp"
+                        alt="Kunjungan Kuil Shizuoka Sengen, Jepang"
+                        referrerpolicy="no-referrer"
+                        data-about-slide
+                        data-caption="KUNJUNGAN KUIL SHIZUOKA SENGEN, JEPANG"
+                        class="absolute inset-0 h-full w-full object-cover object-[50%_22%] transition-opacity duration-700 ease-out opacity-0"
+                         aria-hidden="true"                       />
+                                          <img
+                        src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.48__2__c6123158.webp"
+                        alt="Tim Pengajar &amp; Staf Resmi LPK Yotsu Bagumi"
+                        referrerpolicy="no-referrer"
+                        data-about-slide
+                        data-caption="TIM PENGAJAR &amp; STAF RESMI LPK YOTSU BAGUMI"
+                        class="absolute inset-0 h-full w-full object-cover object-[50%_22%] transition-opacity duration-700 ease-out opacity-0"
+                         aria-hidden="true"                       />
+                                      </div>
+
+                                      <div class="pointer-events-none absolute inset-0 flex items-center justify-between p-3">
+                      <button
+                        type="button"
+                        data-slide-prev
+                        aria-label="Tampilkan foto sebelumnya"
+                        class="pointer-events-auto inline-flex h-9 w-9 items-center justify-center border border-white/60 bg-black/25 text-white backdrop-blur-xs transition-colors hover:bg-black/45 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                      >
+                        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                          <path d="M15 18l-6-6 6-6" />
+                        </svg>
+                      </button>
+                      <button
+                        type="button"
+                        data-slide-next
+                        aria-label="Tampilkan foto berikutnya"
+                        class="pointer-events-auto inline-flex h-9 w-9 items-center justify-center border border-white/60 bg-black/25 text-white backdrop-blur-xs transition-colors hover:bg-black/45 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                      >
+                        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                          <path d="M9 18l6-6-6-6" />
+                        </svg>
+                      </button>
+                    </div>
+
+                    <div class="absolute inset-x-0 bottom-0 flex items-center justify-center gap-2 bg-gradient-to-t from-black/35 to-transparent pb-3 pt-8">
+                                              <button
+                          type="button"
+                          data-slide-dot
+                          aria-label="Tampilkan foto 1"
+                          class="h-1.5 rounded-full transition-all duration-300 w-6 bg-white"
+                        ></button>
+                                              <button
+                          type="button"
+                          data-slide-dot
+                          aria-label="Tampilkan foto 2"
+                          class="h-1.5 rounded-full transition-all duration-300 w-1.5 bg-white/60 hover:bg-white/85"
+                        ></button>
+                                              <button
+                          type="button"
+                          data-slide-dot
+                          aria-label="Tampilkan foto 3"
+                          class="h-1.5 rounded-full transition-all duration-300 w-1.5 bg-white/60 hover:bg-white/85"
+                        ></button>
+                                          </div>
+                                  </div>
+                <p class="mt-3 text-right text-[11px] font-medium tracking-[0.14em] text-[#5B665D]" data-slide-caption>
+                  PENYERAHAN KONTRAK KERJA &amp; PENDAMPINGAN KELUARGA
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 · Standar & Fondasi Pendidikan -->
+      <section
+        id="standards"
+        class="relative overflow-hidden border-y border-[#DAD9D0] bg-[#F7F6F0] py-20 lg:py-28"
+      >
+        <img
+          src="/assets/images/fuji_pagoda_sakura_dim.webp"
+          alt=""
+          aria-hidden="true"
+          referrerpolicy="no-referrer"
+          class="pointer-events-none absolute inset-0 h-full w-full object-cover object-[center_65%] opacity-30 sm:opacity-45 lg:object-center lg:opacity-55"
+        />
+        <div class="bg-wagara-asanoha pointer-events-none absolute inset-0 opacity-10 sm:opacity-15" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-white/85 via-[#F7F6F0]/75 to-white/85 sm:from-white/55 sm:via-[#F7F6F0]/40 sm:to-white/55 lg:from-white/40 lg:via-[#F7F6F0]/30 lg:to-white/40" aria-hidden="true"></div>
+        <svg
+          class="pointer-events-none absolute top-10 left-4 hidden h-40 w-40 text-[#1B5C20] opacity-[0.13] lg:block lg:left-10"
+          viewBox="0 0 160 160"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.15"
+          aria-hidden="true"
+        >
+          <path d="M18 140C38 112 52 94 74 72" stroke-linecap="round" />
+          <path d="M58 88L28 46M58 88L46 38M58 88L68 42" stroke-linecap="round" />
+          <path d="M74 72L66 24M74 72L92 22M74 72L112 36" stroke-linecap="round" />
+          <circle cx="118" cy="64" r="2.5" />
+        </svg>
+        <svg
+          class="pointer-events-none absolute right-4 bottom-8 hidden h-44 w-56 text-[#2A8A24] opacity-[0.12] md:block lg:right-10"
+          viewBox="0 0 220 150"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.1"
+          aria-hidden="true"
+        >
+          <path d="M22 126A96 96 0 0 1 198 126L154 136A52 52 0 0 0 66 136Z" />
+          <path d="M110 132L38 96M110 132L62 66M110 132L92 46M110 132L128 46M110 132L158 66M110 132L182 96" />
+        </svg>
+
+        <div class="relative mx-auto max-w-6xl px-4 sm:px-8 lg:px-12">
+          <div class="reveal-section">
+            <div class="mx-auto max-w-2xl text-center">
+              <div class="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+                <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+                <span>02 · STANDAR &amp; FONDASI · 教育基準</span>
+                <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+              </div>
+              <h2 class="mt-4 font-display text-[clamp(2rem,3.6vw,3rem)] font-medium leading-[1.12] tracking-[-0.02em] text-[#141E16] text-balance">
+                Kesiapan dibangun, <span class="text-[#2A8A24]">bukan dipercepat.</span>
+              </h2>
+              <p class="mt-3 font-display text-base italic text-[#5B665D]">
+                Tiga tolok ukur utama sebelum peserta mengikuti seleksi wawancara perusahaan Jepang.
+              </p>
+            </div>
+
+            <div class="reveal-stagger mt-12 grid grid-cols-1 divide-y divide-[#DAD9D0] border border-[#DAD9D0] bg-white md:grid-cols-3 md:divide-x md:divide-y-0">
+              <article class="p-7 sm:p-8">
+                <div class="flex items-center justify-between text-[10px] font-mono font-semibold tracking-[0.16em] text-[#2A8A24]">
+                  <span>01 · BAHASA JEPANG</span>
+                  <span class="font-[var(--font-jp)] text-[#5B665D]">日本語</span>
+                </div>
+                <div class="mt-5 flex items-baseline gap-3">
+                  <span class="font-display text-4xl font-normal tracking-tight text-[#1B5C20] tabular-nums sm:text-5xl">
+                    N5–N4
+                  </span>
+                  <span class="text-[10px] font-medium tracking-[0.14em] text-[#5B665D]">TARGET KOMUNIKASI</span>
+                </div>
+                <h3 class="mt-4 font-display text-xl font-medium text-[#141E16]">
+                  Pengajaran bertahap dari dasar.
+                </h3>
+                <p class="mt-2 text-sm leading-relaxed text-[#5B665D]">
+                  Mulai dari Hiragana, Katakana, dan Kanji dasar hingga percakapan praktis wawancara dan kerja.
+                </p>
+              </article>
+
+              <article class="p-7 sm:p-8">
+                <div class="flex items-center justify-between text-[10px] font-mono font-semibold tracking-[0.16em] text-[#2A8A24]">
+                  <span>02 · KARAKTER &amp; DISIPLIN</span>
+                  <span class="font-[var(--font-jp)] text-[#5B665D]">規律・5S</span>
+                </div>
+                <div class="mt-5 flex items-baseline gap-3">
+                  <span class="font-display text-4xl font-normal tracking-tight text-[#1B5C20] tabular-nums sm:text-5xl">
+                    5S
+                  </span>
+                  <span class="text-[10px] font-medium tracking-[0.14em] text-[#5B665D]">ETIKA &amp; MENTAL</span>
+                </div>
+                <h3 class="mt-4 font-display text-xl font-medium text-[#141E16]">
+                  Membentuk sikap profesional.
+                </h3>
+                <p class="mt-2 text-sm leading-relaxed text-[#5B665D]">
+                  Pembinaan disiplin waktu, kebugaran fisik, dan etika kerja Jepang agar tangguh selama kontrak.
+                </p>
+              </article>
+
+              <article class="p-7 sm:p-8">
+                <div class="flex items-center justify-between text-[10px] font-mono font-semibold tracking-[0.16em] text-[#2A8A24]">
+                  <span>03 · PENDAMPINGAN PENUH</span>
+                  <span class="font-[var(--font-jp)] text-[#5B665D]">手続き</span>
+                </div>
+                <div class="mt-5 flex items-baseline gap-3">
+                  <span class="font-display text-4xl font-normal tracking-tight text-[#1B5C20] tabular-nums sm:text-5xl">
+                    100%
+                  </span>
+                  <span class="text-[10px] font-medium tracking-[0.14em] text-[#5B665D]">PROSEDUR RESMI</span>
+                </div>
+                <h3 class="mt-4 font-display text-xl font-medium text-[#141E16]">
+                  Dari seleksi hingga keberangkatan.
+                </h3>
+                <p class="mt-2 text-sm leading-relaxed text-[#5B665D]">
+                  Pendampingan lengkap mulai simulasi wawancara, MCU, pengurusan dokumen, hingga keberangkatan.
+                </p>
+              </article>
+            </div>
+
+            <!-- Interactive 3-Pillar Education Frame -->
+            <div id="education" class="mt-12">
+              <div
+                role="tablist"
+                aria-label="Pilar pendidikan LPK Yotsu Bagumi"
+                class="grid grid-cols-1 border border-[#DAD9D0] bg-white sm:grid-cols-3 sm:divide-x sm:divide-[#DAD9D0]"
+              >
+                <button
+                  type="button"
+                  role="tab"
+                  data-edu-tab="0"
+                  aria-selected="true"
+                  class="edu-tab flex min-h-[56px] items-center gap-3 bg-[#1B5C20] px-5 py-3.5 text-left text-white transition-colors duration-150"
+                >
+                  <span class="edu-tab-num font-mono text-xs tabular-nums text-[#C6F3BF]">01</span>
+                  <span class="font-display text-base font-medium whitespace-nowrap">Bahasa Jepang</span>
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  data-edu-tab="1"
+                  aria-selected="false"
+                  class="edu-tab flex min-h-[56px] items-center gap-3 px-5 py-3.5 text-left text-[#5B665D] transition-colors duration-150 hover:bg-[#EAF4E8]/70 hover:text-[#141E16]"
+                >
+                  <span class="edu-tab-num font-mono text-xs tabular-nums text-[#2A8A24]">02</span>
+                  <span class="font-display text-base font-medium whitespace-nowrap">Mental, Fisik &amp; Etika</span>
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  data-edu-tab="2"
+                  aria-selected="false"
+                  class="edu-tab flex min-h-[56px] items-center gap-3 px-5 py-3.5 text-left text-[#5B665D] transition-colors duration-150 hover:bg-[#EAF4E8]/70 hover:text-[#141E16]"
+                >
+                  <span class="edu-tab-num font-mono text-xs tabular-nums text-[#2A8A24]">03</span>
+                  <span class="font-display text-base font-medium whitespace-nowrap">Wawancara &amp; Berkas</span>
+                </button>
+              </div>
+
+              <div class="grid grid-cols-1 items-stretch border-x border-b border-[#DAD9D0] bg-white lg:grid-cols-12">
+                <div class="relative min-h-[260px] overflow-hidden border-b border-[#DAD9D0] bg-[#1B5C20] lg:col-span-5 lg:border-r lg:border-b-0">
+                  <img
+                    src="/assets/aistudio/galeri-siswa-prestasi.webp"
+                    alt="Peserta LPK Yotsu Bagumi Medan dalam kegiatan pembinaan"
+                    referrerpolicy="no-referrer"
+                    class="h-full w-full object-cover object-center opacity-92"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-t from-[#1B5C20]/80 via-transparent to-transparent" aria-hidden="true"></div>
+                  <div class="absolute right-5 bottom-4 left-5 flex items-baseline justify-between text-xs text-white">
+                    <span id="edu-panel-jp" class="font-[var(--font-jp)] tracking-wider text-[#D8F7D3]">日本語教育</span>
+                    <span id="edu-panel-count" class="font-mono tabular-nums text-[#E5F4E3]">01 / 03</span>
+                  </div>
+                </div>
+
+                <div class="flex flex-col justify-center p-6 sm:p-10 lg:col-span-7">
+                  <div data-edu-panel="0" class="edu-panel">
+                    <span class="font-[var(--font-jp)] text-xs font-semibold tracking-wider text-[#2A8A24]">日本語教育</span>
+                    <h3 class="mt-2 font-display text-2xl font-medium leading-snug text-[#141E16] sm:text-3xl">
+                      Bahasa yang dipraktikkan setiap hari.
+                    </h3>
+                    <p class="mt-3 text-sm leading-relaxed text-[#5B665D]">
+                      Disusun dari tingkat pemula untuk membekali kemampuan membaca, mendengar, dan berbicara di tempat kerja.
+                    </p>
+                    <ul class="mt-5 space-y-2 border-t border-[#DAD9D0] pt-5 text-sm text-[#141E16]">
+                      <li class="flex items-start gap-3"><span class="text-[#2A8A24]">✓</span><span>Pengenalan Hiragana, Katakana, dan Kanji dasar</span></li>
+                      <li class="flex items-start gap-3"><span class="text-[#2A8A24]">✓</span><span>Kosakata kerja industri &amp; percakapan aktif</span></li>
+                      <li class="flex items-start gap-3"><span class="text-[#2A8A24]">✓</span><span>Evaluasi rutin persiapan ujian &amp; seleksi</span></li>
+                    </ul>
+                  </div>
+
+                  <div data-edu-panel="1" class="edu-panel hidden">
+                    <span class="font-[var(--font-jp)] text-xs font-semibold tracking-wider text-[#2A8A24]">日本文化・マナー</span>
+                    <h3 class="mt-2 font-display text-2xl font-medium leading-snug text-[#141E16] sm:text-3xl">
+                      Membiasakan kedisiplinan sebelum berangkat.
+                    </h3>
+                    <p class="mt-3 text-sm leading-relaxed text-[#5B665D]">
+                      Peserta dilatih ketahanan fisik dan budaya kerja Jepang agar cepat beradaptasi di perusahaan penerima.
+                    </p>
+                    <ul class="mt-5 space-y-2 border-t border-[#DAD9D0] pt-5 text-sm text-[#141E16]">
+                      <li class="flex items-start gap-3"><span class="text-[#2A8A24]">✓</span><span>Budaya 5S (Seiri, Seiton, Seiso, Seiketsu, Shitsuke)</span></li>
+                      <li class="flex items-start gap-3"><span class="text-[#2A8A24]">✓</span><span>Prinsip komunikasi Horenso &amp; disiplin waktu</span></li>
+                      <li class="flex items-start gap-3"><span class="text-[#2A8A24]">✓</span><span>Pembinaan fisik dan kemandirian peserta</span></li>
+                    </ul>
+                  </div>
+
+                  <div data-edu-panel="2" class="edu-panel hidden">
+                    <span class="font-[var(--font-jp)] text-xs font-semibold tracking-wider text-[#2A8A24]">面接・書類手続き</span>
+                    <h3 class="mt-2 font-display text-2xl font-medium leading-snug text-[#141E16] sm:text-3xl">
+                      Pendampingan wawancara hingga dokumen resmi.
+                    </h3>
+                    <p class="mt-3 text-sm leading-relaxed text-[#5B665D]">
+                      Dibimbing menghadapi wawancara user (<em>matching job</em>), MCU, hingga pengurusan berkas keberangkatan.
+                    </p>
+                    <ul class="mt-5 space-y-2 border-t border-[#DAD9D0] pt-5 text-sm text-[#141E16]">
+                      <li class="flex items-start gap-3"><span class="text-[#2A8A24]">✓</span><span>Simulasi perkenalan diri (Jikoshoukai) &amp; wawancara</span></li>
+                      <li class="flex items-start gap-3"><span class="text-[#2A8A24]">✓</span><span>Koordinasi Medical Check-Up (MCU)</span></li>
+                      <li class="flex items-start gap-3"><span class="text-[#2A8A24]">✓</span><span>Pengurusan paspor, CoE, visa, dan pembekalan</span></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 · Program Pelatihan -->
+      <section id="program" class="relative overflow-hidden border-b border-[#DAD9D0] bg-white py-20 lg:py-28">
+        <div class="bg-wagara-kikko pointer-events-none absolute inset-0 opacity-45" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.94)_35%,rgba(255,255,255,0.52)_100%)]" aria-hidden="true"></div>
+        <svg
+          class="ornament-sway pointer-events-none absolute top-12 left-4 hidden h-44 w-44 text-[#2A8A24] opacity-[0.14] lg:block lg:left-10"
+          viewBox="0 0 180 180"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.15"
+          aria-hidden="true"
+        >
+          <path d="M14 34C54 44 82 64 114 96" stroke-linecap="round" />
+          <g transform="translate(64 46)">
+            <circle cx="0" cy="0" r="3" />
+            <path d="M0-5C4-14 10-12 7-4C16-7 17 1 8 2C14 10 8 15 2 8C-2 16-9 13-5 4C-14 5-15-3-6-3C-10-11-4-15 0-5Z" />
+          </g>
+          <g transform="translate(118 98) scale(0.75)">
+            <circle cx="0" cy="0" r="3" />
+            <path d="M0-5C4-14 10-12 7-4C16-7 17 1 8 2C14 10 8 15 2 8C-2 16-9 13-5 4C-14 5-15-3-6-3C-10-11-4-15 0-5Z" />
+          </g>
+        </svg>
+        <svg
+          class="pointer-events-none absolute right-6 bottom-12 hidden h-36 w-36 text-[#1B5C20] opacity-[0.12] lg:block lg:right-12"
+          viewBox="0 0 140 140"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.15"
+          aria-hidden="true"
+        >
+          <path d="M98 26C106 34 104 48 94 52C86 46 88 32 98 26Z" />
+          <path d="M52 62C64 66 68 78 58 86C48 82 44 70 52 62Z" />
+          <path d="M104 94C112 102 108 114 98 116C92 108 94 98 104 94Z" />
+          <circle cx="78" cy="48" r="2" />
+          <circle cx="42" cy="104" r="2.5" />
+        </svg>
+
+        <div class="relative mx-auto max-w-6xl px-4 sm:px-8 lg:px-12">
+          <div class="reveal-section">
+            <div class="mx-auto max-w-2xl text-center">
+              <div class="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+                <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+                <span>03 · PROGRAM PELATIHAN · プログラム</span>
+                <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+              </div>
+              <h2 class="mt-4 font-display text-[clamp(2rem,3.6vw,3rem)] font-medium leading-[1.12] tracking-[-0.02em] text-[#141E16] text-balance">
+                Terdapat 2 pilihan program pelatihan utama ke Jepang.
+              </h2>
+              <p class="mt-3 font-display text-base italic text-[#5B665D]">
+                Klik kartu program untuk melihat rincian program pelatihan yang tersedia.
+              </p>
+            </div>
+
+            <div class="reveal-stagger mt-14 grid grid-cols-1 gap-6 md:grid-cols-2">
+                              <div class="program-card relative flex flex-col justify-between border border-[#DAD9D0] bg-[#FAFBF8] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#2A8A24]/60">
+                  <button type="button" aria-expanded="false" class="program-card-btn flex w-full flex-col p-7 text-left sm:p-8">
+                    <div class="flex w-full items-center justify-between gap-2 text-[10px] font-semibold tracking-[0.16em]">
+                      <span class="font-mono tabular-nums text-[#2A8A24]">PROGRAM · 01</span>
+                      <span class="text-[#5B665D]">PEMAGANGAN / MAGANG</span>
+                    </div>
+                                          <span class="mt-5 block font-[var(--font-jp)] text-sm font-medium text-[#2A8A24]">技能実習生</span>
+                                        <h3 class="mt-1.5 font-display text-2xl font-medium tracking-tight text-[#141E16]">
+                      Ginou Jisshuu
+                    </h3>
+                    <p class="mt-2 text-sm leading-relaxed text-[#5B665D]">
+                      Jalur magang kerja 3–5 tahun bagi pemula tanpa wajib sertifikat keahlian awal.
+                    </p>
+                    <div class="mt-6 flex w-full items-center justify-between border-t border-[#DAD9D0] pt-4 text-xs font-semibold text-[#141E16]">
+                      <span class="program-toggle-label">Lihat program</span>
+                      <span class="program-toggle-symbol font-mono text-base text-[#2A8A24]">+</span>
+                    </div>
+                  </button>
+                  <div class="program-card-body accordion-panel">
+                    <div>
+                      <div class="border-t border-[#DAD9D0] bg-white px-7 py-5 sm:px-8">
+                                                  <ul class="space-y-2 text-xs leading-relaxed text-[#141E16] sm:text-sm">
+                                                          <li class="flex items-start gap-2"><span class="text-[#2A8A24]">·</span><span>Pelatihan bahasa Jepang dari nol hingga siap wawancara user.</span></li>
+                                                          <li class="flex items-start gap-2"><span class="text-[#2A8A24]">·</span><span>Terbuka untuk lulusan SMA/K, Diploma, atau S1 semua jurusan.</span></li>
+                                                          <li class="flex items-start gap-2"><span class="text-[#2A8A24]">·</span><span>Menambah pengalaman kerja resmi, tabungan masa depan, dan etos industri Jepang.</span></li>
+                                                      </ul>
+                                                <a href="#kontak" class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-[#1B5C20] hover:text-[#2A8A24]">
+                          <span>Konsultasikan Ginou Jisshuu ↗</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                              <div class="program-card relative flex flex-col justify-between border border-[#DAD9D0] bg-[#FAFBF8] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#2A8A24]/60">
+                  <button type="button" aria-expanded="false" class="program-card-btn flex w-full flex-col p-7 text-left sm:p-8">
+                    <div class="flex w-full items-center justify-between gap-2 text-[10px] font-semibold tracking-[0.16em]">
+                      <span class="font-mono tabular-nums text-[#2A8A24]">PROGRAM · 02</span>
+                      <span class="text-[#5B665D]">PEKERJA KETERAMPILAN KHUSUS</span>
+                    </div>
+                                          <span class="mt-5 block font-[var(--font-jp)] text-sm font-medium text-[#2A8A24]">特定技能</span>
+                                        <h3 class="mt-1.5 font-display text-2xl font-medium tracking-tight text-[#141E16]">
+                      Tokutei Ginou (Mandiri)
+                    </h3>
+                    <p class="mt-2 text-sm leading-relaxed text-[#5B665D]">
+                      Jalur pekerja keterampilan khusus (SSW) dengan kontrak kerja hingga 5 tahun+.
+                    </p>
+                    <div class="mt-6 flex w-full items-center justify-between border-t border-[#DAD9D0] pt-4 text-xs font-semibold text-[#141E16]">
+                      <span class="program-toggle-label">Lihat program</span>
+                      <span class="program-toggle-symbol font-mono text-base text-[#2A8A24]">+</span>
+                    </div>
+                  </button>
+                  <div class="program-card-body accordion-panel">
+                    <div>
+                      <div class="border-t border-[#DAD9D0] bg-white px-7 py-5 sm:px-8">
+                                                  <ul class="space-y-2 text-xs leading-relaxed text-[#141E16] sm:text-sm">
+                                                          <li class="flex items-start gap-2"><span class="text-[#2A8A24]">·</span><span>Persiapan sertifikat bahasa (JFT-Basic A2 / JLPT N4) &amp; ujian keterampilan SSW.</span></li>
+                                                          <li class="flex items-start gap-2"><span class="text-[#2A8A24]">·</span><span>Terbuka bagi peserta baru maupun eks-magang Jepang.</span></li>
+                                                          <li class="flex items-start gap-2"><span class="text-[#2A8A24]">·</span><span>Hak kerja dan standar upah setara pekerja lokal Jepang.</span></li>
+                                                      </ul>
+                                                <a href="#kontak" class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-[#1B5C20] hover:text-[#2A8A24]">
+                          <span>Konsultasikan Tokutei Ginou ↗</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                          </div>
+
+            <!-- Materi Pelatihan -->
+            <div class="mt-16 border-t border-[#DAD9D0] pt-12">
+              <div class="mx-auto max-w-2xl text-center">
+                <div class="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+                  <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+                  <span>MATERI PELATIHAN · カリキュラム</span>
+                  <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+                </div>
+                <h3 class="mt-4 font-display text-[clamp(1.6rem,2.8vw,2.2rem)] font-medium leading-snug tracking-[-0.01em] text-[#141E16] text-balance">
+                  Enam materi inti yang dipelajari peserta.
+                </h3>
+              </div>
+
+              <div class="reveal-stagger mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                                  <div class="border border-[#DAD9D0] bg-[#FAFBF8] p-6">
+                    <div class="flex items-baseline justify-between gap-2 border-b border-[#DAD9D0] pb-3">
+                      <span class="font-mono text-xs font-bold tabular-nums text-[#2A8A24]">01</span>
+                      <span class="font-[var(--font-jp)] text-xs text-[#5B665D]">日本語</span>
+                    </div>
+                    <h4 class="mt-4 font-display text-lg font-medium text-[#141E16]">Bahasa Jepang</h4>
+                    <p class="mt-2 text-sm leading-relaxed text-[#5B665D]">Hiragana &amp; Katakana, kosakata, kanji, percakapan sehari-hari (Kaiwa), tata bahasa (Bunkei), dan latihan mendengar (Choukai) hingga level N5–N4.</p>
+                  </div>
+                                  <div class="border border-[#DAD9D0] bg-[#FAFBF8] p-6">
+                    <div class="flex items-baseline justify-between gap-2 border-b border-[#DAD9D0] pb-3">
+                      <span class="font-mono text-xs font-bold tabular-nums text-[#2A8A24]">02</span>
+                      <span class="font-[var(--font-jp)] text-xs text-[#5B665D]">数学</span>
+                    </div>
+                    <h4 class="mt-4 font-display text-lg font-medium text-[#141E16]">Matematika</h4>
+                    <p class="mt-2 text-sm leading-relaxed text-[#5B665D]">Latihan hitung dasar sebagai bekal mengikuti seleksi dan tes perusahaan Jepang.</p>
+                  </div>
+                                  <div class="border border-[#DAD9D0] bg-[#FAFBF8] p-6">
+                    <div class="flex items-baseline justify-between gap-2 border-b border-[#DAD9D0] pb-3">
+                      <span class="font-mono text-xs font-bold tabular-nums text-[#2A8A24]">03</span>
+                      <span class="font-[var(--font-jp)] text-xs text-[#5B665D]">体育</span>
+                    </div>
+                    <h4 class="mt-4 font-display text-lg font-medium text-[#141E16]">Fisik</h4>
+                    <p class="mt-2 text-sm leading-relaxed text-[#5B665D]">Latihan kebugaran dan ketahanan tubuh, meliputi lari, push up, dan sit up.</p>
+                  </div>
+                                  <div class="border border-[#DAD9D0] bg-[#FAFBF8] p-6">
+                    <div class="flex items-baseline justify-between gap-2 border-b border-[#DAD9D0] pb-3">
+                      <span class="font-mono text-xs font-bold tabular-nums text-[#2A8A24]">04</span>
+                      <span class="font-[var(--font-jp)] text-xs text-[#5B665D]">面接</span>
+                    </div>
+                    <h4 class="mt-4 font-display text-lg font-medium text-[#141E16]">Wawancara</h4>
+                    <p class="mt-2 text-sm leading-relaxed text-[#5B665D]">Simulasi wawancara kerja, perkenalan diri (Jikoshoukai), dan etika menjawab pertanyaan user.</p>
+                  </div>
+                                  <div class="border border-[#DAD9D0] bg-[#FAFBF8] p-6">
+                    <div class="flex items-baseline justify-between gap-2 border-b border-[#DAD9D0] pb-3">
+                      <span class="font-mono text-xs font-bold tabular-nums text-[#2A8A24]">05</span>
+                      <span class="font-[var(--font-jp)] text-xs text-[#5B665D]">文化</span>
+                    </div>
+                    <h4 class="mt-4 font-display text-lg font-medium text-[#141E16]">Budaya Jepang</h4>
+                    <p class="mt-2 text-sm leading-relaxed text-[#5B665D]">Kehidupan dan kebiasaan sehari-hari di Jepang agar peserta cepat beradaptasi.</p>
+                  </div>
+                                  <div class="border border-[#DAD9D0] bg-[#FAFBF8] p-6">
+                    <div class="flex items-baseline justify-between gap-2 border-b border-[#DAD9D0] pb-3">
+                      <span class="font-mono text-xs font-bold tabular-nums text-[#2A8A24]">06</span>
+                      <span class="font-[var(--font-jp)] text-xs text-[#5B665D]">規律</span>
+                    </div>
+                    <h4 class="mt-4 font-display text-lg font-medium text-[#141E16]">Disiplin &amp; Mental</h4>
+                    <p class="mt-2 text-sm leading-relaxed text-[#5B665D]">Penanaman kedisiplinan, tanggung jawab, dan mental kerja profesional.</p>
+                  </div>
+                              </div>
+            </div>
+
+            <!-- Manfaat Program -->
+            <div class="mt-16 border-t border-[#DAD9D0] pt-12">
+              <div class="mx-auto max-w-2xl text-center">
+                <div class="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+                  <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+                  <span>MANFAAT PROGRAM · メリット</span>
+                  <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+                </div>
+                <h3 class="mt-4 font-display text-[clamp(1.6rem,2.8vw,2.2rem)] font-medium leading-snug tracking-[-0.01em] text-[#141E16] text-balance">
+                  Kontrak kerja resmi 3 hingga 5 tahun di Jepang.
+                </h3>
+                <p class="mt-3 font-display text-base italic text-[#5B665D]">
+                  Kesempatan bekerja secara resmi dan profesional dengan fasilitas yang menunjang kesejahteraan peserta.
+                </p>
+              </div>
+
+                            <div class="mt-10 grid grid-cols-1 gap-4 md:grid-cols-2">
+                                                      <div class="flex items-start gap-3 border border-[#DAD9D0] bg-white p-5 text-sm leading-relaxed text-[#5B665D]">
+                      <span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">01</span>
+                      <span>Mendapat fasilitas tempat tinggal yang layak dan nyaman (apartemen atau akomodasi setara) sepanjang masa kerja di perusahaan Jepang.</span>
+                    </div>
+                                                                        <div class="flex items-start gap-3 border border-[#DAD9D0] bg-white p-5 text-sm leading-relaxed text-[#5B665D]">
+                      <span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">02</span>
+                      <span>Mendapat uang saku atau gaji minimal Rp 15.000.000 per bulan, ditambah bonus dan kesempatan mendapatkan pendapatan tambahan melalui kerja lembur.</span>
+                    </div>
+                                                                        <div class="flex items-start gap-3 border border-[#DAD9D0] bg-white p-5 text-sm leading-relaxed text-[#5B665D]">
+                      <span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">03</span>
+                      <span>Mendapat asuransi kesehatan serta asuransi kecelakaan kerja sesuai ketentuan yang berlaku di Jepang.</span>
+                    </div>
+                                                                        <div class="flex items-start gap-3 border border-[#DAD9D0] bg-white p-5 text-sm leading-relaxed text-[#5B665D]">
+                      <span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">04</span>
+                      <span>Setelah masa kontrak berakhir, memperoleh tunjangan asuransi tambahan sebesar Rp 50.000.000 – Rp 100.000.000.</span>
+                    </div>
+                                                                        <div class="flex items-start gap-3 border border-[#DAD9D0] bg-white p-5 text-sm leading-relaxed text-[#5B665D]">
+                      <span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">05</span>
+                      <span>Menerima sertifikat kompetensi sesuai bidang pekerjaan yang dijalani sebagai bukti keterampilan yang diakui secara profesional.</span>
+                    </div>
+                                                                        <div class="flex items-start gap-3 border border-[#DAD9D0] bg-white p-5 text-sm leading-relaxed text-[#5B665D]">
+                      <span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">06</span>
+                      <span>Peningkatan etos kerja internasional.</span>
+                    </div>
+                                                                        <div class="md:col-span-2 flex justify-center bg-white">
+                      <div class="flex w-full items-start gap-3 border border-[#DAD9D0] bg-white p-5 text-sm leading-relaxed text-[#5B665D] md:w-1/2">
+                        <span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">07</span>
+                        <span>Membantu membangun disiplin, budaya kerja, serta keterampilan berstandar global yang dapat diterapkan kembali di dunia kerja Indonesia.</span>
+                      </div>
+                    </div>
+                                                </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 · Testimoni Alumni -->
+      <section id="testimoni" class="relative overflow-hidden border-b border-[#DAD9D0] bg-[#F7F6F0] py-20 lg:py-28">
+        <img
+          src="/assets/images/torii_sakura_fuji_dim.webp"
+          alt=""
+          aria-hidden="true"
+          referrerpolicy="no-referrer"
+          class="pointer-events-none absolute inset-0 h-full w-full object-cover object-[center_40%] opacity-30 sm:opacity-45 lg:object-center lg:opacity-55"
+        />
+        <div class="bg-wagara-seigaiha pointer-events-none absolute inset-0 opacity-10 sm:opacity-15" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-white/90 via-[#F7F6F0]/80 to-white/90 sm:from-white/60 sm:via-[#F7F6F0]/40 sm:to-white/60 lg:from-white/45 lg:via-[#F7F6F0]/30 lg:to-white/45" aria-hidden="true"></div>
+        <svg
+          class="pointer-events-none absolute top-12 right-6 hidden h-40 w-40 text-[#2A8A24] opacity-[0.12] md:block lg:right-14"
+          viewBox="0 0 160 160"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          aria-hidden="true"
+        >
+          <path d="M118 42A48 48 0 1 0 124 98" stroke-linecap="round" />
+          <circle cx="80" cy="80" r="34" stroke-width="0.9" stroke-dasharray="4 5" />
+        </svg>
+        <svg
+          class="pointer-events-none absolute bottom-12 left-6 hidden h-36 w-36 text-[#1B5C20] opacity-[0.12] lg:block lg:left-14"
+          viewBox="0 0 150 150"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.15"
+          aria-hidden="true"
+        >
+          <path d="M24 92L74 74L118 32L96 86L128 96L74 102L46 122L58 88Z" stroke-linejoin="round" />
+          <path d="M74 74L74 102M96 86L74 74" />
+          <path d="M118 32L132 38" stroke-linecap="round" />
+        </svg>
+
+        <div class="relative mx-auto max-w-5xl px-4 sm:px-8 lg:px-12">
+          <div class="reveal-section">
+            <div class="mx-auto max-w-2xl text-center">
+              <div class="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+                <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+                <span>04 · TESTIMONI ALUMNI · 卒業生の声</span>
+                <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+              </div>
+              <h2 class="mt-4 font-display text-[clamp(2rem,3.6vw,3rem)] font-medium leading-[1.12] tracking-[-0.02em] text-[#141E16] text-balance">
+                Jejak lulusan di berbagai prefektur Jepang.
+              </h2>
+              <p class="mt-2 font-display text-base italic text-[#5B665D]">
+                Kesan selama pembinaan hingga informasi bidang pekerjaan saat ini.
+              </p>
+            </div>
+
+                          <div id="testi-stage" class="mt-12 transition-opacity duration-300">
+                <div class="flex items-center justify-center gap-6 sm:gap-14">
+                  <button
+                    id="testi-prev"
+                    type="button"
+                    aria-label="Testimoni sebelumnya"
+                    class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#1B5C20] text-white shadow-sm transition-all duration-150 hover:scale-105 hover:bg-[#2A8A24]"
+                  >
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M15 18l-6-6 6-6" />
+                    </svg>
+                  </button>
+
+                  <div class="relative flex h-40 w-40 items-center justify-center sm:h-48 sm:w-48">
+                    <div class="pointer-events-none absolute -inset-2.5 rounded-full border border-[#2A8A24]/35" aria-hidden="true"></div>
+                    <div class="relative h-full w-full overflow-hidden rounded-full border-2 border-[#1B5C20]/30 bg-white shadow-md">
+                      <img
+                        id="testi-photo"
+                        src=""
+                        alt="Riko Ginting — Pengolahan Makanan"
+                        referrerpolicy="no-referrer"
+                        class="hidden h-full w-full object-cover object-center"
+                      />
+                      <div
+                        id="testi-photo-fallback"
+                        class="flex h-full w-full flex-col items-center justify-center bg-[#1B5C20] p-4 text-center text-white"
+                        style="background: radial-gradient(circle at 30% 25%, rgba(198, 243, 191, 0.22), transparent 60%), linear-gradient(155deg, #1B5C20 0%, #24782B 100%);"
+                      >
+                        <span id="testi-jp-badge" class="font-[var(--font-jp)] text-[11px] tracking-[0.16em] text-[#C6F3BF]">食品製造</span>
+                        <span id="testi-initials" class="mt-1 font-display text-4xl font-normal tracking-wide text-white sm:text-5xl">RG</span>
+                        <span id="testi-photo-badge" class="mt-1 font-mono text-[10px] tracking-[0.16em] text-[#D8F7D3]">ALUMNI · 01</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <button
+                    id="testi-next"
+                    type="button"
+                    aria-label="Testimoni berikutnya"
+                    class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#1B5C20] text-white shadow-sm transition-all duration-150 hover:scale-105 hover:bg-[#2A8A24]"
+                  >
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M9 18l6-6-6-6" />
+                    </svg>
+                  </button>
+                </div>
+
+                <div class="mx-auto mt-8 max-w-3xl border border-[#DAD9D0] bg-white p-7 text-center sm:p-10">
+                  <div class="flex flex-wrap items-center justify-center gap-3 text-xs">
+                    <h3 id="testi-name" class="font-display text-2xl font-medium text-[#141E16]">Riko Ginting</h3>
+                    <span aria-hidden="true" class="text-[#2A8A24]">·</span>
+                    <span id="testi-program" class="font-semibold text-[#2A8A24]">Program Ginou Jisshuu · Alumni Medan</span>
+                  </div>
+
+                  <blockquote
+                    id="testi-quote"
+                    class="mt-5 font-display text-[clamp(1.25rem,2.1vw,1.65rem)] font-normal leading-[1.45] text-[#141E16]"
+                  >
+                    “Pembelajaran bahasa dari dasar dan pembiasaan disiplin 5S di LPK Yotsu Bagumi membuat saya cepat beradaptasi saat mulai bekerja di pabrik pengolahan makanan di Aichi.”
+                  </blockquote>
+
+                  <dl class="mt-7 grid grid-cols-1 gap-4 border-t border-[#DAD9D0] pt-6 text-left text-xs sm:grid-cols-3">
+                    <div>
+                      <dt class="text-[#5B665D]">Bidang Pekerjaan</dt>
+                      <dd id="testi-job" class="mt-1 font-semibold text-[#141E16]">Pengolahan Makanan</dd>
+                    </div>
+                    <div>
+                      <dt class="text-[#5B665D]">Penempatan</dt>
+                      <dd id="testi-location" class="mt-1 font-medium text-[#141E16]">Prefektur Aichi, Jepang</dd>
+                    </div>
+                    <div>
+                      <dt class="text-[#5B665D]">Status Kerja</dt>
+                      <dd id="testi-status" class="mt-1 font-mono font-semibold text-[#2A8A24]">Aktif · Berangkat 2024</dd>
+                    </div>
+                  </dl>
+
+                  <div class="mt-6 flex items-center justify-between border-t border-[#DAD9D0] pt-4 text-xs">
+                    <span id="testi-counter" class="font-mono font-semibold tabular-nums text-[#5B665D]">
+                      01 / 05
+                    </span>
+                    <a href="#kontak" class="font-bold text-[#1B5C20] hover:text-[#2A8A24]">
+                      Mulai konsultasi program ini ↗
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                role="tablist"
+                aria-label="Pilih testimoni alumni"
+                class="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-5"
+              >
+                                  <button
+                    type="button"
+                    data-testi-index="0"
+                    class="testi-tab flex flex-col border border-[#2A8A24] bg-[#EAF4E8]/80 px-4 py-3 text-left transition-colors hover:border-[#2A8A24]/60"
+                  >
+                    <span class="font-mono text-[11px] font-bold tabular-nums text-[#2A8A24]">01</span>
+                    <span class="mt-1 text-xs font-semibold text-[#141E16] truncate">Riko Ginting</span>
+                    <span class="text-[11px] text-[#5B665D] truncate">Pengolahan Makanan</span>
+                  </button>
+                                  <button
+                    type="button"
+                    data-testi-index="1"
+                    class="testi-tab flex flex-col border border-[#DAD9D0] bg-white px-4 py-3 text-left transition-colors hover:border-[#2A8A24]/60"
+                  >
+                    <span class="font-mono text-[11px] font-bold tabular-nums text-[#2A8A24]">02</span>
+                    <span class="mt-1 text-xs font-semibold text-[#141E16] truncate">Putri Sembiring</span>
+                    <span class="text-[11px] text-[#5B665D] truncate">Perawat Lansia (Kaigo)</span>
+                  </button>
+                                  <button
+                    type="button"
+                    data-testi-index="2"
+                    class="testi-tab flex flex-col border border-[#DAD9D0] bg-white px-4 py-3 text-left transition-colors hover:border-[#2A8A24]/60"
+                  >
+                    <span class="font-mono text-[11px] font-bold tabular-nums text-[#2A8A24]">03</span>
+                    <span class="mt-1 text-xs font-semibold text-[#141E16] truncate">Daniel Tarigan</span>
+                    <span class="text-[11px] text-[#5B665D] truncate">Manufaktur &amp; Mesin</span>
+                  </button>
+                                  <button
+                    type="button"
+                    data-testi-index="3"
+                    class="testi-tab flex flex-col border border-[#DAD9D0] bg-white px-4 py-3 text-left transition-colors hover:border-[#2A8A24]/60"
+                  >
+                    <span class="font-mono text-[11px] font-bold tabular-nums text-[#2A8A24]">04</span>
+                    <span class="mt-1 text-xs font-semibold text-[#141E16] truncate">Andika Barus</span>
+                    <span class="text-[11px] text-[#5B665D] truncate">Konstruksi Bangunan</span>
+                  </button>
+                                  <button
+                    type="button"
+                    data-testi-index="4"
+                    class="testi-tab flex flex-col border border-[#DAD9D0] bg-white px-4 py-3 text-left transition-colors hover:border-[#2A8A24]/60"
+                  >
+                    <span class="font-mono text-[11px] font-bold tabular-nums text-[#2A8A24]">05</span>
+                    <span class="mt-1 text-xs font-semibold text-[#141E16] truncate">Sari Purba</span>
+                    <span class="text-[11px] text-[#5B665D] truncate">Pertanian Modern</span>
+                  </button>
+                              </div>
+                      </div>
+        </div>
+      </section>
+
+      <!-- 05 · Alur Keberangkatan & 06 · Galeri Triptych -->
+      <section id="alur" class="relative overflow-hidden border-b border-[#DAD9D0] bg-white py-20 lg:py-28">
+        <div class="bg-wagara-shippo pointer-events-none absolute inset-0 opacity-40" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.95)_40%,rgba(255,255,255,0.55)_100%)]" aria-hidden="true"></div>
+        <svg
+          class="pointer-events-none absolute top-10 right-6 hidden h-36 w-40 text-[#2A8A24] opacity-[0.11] lg:block lg:right-12"
+          viewBox="0 0 160 140"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.3"
+          aria-hidden="true"
+        >
+          <path d="M22 34C56 42 104 42 138 34" stroke-linecap="round" />
+          <path d="M32 48H128" />
+          <path d="M52 40V116M108 40V116" stroke-linecap="round" />
+          <path d="M80 39V48" />
+        </svg>
+        <svg
+          class="pointer-events-none absolute bottom-14 left-6 hidden h-36 w-36 text-[#1B5C20] opacity-[0.12] lg:block lg:left-12"
+          viewBox="0 0 140 140"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.15"
+          aria-hidden="true"
+        >
+          <path d="M70 18L122 70L70 122L18 70Z" />
+          <circle cx="70" cy="70" r="24" />
+          <path d="M70 46V94M46 70H94" stroke-dasharray="2 3" />
+        </svg>
+
+        <div class="relative mx-auto max-w-6xl px-4 sm:px-8 lg:px-12">
+          <div class="reveal-section">
+            <div class="mx-auto max-w-2xl text-center">
+              <div class="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+                <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+                <span>05 · ALUR KEBERANGKATAN · 入学から出発まで</span>
+                <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+              </div>
+              <h2 class="mt-4 font-display text-[clamp(2rem,3.6vw,3rem)] font-medium leading-[1.12] tracking-[-0.02em] text-[#141E16] text-balance">
+                Tahapan terarah dari pendaftaran hingga terbang.
+              </h2>
+            </div>
+
+            <ol class="reveal-stagger mt-12 grid grid-cols-1 gap-px border border-[#DAD9D0] bg-[#DAD9D0] md:grid-cols-2 lg:grid-cols-5">
+              <li class="flex flex-col justify-between bg-[#FAFBF8] p-6">
+                <div>
+                  <div class="flex items-center justify-between border-b border-[#DAD9D0] pb-3">
+                    <span class="font-mono text-sm font-bold tabular-nums text-[#2A8A24]">01</span>
+                    <span class="font-[var(--font-jp)] text-xs text-[#5B665D]">登録</span>
+                  </div>
+                  <h3 class="mt-4 font-display text-lg font-medium text-[#141E16]">Pendaftaran</h3>
+                  <p class="mt-2 text-xs leading-relaxed text-[#5B665D]">
+                    Konsultasi syarat &amp; penyerahan berkas awal (KTP, KK, Akta, Ijazah).
+                  </p>
+                </div>
+              </li>
+
+              <li class="flex flex-col justify-between bg-[#FAFBF8] p-6">
+                <div>
+                  <div class="flex items-center justify-between border-b border-[#DAD9D0] pb-3">
+                    <span class="font-mono text-sm font-bold tabular-nums text-[#2A8A24]">02</span>
+                    <span class="font-[var(--font-jp)] text-xs text-[#5B665D]">基礎訓練</span>
+                  </div>
+                  <h3 class="mt-4 font-display text-lg font-medium text-[#141E16]">Pelatihan Dasar</h3>
+                  <p class="mt-2 text-xs leading-relaxed text-[#5B665D]">
+                    Belajar bahasa Jepang dasar, disiplin waktu, dan kebugaran fisik.
+                  </p>
+                </div>
+              </li>
+
+              <li class="flex flex-col justify-between bg-[#FAFBF8] p-6">
+                <div>
+                  <div class="flex items-center justify-between border-b border-[#DAD9D0] pb-3">
+                    <span class="font-mono text-sm font-bold tabular-nums text-[#2A8A24]">03</span>
+                    <span class="font-[var(--font-jp)] text-xs text-[#5B665D]">面接練習</span>
+                  </div>
+                  <h3 class="mt-4 font-display text-lg font-medium text-[#141E16]">Pelatihan Lanjutan</h3>
+                  <p class="mt-2 text-xs leading-relaxed text-[#5B665D]">
+                    Pendalaman percakapan kerja dan simulasi wawancara user.
+                  </p>
+                </div>
+              </li>
+
+              <li class="flex flex-col justify-between bg-[#FAFBF8] p-6">
+                <div>
+                  <div class="flex items-center justify-between border-b border-[#DAD9D0] pb-3">
+                    <span class="font-mono text-sm font-bold tabular-nums text-[#2A8A24]">04</span>
+                    <span class="font-[var(--font-jp)] text-xs text-[#5B665D]">面接・健診</span>
+                  </div>
+                  <h3 class="mt-4 font-display text-lg font-medium text-[#141E16]">Wawancara &amp; MCU</h3>
+                  <p class="mt-2 text-xs leading-relaxed text-[#5B665D]">
+                    Seleksi bersama perusahaan Jepang dan pemeriksaan kesehatan.
+                  </p>
+                </div>
+              </li>
+
+              <li class="flex flex-col justify-between bg-[#FAFBF8] p-6">
+                <div>
+                  <div class="flex items-center justify-between border-b border-[#DAD9D0] pb-3">
+                    <span class="font-mono text-sm font-bold tabular-nums text-[#2A8A24]">05</span>
+                    <span class="font-[var(--font-jp)] text-xs text-[#5B665D]">書類・出発</span>
+                  </div>
+                  <h3 class="mt-4 font-display text-lg font-medium text-[#141E16]">Dokumen &amp; Berangkat</h3>
+                  <p class="mt-2 text-xs leading-relaxed text-[#5B665D]">
+                    Pengurusan paspor, CoE, visa kerja, hingga keberangkatan.
+                  </p>
+                </div>
+              </li>
+            </ol>
+
+            <!-- Gallery Triptych Subsection -->
+            <div id="galeri" class="mt-20 pt-14 border-t border-[#DAD9D0]">
+              <div class="mx-auto max-w-2xl text-center">
+                <div class="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+                  <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+                  <span>06 · GALERI KEGIATAN · ギャラリー</span>
+                  <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+                </div>
+                <h2 class="mt-4 font-display text-[clamp(1.85rem,3.4vw,2.75rem)] font-medium leading-[1.14] tracking-[-0.02em] text-[#141E16]">
+                  Dokumentasi kegiatan &amp; kehidupan di Jepang.
+                </h2>
+                <p class="mt-2 font-display text-base italic text-[#5B665D]">
+                  Cuplikan kebersamaan siswa di Medan dan aktivitas alumni di Jepang.
+                </p>
+              </div>
+
+                              <div id="triptych-grid" class="relative mt-12 grid grid-cols-1 items-center gap-5 transition-opacity duration-200 md:grid-cols-12">
+                                      <a
+                      href="/galeri?item=item-2"
+                      class="group relative block overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8] md:col-span-3"
+                    >
+                      <img
+                        src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.48__2__c6123158.webp"
+                        alt="Tim Pengajar &amp; Staf Resmi LPK Yotsu Bagumi"
+                        referrerpolicy="no-referrer"
+                        class="aspect-[4/3] w-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
+                      />
+                      <div class="bg-white px-4 py-3 text-left border-t border-[#DAD9D0]">
+                        <span class="block font-display text-sm font-medium text-[#141E16]">Tim Pengajar &amp; Staf Resmi LPK Yotsu Bagumi</span>
+                      </div>
+                    </a>
+                  
+                                      <div class="relative md:col-span-6">
+                      <div
+                        aria-hidden="true"
+                        class="pointer-events-none absolute -top-3 -right-3 bottom-3 left-3 hidden border border-[#2A8A24]/45 sm:block"
+                      ></div>
+                      <a
+                        href="/galeri?item=item-1"
+                        class="group relative block overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8] shadow-sm"
+                      >
+                        <img
+                          src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.47__2__638c53aa.webp"
+                          alt="Kunjungan Kuil Shizuoka Sengen, Jepang"
+                          referrerpolicy="no-referrer"
+                          class="aspect-[4/3] w-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03] md:aspect-[6/5]"
+                        />
+                        <div class="flex items-center justify-between border-t border-[#DAD9D0] bg-white px-5 py-3.5">
+                          <span class="font-display text-base font-medium text-[#141E16]">
+                            Kunjungan Kuil Shizuoka Sengen, Jepang
+                          </span>
+                          <span class="text-xs font-semibold text-[#2A8A24] shrink-0">Lihat ↗</span>
+                        </div>
+                      </a>
+                    </div>
+                  
+                                      <a
+                      href="/galeri?item=item-3"
+                      class="group relative block overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8] md:col-span-3"
+                    >
+                      <img
+                        src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.48__1__b314ba55.webp"
+                        alt="Penyerahan Kontrak Kerja &amp; Pendampingan Orang Tua"
+                        referrerpolicy="no-referrer"
+                        class="aspect-[4/3] w-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
+                      />
+                      <div class="bg-white px-4 py-3 text-left border-t border-[#DAD9D0]">
+                        <span class="block font-display text-sm font-medium text-[#141E16]">Penyerahan Kontrak Kerja &amp; Pendampingan Orang Tua</span>
+                      </div>
+                    </a>
+                                  </div>
+              
+              <div class="mt-8 flex flex-col items-center gap-5">
+                <a
+                  href="/galeri"
+                  class="inline-flex min-h-[44px] items-center gap-2 border border-[#1B5C20] bg-white px-6 py-2.5 text-xs font-bold tracking-wide text-[#1B5C20] transition-colors hover:bg-[#1B5C20] hover:text-white"
+                >
+                  <span>Buka Semua Galeri Foto Kegiatan</span>
+                  <span>↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07 · Profil Lembaga & 08 · FAQ Accordion -->
+      <section id="profile" class="relative overflow-hidden border-b border-[#DAD9D0] bg-[#FAFBF8] py-20 lg:py-24">
+        <div class="bg-wagara-kikko pointer-events-none absolute inset-0 opacity-45" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#FAFBF8]/80 via-[#FAFBF8]/65 to-[#FAFBF8]/85" aria-hidden="true"></div>
+        <svg
+          class="pointer-events-none absolute top-10 right-6 hidden h-52 w-36 text-[#1B5C20] opacity-[0.11] lg:block lg:right-12"
+          viewBox="0 0 140 210"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.2"
+          aria-hidden="true"
+        >
+          <path d="M88 196V24M104 196V42" stroke-linecap="round" />
+          <path d="M83 68H93M83 118H93M83 164H93M99 88H109M99 138H109" />
+          <path d="M88 68C64 58 50 42 42 28C58 34 74 48 88 68Z" />
+          <path d="M88 94C62 96 42 106 30 120C48 118 68 110 88 94Z" />
+          <path d="M104 88C118 72 128 54 134 38C122 50 112 68 104 88Z" />
+        </svg>
+        <svg
+          class="pointer-events-none absolute bottom-14 left-6 hidden h-36 w-36 text-[#2A8A24] opacity-[0.12] lg:block lg:left-12"
+          viewBox="0 0 140 140"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.2"
+          aria-hidden="true"
+        >
+          <rect x="26" y="26" width="88" height="88" rx="6" />
+          <rect x="34" y="34" width="72" height="72" rx="3" stroke-dasharray="3 3" />
+          <circle cx="70" cy="70" r="16" />
+        </svg>
+
+        <div class="relative mx-auto max-w-6xl px-4 sm:px-8 lg:px-12">
+          <div class="reveal-section">
+            <div class="grid grid-cols-1 gap-10 lg:grid-cols-12">
+              <div class="lg:col-span-4">
+                <div class="flex items-center gap-3 text-[11px] font-semibold tracking-[0.18em] text-[#2A8A24]">
+                  <span class="inline-block h-[1px] w-7 bg-[#2A8A24]" aria-hidden="true"></span>
+                  <span>07 · PROFIL LEMBAGA</span>
+                </div>
+                <h2 class="mt-4 font-display text-[clamp(1.85rem,3.2vw,2.65rem)] font-normal leading-[1.15] tracking-[-0.02em] text-[#141E16] text-balance">
+                  Identitas &amp; legalitas resmi lembaga.
+                </h2>
+                <p class="mt-3 text-sm leading-relaxed text-[#5B665D]">
+                  Data resmi Lembaga Pelatihan Keterampilan (LPK) Yotsu Bagumi Medan di Pancur Batu, Deli Serdang.
+                </p>
+              </div>
+
+              <div class="border border-[#DAD9D0] bg-white p-6 sm:p-8 lg:col-span-8">
+                <dl class="divide-y divide-[#DAD9D0]">
+                  <div class="grid grid-cols-1 gap-2 py-3.5 first:pt-0 sm:grid-cols-12 sm:gap-6">
+                    <dt class="text-sm font-semibold text-[#141E16] sm:col-span-4">Nama Lembaga</dt>
+                    <dd class="text-sm leading-relaxed text-[#5B665D] sm:col-span-8">
+                      Lembaga Pelatihan Keterampilan (LPK) Yotsu Bagumi Medan (四つ葉組メダン)
+                    </dd>
+                  </div>
+                  <div class="grid grid-cols-1 gap-2 py-3.5 sm:grid-cols-12 sm:gap-6">
+                    <dt class="text-sm font-semibold text-[#141E16] sm:col-span-4">SK Kemenkumham RI</dt>
+                    <dd class="text-sm leading-relaxed text-[#5B665D] sm:col-span-8">
+                      Terdaftar Resmi di Kementerian Hukum dan HAM RI (SK AHU Tahun 2024)
+                    </dd>
+                  </div>
+                  <div class="grid grid-cols-1 gap-2 py-3.5 sm:grid-cols-12 sm:gap-6">
+                    <dt class="text-sm font-semibold text-[#141E16] sm:col-span-4">Program Pelatihan</dt>
+                    <dd class="text-sm leading-relaxed text-[#5B665D] sm:col-span-8">
+                      Ginou Jisshuu (Technical Intern Training / Magang) · Tokutei Ginou (Specified Skilled Workers)
+                    </dd>
+                  </div>
+                  <div class="grid grid-cols-1 gap-2 py-3.5 sm:grid-cols-12 sm:gap-6">
+                    <dt class="text-sm font-semibold text-[#141E16] sm:col-span-4">Persyaratan Umum</dt>
+                    <dd class="text-sm leading-relaxed text-[#5B665D] sm:col-span-8">
+                      Pendidikan min. SMA/K, Diploma, atau S1 semua jurusan · Usia 17 – 30 tahun · Tinggi min. 150 cm (Perempuan) / 160 cm (Laki-laki) · Sehat jasmani rohani, tidak bertindik & tidak bertato.
+                    </dd>
+                  </div>
+                  <div class="grid grid-cols-1 gap-2 py-3.5 sm:grid-cols-12 sm:gap-6">
+                    <dt class="text-sm font-semibold text-[#141E16] sm:col-span-4">Alamat Kantor LPK</dt>
+                    <dd class="text-sm leading-relaxed text-[#5B665D] sm:col-span-8">
+                      Jl. Tuntungan Gg. Ginting Ceria Dusun IV, Desa / Kelurahan Baru, Kec. Pancur Batu, Kab. Deli Serdang, Provinsi Sumatera Utara 20353
+                    </dd>
+                  </div>
+                  <div class="grid grid-cols-1 gap-2 py-3.5 sm:grid-cols-12 sm:gap-6">
+                    <dt class="text-sm font-semibold text-[#141E16] sm:col-span-4">Jam Pelayanan</dt>
+                    <dd class="text-sm leading-relaxed text-[#5B665D] sm:col-span-8">
+                      Senin – Jumat: 08.00 – 17.00 WIB · Sabtu: 09.00 – 14.00 WIB
+                    </dd>
+                  </div>
+                  <div class="grid grid-cols-1 gap-2 pt-3.5 sm:grid-cols-12 sm:gap-6">
+                    <dt class="text-sm font-semibold text-[#141E16] sm:col-span-4">Kontak Resmi</dt>
+                    <dd class="text-sm leading-relaxed text-[#5B665D] sm:col-span-8">
+                      Admin 1: 0821-7407-0452 · Admin 2: 0887-4608-9638 · Email: Lpk.Yotsubagumi@gmail.com
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+
+            <!-- Profil Singkat, Visi & Misi -->
+            <div class="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-12">
+              <div class="border border-[#DAD9D0] bg-white p-6 sm:p-8 lg:col-span-12">
+                <span class="text-[11px] font-semibold tracking-[0.18em] text-[#2A8A24]">PROFIL SINGKAT</span>
+                <p class="mt-3 text-sm leading-[1.8] text-[#5B665D]">
+                  LPK Yotsu Bagumi Medan adalah lembaga pelatihan keterampilan kerja yang berkomitmen membentuk tenaga kerja terampil, disiplin, dan siap bersaing di dunia kerja nasional maupun internasional, khususnya program penempatan kerja ke Jepang. Kami memberikan pelatihan yang terstruktur, berorientasi pada kebutuhan industri, serta membentuk karakter, etos kerja, dan mental profesional peserta didik.
+                </p>
+              </div>
+
+              <div class="border border-[#DAD9D0] border-t-2 border-t-[#1B5C20] bg-white p-6 sm:p-8 lg:col-span-5">
+                <div class="flex items-center gap-3 text-[11px] font-semibold tracking-[0.18em] text-[#2A8A24]">
+                  <span class="inline-block h-[1px] w-7 bg-[#2A8A24]" aria-hidden="true"></span>
+                  <span>VISI</span>
+                </div>
+                <p class="mt-3 font-display text-lg leading-relaxed text-[#141E16]">
+                  Menjadi lembaga pelatihan kerja yang profesional, terpercaya, dan unggul dalam membentuk tenaga kerja berkualitas dan berdaya saing global.
+                </p>
+              </div>
+
+              <div class="border border-[#DAD9D0] border-t-2 border-t-[#2A8A24] bg-white p-6 sm:p-8 lg:col-span-7">
+                <div class="flex items-center gap-3 text-[11px] font-semibold tracking-[0.18em] text-[#2A8A24]">
+                  <span class="inline-block h-[1px] w-7 bg-[#2A8A24]" aria-hidden="true"></span>
+                  <span>MISI</span>
+                </div>
+                <ul class="mt-4 space-y-3 text-sm leading-relaxed text-[#5B665D]">
+                                      <li class="flex items-start gap-3">
+                      <span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">01</span>
+                      <span>Menyelenggarakan pelatihan keterampilan kerja yang sistematis dan berkualitas.</span>
+                    </li>
+                                      <li class="flex items-start gap-3">
+                      <span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">02</span>
+                      <span>Membekali peserta dengan kemampuan teknis dan soft skill.</span>
+                    </li>
+                                      <li class="flex items-start gap-3">
+                      <span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">03</span>
+                      <span>Menanamkan kedisiplinan, tanggung jawab, dan etos kerja tinggi.</span>
+                    </li>
+                                      <li class="flex items-start gap-3">
+                      <span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">04</span>
+                      <span>Membantu proses persiapan kerja hingga penempatan kerja di Jepang.</span>
+                    </li>
+                                  </ul>
+              </div>
+            </div>
+
+            <!-- 08 · FAQ Accordion -->
+            <div id="faq" class="mt-20 border-t border-[#DAD9D0] pt-16 grid grid-cols-1 gap-10 lg:grid-cols-12">
+              <div class="lg:col-span-4">
+                <div class="flex items-center gap-3 text-[11px] font-semibold tracking-[0.18em] text-[#2A8A24]">
+                  <span class="inline-block h-[1px] w-7 bg-[#2A8A24]" aria-hidden="true"></span>
+                  <span>08 · PERTANYAAN UMUM (FAQ)</span>
+                </div>
+                <h2 class="mt-4 font-display text-[clamp(1.85rem,3.2vw,2.65rem)] font-medium leading-tight tracking-[-0.02em] text-[#141E16] text-balance">
+                  Pertanyaan yang sering diajukan calon peserta.
+                </h2>
+                <p class="mt-3 text-sm leading-relaxed text-[#5B665D]">
+                  Klik pertanyaan di samping untuk melihat jawaban singkat seputar syarat, asrama, dana talangan, dan pendaftaran.
+                </p>
+              </div>
+
+              <div class="divide-y divide-[#DAD9D0] border border-[#DAD9D0] bg-white px-6 lg:col-span-8">
+                                  <div>
+                    <button
+                      type="button"
+                      aria-expanded="false"
+                      class="faq-btn flex min-h-[58px] w-full items-center justify-between gap-6 py-4 text-left transition-colors hover:text-[#2A8A24]"
+                    >
+                      <span class="font-display text-base font-medium text-[#141E16]">
+                        Apa persyaratan mengikuti Program Kerja ke Jepang?
+                      </span>
+                      <svg class="faq-chevron ml-1 h-5 w-5 shrink-0 text-[#5B665D] transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">
+                        <path d="M6 9l6 6 6-6" />
+                      </svg>
+                    </button>
+                    <div class="faq-body accordion-panel">
+                      <div>
+                        <div class="space-y-1 pb-5 text-sm leading-relaxed text-[#5B665D]">
+                                                                                    <span class="block">Laki-laki/Perempuan; pendidikan SMA/SMK sederajat, Diploma, atau Sarjana; usia minimal 18 tahun dan maksimal 30 tahun; tinggi badan minimal 160 cm (laki-laki) dan 150 cm (perempuan); tidak cacat fisik, tidak buta warna, tidak rabun, tidak bertindik, dan tidak bertato; sehat jasmani dan rohani serta bebas NARKOBA.</span>
+                                                                              </div>
+                      </div>
+                    </div>
+                  </div>
+                                  <div>
+                    <button
+                      type="button"
+                      aria-expanded="false"
+                      class="faq-btn flex min-h-[58px] w-full items-center justify-between gap-6 py-4 text-left transition-colors hover:text-[#2A8A24]"
+                    >
+                      <span class="font-display text-base font-medium text-[#141E16]">
+                        Apa saja bidang kerja yang tersedia?
+                      </span>
+                      <svg class="faq-chevron ml-1 h-5 w-5 shrink-0 text-[#5B665D] transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">
+                        <path d="M6 9l6 6 6-6" />
+                      </svg>
+                    </button>
+                    <div class="faq-body accordion-panel">
+                      <div>
+                        <div class="space-y-1 pb-5 text-sm leading-relaxed text-[#5B665D]">
+                                                                                    <span class="block">Perawat Lansia (Kaigo), Pertanian, Pengolahan Makanan, Restoran, Pabrik/Industri, Konstruksi, Peternakan, Perhotelan, dan Building Cleaning.</span>
+                                                                              </div>
+                      </div>
+                    </div>
+                  </div>
+                                  <div>
+                    <button
+                      type="button"
+                      aria-expanded="false"
+                      class="faq-btn flex min-h-[58px] w-full items-center justify-between gap-6 py-4 text-left transition-colors hover:text-[#2A8A24]"
+                    >
+                      <span class="font-display text-base font-medium text-[#141E16]">
+                        Apa saja tahapan yang akan dilalui peserta?
+                      </span>
+                      <svg class="faq-chevron ml-1 h-5 w-5 shrink-0 text-[#5B665D] transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">
+                        <path d="M6 9l6 6 6-6" />
+                      </svg>
+                    </button>
+                    <div class="faq-body accordion-panel">
+                      <div>
+                        <div class="space-y-1 pb-5 text-sm leading-relaxed text-[#5B665D]">
+                                                                                    <span class="block">
+                                                                  Pendaftaran 
+                                                                  <strong class="font-bold text-[#141E16]">→</strong> Pelatihan Dasar 
+                                                                  <strong class="font-bold text-[#141E16]">→</strong> Pelatihan Lanjutan 
+                                                                  <strong class="font-bold text-[#141E16]">→</strong> Wawancara (Matching Job) 
+                                                                  <strong class="font-bold text-[#141E16]">→</strong> MCU 
+                                                                  <strong class="font-bold text-[#141E16]">→</strong> Persiapan Dokumen 
+                                                                  <strong class="font-bold text-[#141E16]">→</strong> Keberangkatan.
+                                                              </span>
+                                                                              </div>
+                      </div>
+                    </div>
+                  </div>
+                                  <div>
+                    <button
+                      type="button"
+                      aria-expanded="false"
+                      class="faq-btn flex min-h-[58px] w-full items-center justify-between gap-6 py-4 text-left transition-colors hover:text-[#2A8A24]"
+                    >
+                      <span class="font-display text-base font-medium text-[#141E16]">
+                        Apakah tersedia asrama di LPK Yotsu Bagumi Medan?
+                      </span>
+                      <svg class="faq-chevron ml-1 h-5 w-5 shrink-0 text-[#5B665D] transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">
+                        <path d="M6 9l6 6 6-6" />
+                      </svg>
+                    </button>
+                    <div class="faq-body accordion-panel">
+                      <div>
+                        <div class="space-y-1 pb-5 text-sm leading-relaxed text-[#5B665D]">
+                                                                                    <span class="block">Ya, tersedia asrama bagi peserta (bersifat opsional/tidak wajib), nyaman bagi peserta dari luar daerah.</span>
+                                                                              </div>
+                      </div>
+                    </div>
+                  </div>
+                                  <div>
+                    <button
+                      type="button"
+                      aria-expanded="false"
+                      class="faq-btn flex min-h-[58px] w-full items-center justify-between gap-6 py-4 text-left transition-colors hover:text-[#2A8A24]"
+                    >
+                      <span class="font-display text-base font-medium text-[#141E16]">
+                        Apakah LPK menyediakan fasilitas dana talangan?
+                      </span>
+                      <svg class="faq-chevron ml-1 h-5 w-5 shrink-0 text-[#5B665D] transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">
+                        <path d="M6 9l6 6 6-6" />
+                      </svg>
+                    </button>
+                    <div class="faq-body accordion-panel">
+                      <div>
+                        <div class="space-y-1 pb-5 text-sm leading-relaxed text-[#5B665D]">
+                                                                                    <span class="block">Ya, tersedia dukungan skema dana talangan sesuai syarat administrasi lembaga. Hubungi admin untuk penjelasan ketentuannya.</span>
+                                                                              </div>
+                      </div>
+                    </div>
+                  </div>
+                              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 09 · Daftar Sekarang & Kontak (#kontak) + Atmospheric Torii Horizon Backdrop -->
+      <section id="kontak" class="relative overflow-hidden bg-white pt-20 pb-14 lg:pt-28 lg:pb-16">
+        <div class="pointer-events-none absolute inset-x-0 bottom-0 h-[560px] sm:h-[620px]">
+          <img
+            src="/assets/images/footer_torii_mist_1796222042442.webp"
+            alt=""
+            aria-hidden="true"
+            referrerpolicy="no-referrer"
+            class="h-full w-full object-cover object-bottom opacity-80"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-b from-white via-white/80 to-white/35"
+            aria-hidden="true"
+          ></div>
+        </div>
+        <svg
+          class="pointer-events-none absolute top-12 left-6 hidden h-40 w-40 text-[#1B5C20] opacity-[0.11] lg:block lg:left-14"
+          viewBox="0 0 160 160"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.15"
+          aria-hidden="true"
+        >
+          <path d="M16 42C44 50 66 64 92 86" stroke-linecap="round" />
+          <path d="M52 58L42 22M52 58L66 24M52 58L82 34" stroke-linecap="round" />
+          <path d="M84 78L88 44M84 78L108 54M84 78L114 74" stroke-linecap="round" />
+        </svg>
+
+        <div class="relative mx-auto max-w-6xl px-4 sm:px-8 lg:px-12">
+          <div class="reveal-section">
+            <div class="mx-auto max-w-2xl text-center">
+              <div class="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+                <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+                <span>09 · DAFTAR SEKARANG · お問い合わせ</span>
+                <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+              </div>
+              <h2 class="mt-4 font-display text-[clamp(2.1rem,4vw,3.3rem)] font-medium leading-[1.1] tracking-[-0.02em] text-[#141E16] text-balance">
+                Langkah berikutnya, <span class="text-[#1B5C20]">dimulai dari percakapan.</span>
+              </h2>
+              <p class="mt-3 font-display text-base italic text-[#5B665D]">
+                Hubungi WhatsApp admin resmi atau kirim data konsultasi awal di bawah ini.
+              </p>
+            </div>
+
+            <!-- Single Official WhatsApp Route Card -->
+            <div class="mt-12">
+              <a
+                href="https://wa.me/6282174070452?text=Halo%20Admin%20LPK%20Yotsu%20Bagumi%20Medan%2C%20saya%20ingin%20konsultasi%20program%2C%20pendaftaran%2C%20dan%20jadwal%20kelas."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group relative flex flex-col justify-between border border-[#1B5C20]/30 bg-[#1B5C20] p-7 text-white transition-all duration-150 hover:-translate-y-0.5 hover:bg-[#24782B] sm:p-8"
+              >
+                <div>
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-[10px] font-semibold tracking-[0.18em] text-[#C6F3BF]">
+                      CALON SISWA, KELUARGA &amp; KUNJUNGAN KANTOR
+                    </span>
+                    <svg class="h-4 w-4 text-[#C6F3BF]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.11c-.25.7-1.44 1.34-2 1.42-.51.08-1.17.11-1.89-.12-.44-.14-1-.33-1.72-.64-3.02-1.31-4.99-4.35-5.14-4.55-.15-.2-1.22-1.63-1.22-3.1 0-1.47.77-2.19 1.04-2.49.27-.3.6-.38.8-.38h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.67 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.12.08.73-.17 1.43z" />
+                    </svg>
+                  </div>
+                  <strong class="mt-2.5 block font-display text-2xl font-medium text-white">
+                    Konsultasi Program, Pendaftaran &amp; Jadwal Kelas.
+                  </strong>
+                  <p class="mt-2 max-w-2xl text-sm leading-relaxed text-[#E5F4E3]">
+                    Tanyakan program Ginou Jisshuu, Tokutei Ginou, persyaratan berkas, jadwal pembukaan kelas baru, maupun konfirmasi kunjungan langsung ke kantor LPK di Pancur Batu melalui WhatsApp Admin resmi.
+                  </p>
+                </div>
+                <span class="mt-7 inline-flex items-center justify-between border-t border-white/20 pt-4 text-sm font-bold text-[#C6F3BF] group-hover:text-white">
+                  <span>Chat WhatsApp Admin Resmi (0821-7407-0452)</span>
+                  <span>↗</span>
+                </span>
+              </a>
+            </div>
+
+            <!-- Contact Info + Consultation Form -->
+            <div class="mt-8 grid grid-cols-1 items-start gap-8 border border-[#DAD9D0] bg-white/95 p-6 backdrop-blur-sm sm:p-10 lg:grid-cols-12">
+              <div class="space-y-4 lg:col-span-5">
+                <h3 class="font-display text-xl font-medium text-[#141E16]">
+                  Saluran Informasi Resmi
+                </h3>
+                <p class="text-sm leading-relaxed text-[#5B665D]">
+                  Hubungi saluran resmi di bawah ini atau lengkapi formulir konsultasi di samping.
+                </p>
+
+                <div class="divide-y divide-[#DAD9D0] border-y border-[#DAD9D0]">
+                  <a
+                    href="https://wa.me/6282174070452"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="flex items-center justify-between gap-4 py-3.5 transition-colors hover:text-[#1B5C20]"
+                  >
+                    <div>
+                      <span class="block text-xs text-[#5B665D]">WhatsApp Admin Resmi</span>
+                      <strong class="font-mono text-sm tabular-nums text-[#141E16]">0821-7407-0452</strong>
+                    </div>
+                    <span class="text-[#2A8A24]">↗</span>
+                  </a>
+
+                  <a
+                    href="mailto:lpk.yotsubagumi@gmail.com"
+                    class="flex items-center justify-between gap-4 py-3.5 transition-colors hover:text-[#1B5C20]"
+                  >
+                    <div>
+                      <span class="block text-xs text-[#5B665D]">Email Resmi LPK</span>
+                      <strong class="text-sm text-[#141E16]">lpk.yotsubagumi@gmail.com</strong>
+                    </div>
+                    <span class="text-[#2A8A24]">↗</span>
+                  </a>
+
+                  <div class="py-3.5">
+                    <span class="block text-xs text-[#5B665D]">Jam Pelayanan Kantor</span>
+                    <strong class="mt-0.5 block text-sm text-[#141E16]">Senin – Jumat: 08.00 – 17.00 WIB · Sabtu: 09.00 – 14.00 WIB</strong>
+                  </div>
+
+                  <div class="py-3.5">
+                    <span class="block text-xs text-[#5B665D]">Alamat Kantor LPK</span>
+                    <p class="mt-0.5 text-sm leading-relaxed text-[#141E16]">
+                      Jl. Tuntungan Gg. Ginting Ceria Dusun IV, Desa / Kelurahan Baru, Kec. Pancur Batu, Kab. Deli Serdang, Provinsi Sumatera Utara 20353
+                    </p>
+                  </div>
+
+                  <div class="py-3.5">
+                    <span class="block text-xs text-[#5B665D]">Media Sosial Resmi</span>
+                    <div class="mt-2.5 grid grid-cols-2 gap-2">
+                                                                      <a
+                          href="https://instagram.com/@lpkyotsubagumiedit"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label="Instagram resmi LPK Yotsu Bagumi"
+                          class="flex items-center justify-between gap-2 border border-[#DAD9D0] bg-[#FAFBF8] px-3 py-2 text-xs font-semibold text-[#141E16] transition-colors hover:border-[#2A8A24] hover:text-[#1B5C20]"
+                        >
+                          <span class="inline-flex items-center gap-2">
+                                                          <svg class="h-3.5 w-3.5 shrink-0 text-[#2A8A24]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                              </svg>
+                                                        <span>Instagram</span>
+                          </span>
+                          <span class="text-[#2A8A24]">↗</span>
+                        </a>
+                                                                      <a
+                          href="https://tiktok.com/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label="TikTok resmi LPK Yotsu Bagumi"
+                          class="flex items-center justify-between gap-2 border border-[#DAD9D0] bg-[#FAFBF8] px-3 py-2 text-xs font-semibold text-[#141E16] transition-colors hover:border-[#2A8A24] hover:text-[#1B5C20]"
+                        >
+                          <span class="inline-flex items-center gap-2">
+                                                          <svg class="h-3.5 w-3.5 shrink-0 text-[#2A8A24]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+                              </svg>
+                                                        <span>TikTok</span>
+                          </span>
+                          <span class="text-[#2A8A24]">↗</span>
+                        </a>
+                                                                      <a
+                          href="https://facebook.com/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label="Facebook resmi LPK Yotsu Bagumi"
+                          class="flex items-center justify-between gap-2 border border-[#DAD9D0] bg-[#FAFBF8] px-3 py-2 text-xs font-semibold text-[#141E16] transition-colors hover:border-[#2A8A24] hover:text-[#1B5C20]"
+                        >
+                          <span class="inline-flex items-center gap-2">
+                                                          <svg class="h-3.5 w-3.5 shrink-0 text-[#2A8A24]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                              </svg>
+                                                        <span>Facebook</span>
+                          </span>
+                          <span class="text-[#2A8A24]">↗</span>
+                        </a>
+                                          </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Consultation Form (Direct 1-Click Send to Primary WhatsApp Admin) -->
+              <div class="border border-[#DAD9D0] bg-[#FAFBF8] p-6 sm:p-8 lg:col-span-7">
+                <form id="consult-form" novalidate class="space-y-5">
+                  <div class="flex flex-wrap items-start justify-between gap-2">
+                    <div>
+                      <h3 class="font-display text-2xl font-medium text-[#141E16]">
+                        Formulir Konsultasi Pendaftaran
+                      </h3>
+                      <p class="mt-1 text-sm text-[#5B665D]">
+                        Isi data di bawah ini dan pesan Anda akan langsung dikirim ke WhatsApp admin resmi.
+                      </p>
+                    </div>
+                    <span class="font-[var(--font-jp)] text-[11px] font-medium tracking-wider text-[#2A8A24]">直接送信</span>
+                  </div>
+
+                  <div
+                    id="consult-error"
+                    role="alert"
+                    class="hidden border border-[#C93B32]/40 bg-[#C93B32]/5 px-4 py-3 text-sm font-medium text-[#9F241D]"
+                  ></div>
+
+                  <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                    <div>
+                      <label for="fullName" class="block text-xs font-bold tracking-wide text-[#141E16]">
+                        Nama Lengkap
+                      </label>
+                      <input
+                        id="fullName"
+                        type="text"
+                        required
+                        placeholder="Contoh: Budi Santoso"
+                        class="mt-2 w-full border border-[#DAD9D0] bg-white px-3.5 py-2.5 text-sm text-[#141E16] placeholder:text-[#5B665D]/60 focus:border-[#2A8A24] focus:outline-none"
+                      />
+                    </div>
+
+                    <div>
+                      <label for="whatsapp" class="block text-xs font-bold tracking-wide text-[#141E16]">
+                        Nomor WhatsApp Anda
+                      </label>
+                      <input
+                        id="whatsapp"
+                        type="tel"
+                        required
+                        placeholder="08xxxxxxxxxx"
+                        class="mt-2 w-full border border-[#DAD9D0] bg-white px-3.5 py-2.5 font-mono text-sm tabular-nums text-[#141E16] placeholder:font-sans placeholder:text-[#5B665D]/60 focus:border-[#2A8A24] focus:outline-none"
+                      />
+                    </div>
+                  </div>
+
+                  <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                    <div>
+                      <label for="education" class="block text-xs font-bold tracking-wide text-[#141E16]">
+                        Pendidikan Terakhir
+                      </label>
+                      <select
+                        id="education"
+                        class="mt-2 w-full border border-[#DAD9D0] bg-white px-3.5 py-2.5 text-sm text-[#141E16] focus:border-[#2A8A24] focus:outline-none"
+                      >
+                        <option value="SMA / SMK Sederajat">SMA / SMK Sederajat</option>
+                        <option value="Diploma (D3)">Diploma (D3)</option>
+                        <option value="Sarjana (S1)">Sarjana (S1)</option>
+                      </select>
+                    </div>
+
+                    <div>
+                      <label for="programSelect" class="block text-xs font-bold tracking-wide text-[#141E16]">
+                        Pilihan Program
+                      </label>
+                      <select
+                        id="programSelect"
+                        class="mt-2 w-full border border-[#DAD9D0] bg-white px-3.5 py-2.5 text-sm text-[#141E16] focus:border-[#2A8A24] focus:outline-none"
+                      >
+                                                  <option value="Ginou Jisshuu">Ginou Jisshuu</option>
+                                                  <option value="Tokutei Ginou (Mandiri)">Tokutei Ginou (Mandiri)</option>
+                                              </select>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="notes" class="block text-xs font-bold tracking-wide text-[#141E16]">
+                      Pertanyaan / Catatan (Opsional)
+                    </label>
+                    <textarea
+                      id="notes"
+                      rows="3"
+                      placeholder="Contoh: Saya ingin menanyakan jadwal pembukaan kelas baru bulan ini."
+                      class="mt-2 w-full border border-[#DAD9D0] bg-white px-3.5 py-2.5 text-sm text-[#141E16] placeholder:text-[#5B665D]/60 focus:border-[#2A8A24] focus:outline-none"
+                    ></textarea>
+                  </div>
+
+                  <button
+                    type="submit"
+                    class="inline-flex min-h-[48px] w-full items-center justify-center gap-2.5 bg-[#1B5C20] px-6 py-3 text-sm font-bold text-white shadow-sm transition-all duration-150 hover:-translate-y-0.5 hover:bg-[#2A8A24] sm:w-auto whitespace-nowrap"
+                  >
+                    <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.11c-.25.7-1.44 1.34-2 1.42-.51.08-1.17.11-1.89-.12-.44-.14-1-.33-1.72-.64-3.02-1.31-4.99-4.35-5.14-4.55-.15-.2-1.22-1.63-1.22-3.1 0-1.47.77-2.19 1.04-2.49.27-.3.6-.38.8-.38h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.67 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.12.08.73-.17 1.43z" />
+                    </svg>
+                    <span>Kirim Langsung ke WhatsApp</span>
+                    <span>↗</span>
+                  </button>
+                </form>
+
+                <div id="consult-success" class="hidden space-y-5 py-4">
+                  <div class="flex items-center gap-3 text-[#2A8A24]">
+                    <svg class="h-6 w-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10" />
+                      <path d="M9 12l2 2 4-4" />
+                    </svg>
+                    <h3 class="font-display text-2xl font-medium text-[#141E16]">
+                      Meneruskan ke WhatsApp Admin
+                    </h3>
+                  </div>
+                  <p class="text-sm leading-relaxed text-[#5B665D]">
+                    Data atas nama <strong id="confirm-name" class="text-[#141E16]"></strong> untuk program <strong id="confirm-program" class="text-[#141E16]"></strong> telah disiapkan ke <strong id="confirm-admin" class="text-[#141E16]"></strong>. Jika halaman WhatsApp belum terbuka otomatis, klik tombol di bawah.
+                  </p>
+                  <div class="border border-[#DAD9D0] bg-white p-4 text-sm">
+                    <dl class="space-y-2">
+                      <div class="flex justify-between gap-4">
+                        <dt class="text-[#5B665D]">WhatsApp Pengirim</dt>
+                        <dd id="confirm-phone" class="font-mono tabular-nums text-[#141E16]"></dd>
+                      </div>
+                      <div class="flex justify-between gap-4">
+                        <dt class="text-[#5B665D]">Pendidikan</dt>
+                        <dd id="confirm-edu" class="font-medium text-[#141E16]"></dd>
+                      </div>
+                    </dl>
+                  </div>
+                  <div class="flex flex-wrap gap-3">
+                    <a
+                      id="confirm-wa-link"
+                      href="https://wa.me/6282174070452?text=Halo%20Admin%20LPK%20Yotsu%20Bagumi%20Medan%2C%20saya%20ingin%20konsultasi%20program%2C%20pendaftaran%2C%20dan%20jadwal%20kelas."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex min-h-[44px] items-center gap-2 bg-[#1B5C20] px-5 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#2A8A24] whitespace-nowrap"
+                    >
+                      <span>Buka WhatsApp Sekarang</span>
+                      <span>↗</span>
+                    </a>
+                    <button
+                      id="consult-reset-btn"
+                      type="button"
+                      class="inline-flex min-h-[44px] items-center border border-[#DAD9D0] bg-white px-5 py-2.5 text-sm font-semibold text-[#141E16] transition-colors hover:border-[#2A8A24] whitespace-nowrap"
+                    >
+                      Ubah / Kirim Pertanyaan Baru
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Lokasi Kantor · Google Maps -->
+          <div class="mt-16 border-t border-[#DAD9D0] pt-10">
+            <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+              <div>
+                <span class="text-[11px] font-semibold tracking-[0.18em] text-[#2A8A24]">LOKASI KANTOR · アクセス</span>
+                <h2 class="mt-2 font-display text-[clamp(1.5rem,2.6vw,2.1rem)] font-medium leading-snug tracking-[-0.01em] text-[#141E16]">
+                  Temukan kantor LPK Yotsu Bagumi.
+                </h2>
+              </div>
+              <a
+                href="https://www.google.com/maps/place/?q=place_id:ChIJz0qcVdUlMTARyLt_BkJwFs4"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex shrink-0 items-center gap-1.5 border-b border-[#2A8A24] pb-1 text-sm font-semibold text-[#1B5C20] transition-colors hover:text-[#2A8A24]"
+              >
+                <span>Buka di Google Maps</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <div class="mt-5 overflow-hidden border border-[#DAD9D0] bg-[#F7F6F0]">
+              <iframe
+                title="Peta lokasi LPK Yotsu Bagumi"
+                src="https://maps.google.com/maps?q=3.4922026,98.5978546(LPK+Yotsu+Bagumi+Medan)&t=&z=17&ie=UTF8&iwloc=&output=embed"
+                class="h-[320px] w-full sm:h-[400px]"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <p class="mt-3 text-xs leading-relaxed text-[#5B665D]">Jl. Tuntungan Gg. Ginting Ceria Dusun IV, Desa / Kelurahan Baru, Kec. Pancur Batu, Kab. Deli Serdang, Provinsi Sumatera Utara 20353</p>
+          </div>
+
+          <footer class="mt-20 border-t border-[#141E16]/25 pt-8">
+            <div class="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
+              <a href="/" class="flex items-center gap-3">
+                <img
+                  src="/uploads/cms/brand/20261204011604-7pmr80fChAXe.webp"
+                  alt="Logo LPK Yotsu Bagumi"
+                  referrerpolicy="no-referrer"
+                  class="h-10 w-10 rounded-full border border-[#2A8A24]/30 bg-white object-cover"
+                />
+                <div>
+                  <span class="block font-display text-base font-medium tracking-wide text-[#141E16]">
+                    LPK Yotsu Bagumi
+                  </span>
+                  <span class="block font-[var(--font-jp)] text-xs text-[#1B5C20]">
+                    四つ葉組メダン
+                  </span>
+                </div>
+              </a>
+
+              <nav aria-label="Tautan bawah" class="flex flex-wrap items-center gap-6 text-xs font-semibold text-[#141E16]">
+                <a href="#about" class="hover:text-[#1B5C20]">Tentang Kami</a>
+                <a href="/direksi" class="hover:text-[#1B5C20]">Direksi &amp; Pengajar</a>
+                <a href="#program" class="hover:text-[#1B5C20]">Program</a>
+                <a href="/galeri" class="hover:text-[#1B5C20]">Galeri</a>
+                                  <a href="#beranda" class="text-[#1B5C20] hover:underline">Ke atas ↑</a>
+                              </nav>
+            </div>
+
+            <div class="mt-6 flex flex-col items-start justify-between gap-4 border-t border-[#141E16]/12 pt-5 sm:flex-row sm:items-center">
+              <span class="text-[11px] font-semibold tracking-[0.16em] text-[#2B372D]">
+                MEDIA SOSIAL RESMI · 公式SNS
+              </span>
+              <div class="flex flex-wrap items-center gap-2.5">
+                                                    <a
+                    href="https://instagram.com/@lpkyotsubagumiedit"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram LPK Yotsu Bagumi"
+                    class="inline-flex items-center gap-2 border border-[#141E16]/20 bg-white/80 px-3 py-1.5 text-xs font-semibold text-[#141E16] backdrop-blur-xs transition-colors hover:border-[#1B5C20] hover:bg-white hover:text-[#1B5C20]"
+                  >
+                                          <svg class="h-3.5 w-3.5 text-[#1B5C20]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                      </svg>
+                                        <span>Instagram</span>
+                  </a>
+                                                    <a
+                    href="https://tiktok.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="TikTok LPK Yotsu Bagumi"
+                    class="inline-flex items-center gap-2 border border-[#141E16]/20 bg-white/80 px-3 py-1.5 text-xs font-semibold text-[#141E16] backdrop-blur-xs transition-colors hover:border-[#1B5C20] hover:bg-white hover:text-[#1B5C20]"
+                  >
+                                          <svg class="h-3.5 w-3.5 text-[#1B5C20]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+                      </svg>
+                                        <span>TikTok</span>
+                  </a>
+                                                    <a
+                    href="https://facebook.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook LPK Yotsu Bagumi"
+                    class="inline-flex items-center gap-2 border border-[#141E16]/20 bg-white/80 px-3 py-1.5 text-xs font-semibold text-[#141E16] backdrop-blur-xs transition-colors hover:border-[#1B5C20] hover:bg-white hover:text-[#1B5C20]"
+                  >
+                                          <svg class="h-3.5 w-3.5 text-[#1B5C20]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                      </svg>
+                                        <span>Facebook</span>
+                  </a>
+                              </div>
+            </div>
+
+            <div class="mt-5 flex flex-col items-start justify-between gap-2 text-xs text-[#2B372D] sm:flex-row sm:items-center">
+              <span>© 2026 LPK Yotsu Bagumi. Seluruh hak cipta dilindungi.</span>
+              <span>Terdaftar Resmi di Kemenkumham RI (SK AHU Tahun 2024)</span>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <!-- Design-Matched Editorial Floating WhatsApp Concierge -->
+    <div id="wa-float-wrap" class="fixed right-4 bottom-4 z-50 sm:right-7 sm:bottom-7">
+      <div
+        id="wa-float-popover"
+        role="dialog"
+        aria-label="Admin WhatsApp LPK Yotsu Bagumi"
+        class="panel-pop hidden absolute right-0 bottom-full mb-3 w-76 border border-[#DAD9D0] bg-white p-4 shadow-[0_22px_50px_-14px_rgba(20,30,22,0.22)]"
+      >
+        <div class="flex items-center justify-between border-b border-[#DAD9D0] pb-2.5">
+          <div>
+            <span class="block text-[10px] font-semibold tracking-[0.18em] text-[#2A8A24]">KONSULTASI RESMI</span>
+            <span class="block font-display text-base font-medium text-[#141E16]">Hubungi Admin WhatsApp</span>
+          </div>
+          <span class="font-[var(--font-jp)] text-xs text-[#5B665D]">相談</span>
+        </div>
+        <div class="mt-3 space-y-2.5">
+                                  <a
+              href="https://wa.me/6282174070452?text=Halo%20Admin%20LPK%20Yotsu%20Bagumi%20Medan%2C%20saya%20ingin%20konsultasi%20program%2C%20pendaftaran%2C%20dan%20jadwal%20kelas."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="group flex items-center justify-between gap-3 border border-[#1B5C20]/25 bg-[#FAFBF8] px-3.5 py-2.5 transition-colors hover:border-[#1B5C20] hover:bg-[#EAF4E8]/70"
+            >
+              <div>
+                <strong class="block text-xs font-bold text-[#141E16]">Admin Resmi · Konsultasi &amp; Kelas</strong>
+                <span class="block font-mono text-[11px] tabular-nums text-[#5B665D]">0821-7407-0452</span>
+              </div>
+              <span class="text-xs font-bold text-[#1B5C20] transition-transform group-hover:translate-x-0.5">Chat ↗</span>
+            </a>
+                  </div>
+      </div>
+
+      <button
+        id="wa-float-btn"
+        type="button"
+        aria-expanded="false"
+        aria-controls="wa-float-popover"
+        aria-label="Konsultasi melalui WhatsApp resmi LPK Yotsu Bagumi"
+        class="inline-flex min-h-[40px] items-center gap-2 border border-[#DAD9D0] bg-white/92 px-3.5 py-2 text-[#141E16] shadow-[0_8px_22px_-8px_rgba(20,30,22,0.14)] backdrop-blur-md transition-colors duration-150 hover:border-[#2A8A24]/60 hover:text-[#1B5C20]"
+      >
+        <svg class="h-4 w-4 shrink-0 text-[#2A8A24]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.11c-.25.7-1.44 1.34-2 1.42-.51.08-1.17.11-1.89-.12-.44-.14-1-.33-1.72-.64-3.02-1.31-4.99-4.35-5.14-4.55-.15-.2-1.22-1.63-1.22-3.1 0-1.47.77-2.19 1.04-2.49.27-.3.6-.38.8-.38h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.67 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.12.08.73-.17 1.43z" />
+        </svg>
+        <span class="hidden text-xs font-medium tracking-wide sm:inline">WhatsApp</span>
+      </button>
+    </div>
+
+    
+  

@@ -1,0 +1,543 @@
+
+    <!-- Top Navigation Bar (3-Zone Contract — Airy Light Mist Header) -->
+    <header class="sticky top-0 z-40 border-b border-[#DAD9D0]/80 bg-white/90 backdrop-blur-md">
+      <div class="mx-auto flex h-20 max-w-7xl items-center justify-between gap-8 px-4 sm:px-8 lg:px-12">
+        <!-- Zone 1: Official Clover Logo (nama lembaga tampil di bawah navbar) -->
+        <a
+          href="/"
+          class="flex items-center whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#2A8A24]"
+          aria-label="LPK Yotsu Bagumi"
+        >
+          <img
+            src="/uploads/cms/brand/20261204011604-7pmr80fChAXe.webp"
+            alt="Logo LPK Yotsu Bagumi"
+            referrerpolicy="no-referrer"
+            class="h-16 w-16 rounded-full border border-[#2A8A24]/30 bg-white object-cover"
+          />
+          <span class="sr-only">LPK Yotsu Bagumi</span>
+        </a>
+
+        <!-- Zone 2: Single-line nav links with Tentang Kami Sub-Menu -->
+        <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-8">
+          <div class="relative flex h-20 items-center" id="about-dropdown-wrap">
+            <a
+              id="about-dropdown-btn"
+              href="/#about"
+              aria-expanded="false"
+              aria-haspopup="true"
+              class="inline-flex items-center gap-1.5 py-2 text-sm font-medium text-[#1B5C20] transition-colors duration-150 hover:text-[#1B5C20] whitespace-nowrap shrink-0"
+            >
+              <span>Tentang Kami</span>
+              <svg class="h-3.5 w-3.5 text-[#2A8A24] transition-transform duration-150" id="about-dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </a>
+
+            <div
+              id="about-dropdown-menu"
+              role="menu"
+              class="panel-pop hidden absolute left-0 top-full z-50 -mt-1 w-64 pt-2"
+            >
+              <div class="border border-[#DAD9D0] bg-white py-1.5 text-[#141E16] shadow-xl">
+                <a
+                  href="/#about"
+                  role="menuitem"
+                  class="about-dropdown-link block px-4 py-2.5 text-sm font-medium text-[#141E16] transition-colors hover:bg-[#EAF4E8] hover:text-[#1B5C20]"
+                >
+                  Profil &amp; Tentang Kami
+                </a>
+                <a
+                  href="/direksi"
+                  role="menuitem"
+                  class="about-dropdown-link block px-4 py-2.5 text-sm font-medium bg-[#EAF4E8] text-[#1B5C20] transition-colors hover:bg-[#EAF4E8] hover:text-[#1B5C20]"
+                >
+                  Jajaran Direksi &amp; Pengajar
+                </a>
+                <a
+                  href="/galeri"
+                  role="menuitem"
+                  class="about-dropdown-link block px-4 py-2.5 text-sm font-medium text-[#141E16] transition-colors hover:bg-[#EAF4E8] hover:text-[#1B5C20]"
+                >
+                  Galeri Kegiatan
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a
+            href="/#program"
+            class="relative py-1 text-sm font-medium text-[#141E16] transition-colors duration-150 hover:text-[#1B5C20] after:absolute after:inset-x-0 after:bottom-0 after:h-[1.5px] after:origin-left after:scale-x-0 after:bg-[#2A8A24] after:transition-transform after:duration-200 hover:after:scale-x-100 whitespace-nowrap shrink-0"
+          >
+            Program
+          </a>
+          <a
+            href="/#testimoni"
+            class="relative py-1 text-sm font-medium text-[#141E16] transition-colors duration-150 hover:text-[#1B5C20] after:absolute after:inset-x-0 after:bottom-0 after:h-[1.5px] after:origin-left after:scale-x-0 after:bg-[#2A8A24] after:transition-transform after:duration-200 hover:after:scale-x-100 whitespace-nowrap shrink-0"
+          >
+            Testimoni
+          </a>
+          <a
+            href="/#faq"
+            class="relative py-1 text-sm font-medium text-[#141E16] transition-colors duration-150 hover:text-[#1B5C20] after:absolute after:inset-x-0 after:bottom-0 after:h-[1.5px] after:origin-left after:scale-x-0 after:bg-[#2A8A24] after:transition-transform after:duration-200 hover:after:scale-x-100 whitespace-nowrap shrink-0"
+          >
+            FAQ
+          </a>
+        </nav>
+
+        <!-- Zone 3: 1 Primary CTA -->
+        <div class="flex items-center gap-3 shrink-0">
+          <a
+            href="/#kontak"
+            class="hidden sm:inline-flex items-center gap-2 bg-[#1B5C20] px-4 py-2 text-xs font-bold tracking-wide text-white transition-colors duration-150 hover:bg-[#2A8A24] whitespace-nowrap shrink-0"
+          >
+            <span>Daftar Sekarang</span>
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M7 17L17 7M7 7h10v10" />
+            </svg>
+          </a>
+
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Buka menu navigasi"
+            class="inline-flex h-11 w-11 items-center justify-center border border-[#DAD9D0] bg-white text-[#141E16] transition-colors hover:border-[#2A8A24] hover:text-[#1B5C20] md:hidden"
+          >
+            <svg id="icon-menu-open" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="icon-menu-close" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden border-t border-[#DAD9D0] bg-white px-4 py-4 md:hidden">
+        <nav aria-label="Navigasi seluler" class="flex flex-col gap-1">
+          <a href="/#about" class="mobile-nav-link flex min-h-[44px] items-center px-3 text-sm font-medium text-[#141E16] hover:bg-[#EAF4E8] hover:text-[#1B5C20]">Tentang Kami</a>
+          <div class="ml-4 flex flex-col border-l border-[#2A8A24]/30 pl-3">
+            <a href="/direksi" class="mobile-nav-link flex min-h-[40px] items-center px-3 text-xs bg-[#EAF4E8] font-semibold text-[#1B5C20] hover:bg-[#EAF4E8] hover:text-[#1B5C20]">Jajaran Direksi &amp; Pengajar</a>
+            <a href="/galeri" class="mobile-nav-link flex min-h-[40px] items-center px-3 text-xs font-medium text-[#5B665D] hover:bg-[#EAF4E8] hover:text-[#1B5C20]">Galeri Kegiatan</a>
+          </div>
+          <a href="/#program" class="mobile-nav-link flex min-h-[44px] items-center px-3 text-sm font-medium text-[#141E16] hover:bg-[#EAF4E8] hover:text-[#1B5C20]">Program</a>
+          <a href="/#testimoni" class="mobile-nav-link flex min-h-[44px] items-center px-3 text-sm font-medium text-[#141E16] hover:bg-[#EAF4E8] hover:text-[#1B5C20]">Testimoni</a>
+          <a href="/#faq" class="mobile-nav-link flex min-h-[44px] items-center px-3 text-sm font-medium text-[#141E16] hover:bg-[#EAF4E8] hover:text-[#1B5C20]">FAQ</a>
+          <a
+            href="/#kontak"
+            class="mobile-nav-link mt-2 flex min-h-[44px] items-center justify-center gap-2 bg-[#1B5C20] px-4 text-sm font-bold text-white hover:bg-[#2A8A24]"
+          >
+            <span>Daftar Sekarang</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Atmospheric Misty Horizon Hero Banner with Matted Real Team Group Photo -->
+      <section class="relative overflow-hidden bg-[#F4F6F3] py-12 lg:py-16">
+        <div class="absolute inset-0">
+          <img
+            src="/assets/images/hero_japan_mist_1796222041024.webp"
+            alt=""
+            aria-hidden="true"
+            referrerpolicy="no-referrer"
+            class="h-full w-full object-cover object-[72%_45%] opacity-70"
+          />
+          <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/82 to-white/40" aria-hidden="true"></div>
+          <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-white via-white/85 to-transparent" aria-hidden="true"></div>
+        </div>
+
+        <div class="relative mx-auto max-w-7xl px-4 sm:px-8 lg:px-12">
+          <!-- Breadcrumb Row -->
+          <div class="flex items-center justify-between gap-4 border-b border-[#DAD9D0] pb-4 text-[11px] font-medium tracking-[0.16em] text-[#5B665D]">
+            <div class="flex items-center gap-2">
+              <a href="/" class="hover:text-[#1B5C20]">Beranda</a>
+              <span aria-hidden="true">/</span>
+              <a href="/#about" class="hover:text-[#1B5C20]">Tentang Kami</a>
+              <span aria-hidden="true">/</span>
+              <span class="font-semibold text-[#1B5C20]">Direksi &amp; Pengajar</span>
+            </div>
+            <span class="font-[var(--font-jp)] text-[#1B5C20]">役員・指導員紹介</span>
+          </div>
+
+          <div class="mt-9 grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
+            <div class="lg:col-span-6">
+              <p class="hero-enter text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+                STRUKTUR KEPENGURUSAN &amp; PENGAJAR
+              </p>
+              <h1 class="hero-enter hero-delay-1 mt-3 font-display text-[clamp(2.2rem,3.9vw,3.45rem)] font-medium leading-[1.08] tracking-[-0.02em] text-[#141E16] text-balance">
+                Jajaran Direksi &amp;
+                                  <span class="italic text-[#1B5C20]">Tim Pengajar</span>
+                              </h1>
+              <p class="hero-enter hero-delay-2 mt-4 max-w-xl text-sm leading-[1.75] text-[#2B372D] sm:text-[15px]">
+                Dikelola oleh manajemen yang amanah bersama tim pengajar bahasa dan pembina disiplin kerja berpengalaman.
+              </p>
+              <div class="hero-enter hero-delay-3 mt-7 flex flex-wrap gap-6 border-t border-[#DAD9D0] pt-5 text-xs font-semibold tracking-wider text-[#1B5C20]">
+                <a href="#direksi" class="hover:text-[#2A8A24]">01 · Manajemen &amp; Direksi</a>
+                <a href="#pengajar" class="hover:text-[#2A8A24]">02 · Tim Pengajar (Sensei)</a>
+              </div>
+            </div>
+
+            <!-- Real Team Group Photo with Gallery White Mat & Clover Green Offset Wireframe -->
+            <div class="hero-enter hero-delay-2 lg:col-span-6">
+              <div class="relative mx-auto max-w-xl lg:max-w-none">
+                <div aria-hidden="true" class="pointer-events-none absolute -top-3.5 right-3.5 bottom-3.5 -left-3.5 hidden border border-[#2A8A24]/50 sm:block"></div>
+                <div class="relative border border-[#DAD9D0] bg-white/95 p-2.5 shadow-[0_22px_50px_-15px_rgba(20,30,22,0.16)]">
+                  <div class="overflow-hidden bg-[#EAF4E8]">
+                    <img
+                      src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.48__2__c6123158.webp"
+                      alt="Tim manajemen dan pengajar LPK Yotsu Bagumi Medan"
+                      referrerpolicy="no-referrer"
+                      class="aspect-[4/3] w-full object-cover object-[50%_62%] brightness-[1.02] transition-transform duration-700 ease-out hover:scale-[1.02]"
+                    />
+                  </div>
+                  <div class="mt-2.5 flex items-center justify-between px-1 pb-0.5 text-[10px] font-medium tracking-[0.16em] text-[#5B665D]">
+                    <span>TIM MANAJEMEN &amp; SENSEI</span>
+                    <span class="font-[var(--font-jp)] text-[#1B5C20]">四つ葉組メダン</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01 · Jajaran Direksi & Pimpinan -->
+      <section id="direksi" class="relative overflow-hidden border-t border-[#DAD9D0] bg-white py-20 lg:py-24">
+        <div class="bg-wagara-shippo pointer-events-none absolute inset-0 opacity-40" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.95)_40%,rgba(255,255,255,0.55)_100%)]" aria-hidden="true"></div>
+        <div class="reveal-section relative mx-auto max-w-6xl px-4 sm:px-8 lg:px-12">
+          <div class="mx-auto max-w-2xl text-center">
+            <div class="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+              <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+              <span>01 · JAJARAN DIREKSI · 代表・役員</span>
+              <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+            </div>
+            <h2 class="mt-4 font-display text-[clamp(1.9rem,3.4vw,2.85rem)] font-medium leading-[1.12] tracking-[-0.02em] text-[#141E16] text-balance">
+              Pimpinan yang menjaga kualitas, transparansi, dan arah lembaga.
+            </h2>
+            <p class="mt-3 font-display text-base italic text-[#5B665D]">
+              Mengawal legalitas pelatihan, kemitraan Jepang, dan penempatan peserta.
+            </p>
+          </div>
+
+          <div class="reveal-stagger mt-14 flex flex-wrap justify-center gap-7">
+                          <article class="relative flex w-full flex-col border border-[#DAD9D0] bg-[#FAFBF8] transition-colors duration-200 hover:border-[#2A8A24]/50 md:w-[calc((100%_-_3.5rem)/3)] md:shrink-0">
+                <div class="relative flex aspect-[4/3] flex-col justify-between overflow-hidden border-b border-[#DAD9D0] bg-[#F4F6F3] p-6">
+                  <div class="bg-wagara-seigaiha pointer-events-none absolute inset-0 opacity-60" aria-hidden="true"></div>
+                  <div class="relative z-10 flex items-center justify-between text-[10px] font-mono font-semibold text-[#2A8A24]">
+                    <span>DIREKSI · 01</span>
+                    <span class="font-[var(--font-jp)] text-[#5B665D]">代表取締役</span>
+                  </div>
+                  <div class="relative z-10 my-auto flex flex-col items-center text-center">
+                                          <div class="relative flex h-24 w-24 items-center justify-center rounded-full border border-[#2A8A24]/35 bg-white p-1.5 shadow-sm">
+                        <div class="flex h-full w-full items-center justify-center rounded-full bg-[#1B5C20] text-white">
+                          <span class="font-display text-2xl font-normal">D1</span>
+                        </div>
+                      </div>
+                                      </div>
+                  <div class="relative z-10 border-t border-[#DAD9D0] pt-2.5 text-center text-[11px] font-medium text-[#5B665D]">
+                    Direktur Utama
+                  </div>
+                </div>
+                <div class="flex flex-1 flex-col justify-between bg-white p-6">
+                  <div>
+                    <span class="text-xs font-semibold text-[#2A8A24]">Direktur Utama</span>
+                    <h3 class="mt-1 font-display text-xl font-medium text-[#141E16]">
+                      Direksi 1
+                    </h3>
+                    <p class="mt-2.5 text-[13px] leading-relaxed text-[#5B665D]">
+                      Memimpin visi lembaga, legalitas resmi LPK, serta kemitraan langsung dengan perusahaan dan kumiai di Jepang.
+                    </p>
+                  </div>
+                </div>
+              </article>
+                      </div>
+        </div>
+      </section>
+
+      <!-- 02 · Tim Pengajar & Instruktur (Sensei) -->
+      <section id="pengajar" class="relative overflow-hidden border-t border-[#DAD9D0] bg-[#F7F6F0] py-20 lg:py-24">
+        <div class="bg-wagara-asanoha pointer-events-none absolute inset-0 opacity-70" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-white/75 via-[#F7F6F0]/60 to-white/75" aria-hidden="true"></div>
+
+        <div class="reveal-section relative mx-auto max-w-6xl px-4 sm:px-8 lg:px-12">
+          <div class="mx-auto max-w-2xl text-center">
+            <div class="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+              <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+              <span>02 · TIM PENGAJAR · 日本語教師・指導員</span>
+              <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+            </div>
+            <h2 class="mt-4 font-display text-[clamp(1.9rem,3.4vw,2.85rem)] font-medium leading-[1.12] tracking-[-0.02em] text-[#141E16] text-balance">
+              Pengajar yang membimbing dari dasar hingga siap wawancara.
+            </h2>
+            <p class="mt-3 font-display text-base italic text-[#5B665D]">
+              Para sensei dan instruktur yang memahami karakter dunia kerja Jepang.
+            </p>
+          </div>
+
+          <div class="reveal-stagger mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+                          <article class="flex flex-col border border-[#DAD9D0] bg-white transition-colors duration-200 hover:border-[#2A8A24]/50">
+                <div class="flex aspect-[4/3] flex-col justify-between border-b border-[#DAD9D0] bg-[#EAF4E8]/60 p-5">
+                  <div class="flex items-center justify-between text-[10px] font-mono font-semibold text-[#2A8A24]">
+                    <span>PENGAJAR · 01</span>
+                    <span class="font-[var(--font-jp)] text-[#5B665D]">日本語主任</span>
+                  </div>
+                  <div class="my-auto flex items-center justify-center">
+                                          <div class="flex h-20 w-20 items-center justify-center rounded-full border border-[#2A8A24]/35 bg-white font-display text-2xl font-normal text-[#1B5C20] shadow-xs">
+                        P1
+                      </div>
+                                      </div>
+                  <span class="text-center text-[11px] text-[#5B665D]">Koordinator Pengajar Bahasa</span>
+                </div>
+                <div class="p-5">
+                  <h3 class="font-display text-lg font-medium text-[#141E16]">Pengajar 1</h3>
+                  <p class="mt-0.5 text-xs font-semibold text-[#2A8A24]">Koordinator Pengajar Bahasa</p>
+                  <p class="mt-2.5 text-xs leading-relaxed text-[#5B665D]">
+                    Mengajar huruf Hiragana, Katakana, Kanji, serta persiapan JFT-Basic &amp; JLPT N5–N4.
+                  </p>
+                </div>
+              </article>
+                          <article class="flex flex-col border border-[#DAD9D0] bg-white transition-colors duration-200 hover:border-[#2A8A24]/50">
+                <div class="flex aspect-[4/3] flex-col justify-between border-b border-[#DAD9D0] bg-[#EAF4E8]/60 p-5">
+                  <div class="flex items-center justify-between text-[10px] font-mono font-semibold text-[#2A8A24]">
+                    <span>PENGAJAR · 02</span>
+                    <span class="font-[var(--font-jp)] text-[#5B665D]">会話・面接</span>
+                  </div>
+                  <div class="my-auto flex items-center justify-center">
+                                          <div class="flex h-20 w-20 items-center justify-center rounded-full border border-[#2A8A24]/35 bg-white font-display text-2xl font-normal text-[#1B5C20] shadow-xs">
+                        P2
+                      </div>
+                                      </div>
+                  <span class="text-center text-[11px] text-[#5B665D]">Pengajar Percakapan &amp; Wawancara</span>
+                </div>
+                <div class="p-5">
+                  <h3 class="font-display text-lg font-medium text-[#141E16]">Pengajar 2</h3>
+                  <p class="mt-0.5 text-xs font-semibold text-[#2A8A24]">Pengajar Percakapan &amp; Wawancara</p>
+                  <p class="mt-2.5 text-xs leading-relaxed text-[#5B665D]">
+                    Melatih percakapan kerja (kaiwa), tata krama, dan simulasi wawancara user Jepang.
+                  </p>
+                </div>
+              </article>
+                          <article class="flex flex-col border border-[#DAD9D0] bg-white transition-colors duration-200 hover:border-[#2A8A24]/50">
+                <div class="flex aspect-[4/3] flex-col justify-between border-b border-[#DAD9D0] bg-[#EAF4E8]/60 p-5">
+                  <div class="flex items-center justify-between text-[10px] font-mono font-semibold text-[#2A8A24]">
+                    <span>PENGAJAR · 03</span>
+                    <span class="font-[var(--font-jp)] text-[#5B665D]">特定技能指導</span>
+                  </div>
+                  <div class="my-auto flex items-center justify-center">
+                                          <div class="flex h-20 w-20 items-center justify-center rounded-full border border-[#2A8A24]/35 bg-white font-display text-2xl font-normal text-[#1B5C20] shadow-xs">
+                        P3
+                      </div>
+                                      </div>
+                  <span class="text-center text-[11px] text-[#5B665D]">Pembina SSW &amp; Budaya Kerja</span>
+                </div>
+                <div class="p-5">
+                  <h3 class="font-display text-lg font-medium text-[#141E16]">Pengajar 3</h3>
+                  <p class="mt-0.5 text-xs font-semibold text-[#2A8A24]">Pembina SSW &amp; Budaya Kerja</p>
+                  <p class="mt-2.5 text-xs leading-relaxed text-[#5B665D]">
+                    Membimbing materi keahlian kerja (SSW), komunikasi Horenso, dan etos industri Jepang.
+                  </p>
+                </div>
+              </article>
+                          <article class="flex flex-col border border-[#DAD9D0] bg-white transition-colors duration-200 hover:border-[#2A8A24]/50">
+                <div class="flex aspect-[4/3] flex-col justify-between border-b border-[#DAD9D0] bg-[#EAF4E8]/60 p-5">
+                  <div class="flex items-center justify-between text-[10px] font-mono font-semibold text-[#2A8A24]">
+                    <span>PENGAJAR · 04</span>
+                    <span class="font-[var(--font-jp)] text-[#5B665D]">規律・体力指導</span>
+                  </div>
+                  <div class="my-auto flex items-center justify-center">
+                                          <div class="flex h-20 w-20 items-center justify-center rounded-full border border-[#2A8A24]/35 bg-white font-display text-2xl font-normal text-[#1B5C20] shadow-xs">
+                        P4
+                      </div>
+                                      </div>
+                  <span class="text-center text-[11px] text-[#5B665D]">Pembina Fisik &amp; Kedisiplinan</span>
+                </div>
+                <div class="p-5">
+                  <h3 class="font-display text-lg font-medium text-[#141E16]">Pengajar 4</h3>
+                  <p class="mt-0.5 text-xs font-semibold text-[#2A8A24]">Pembina Fisik &amp; Kedisiplinan</p>
+                  <p class="mt-2.5 text-xs leading-relaxed text-[#5B665D]">
+                    Membentuk kebugaran fisik, ketahanan mental, serta pembiasaan disiplin 5S dan ketepatan waktu.
+                  </p>
+                </div>
+              </article>
+                      </div>
+        </div>
+      </section>
+
+      <!-- Atmospheric Torii Footer Horizon -->
+      <section class="relative overflow-hidden border-t border-[#DAD9D0] bg-white pt-16 pb-14">
+        <div class="pointer-events-none absolute inset-x-0 bottom-0 h-[420px]">
+          <img
+            src="/assets/images/footer_torii_mist_1796222042442.webp"
+            alt=""
+            aria-hidden="true"
+            referrerpolicy="no-referrer"
+            class="h-full w-full object-cover object-bottom opacity-80"
+          />
+          <div class="absolute inset-0 bg-gradient-to-b from-white via-white/75 to-white/15" aria-hidden="true"></div>
+        </div>
+
+        <div class="relative mx-auto max-w-6xl px-4 sm:px-8 lg:px-12">
+          <div class="border border-[#DAD9D0] bg-white/95 p-8 backdrop-blur-xs sm:p-10">
+            <div class="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
+              <div>
+                <span class="text-[11px] font-semibold tracking-[0.18em] text-[#2A8A24]">KUNJUNGAN &amp; KONSULTASI</span>
+                <h2 class="mt-2 font-display text-2xl font-medium text-[#141E16] sm:text-3xl">
+                  Ingin berkonsultasi langsung dengan tim pengajar?
+                </h2>
+                <p class="mt-1 text-sm text-[#5B665D]">
+                  Senin – Jumat: 08.00 – 17.00 WIB · Sabtu: 09.00 – 14.00 WIB
+                </p>
+              </div>
+              <div class="flex flex-wrap gap-3">
+                <a
+                  href="/galeri"
+                  class="inline-flex min-h-[44px] items-center border border-[#DAD9D0] bg-white px-5 py-2.5 text-xs font-bold text-[#141E16] transition-colors hover:border-[#2A8A24] whitespace-nowrap"
+                >
+                  Lihat Galeri Kegiatan ↗
+                </a>
+                <a
+                  href="/#kontak"
+                  class="inline-flex min-h-[44px] items-center bg-[#1B5C20] px-5 py-2.5 text-xs font-bold text-white transition-colors hover:bg-[#2A8A24] whitespace-nowrap"
+                >
+                  Daftar &amp; Konsultasi ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <footer class="mt-20 border-t border-[#141E16]/25 pt-8">
+            <div class="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
+              <a href="/" class="flex items-center gap-3">
+                <img
+                  src="/uploads/cms/brand/20261204011604-7pmr80fChAXe.webp"
+                  alt="Logo LPK Yotsu Bagumi"
+                  referrerpolicy="no-referrer"
+                  class="h-10 w-10 rounded-full border border-[#2A8A24]/30 bg-white object-cover"
+                />
+                <div>
+                  <span class="block font-display text-base font-medium tracking-wide text-[#141E16]">
+                    LPK Yotsu Bagumi
+                  </span>
+                  <span class="block font-[var(--font-jp)] text-xs text-[#1B5C20]">
+                    四つ葉組メダン
+                  </span>
+                </div>
+              </a>
+
+              <nav aria-label="Tautan bawah" class="flex flex-wrap items-center gap-6 text-xs font-semibold text-[#141E16]">
+                <a href="/#about" class="hover:text-[#1B5C20]">Tentang Kami</a>
+                <a href="/direksi" class="text-[#1B5C20]">Direksi &amp; Pengajar</a>
+                <a href="/#program" class="hover:text-[#1B5C20]">Program</a>
+                <a href="/galeri" class="hover:text-[#1B5C20]">Galeri</a>
+                                  <a href="/" class="text-[#1B5C20] hover:underline">Beranda ↗</a>
+                              </nav>
+            </div>
+
+            <div class="mt-6 flex flex-col items-start justify-between gap-4 border-t border-[#141E16]/12 pt-5 sm:flex-row sm:items-center">
+              <span class="text-[11px] font-semibold tracking-[0.16em] text-[#2B372D]">
+                MEDIA SOSIAL RESMI · 公式SNS
+              </span>
+              <div class="flex flex-wrap items-center gap-2.5">
+                                                    <a
+                    href="https://instagram.com/@lpkyotsubagumiedit"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram LPK Yotsu Bagumi"
+                    class="inline-flex items-center gap-2 border border-[#141E16]/20 bg-white/80 px-3 py-1.5 text-xs font-semibold text-[#141E16] backdrop-blur-xs transition-colors hover:border-[#1B5C20] hover:bg-white hover:text-[#1B5C20]"
+                  >
+                                          <svg class="h-3.5 w-3.5 text-[#1B5C20]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                      </svg>
+                                        <span>Instagram</span>
+                  </a>
+                                                    <a
+                    href="https://tiktok.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="TikTok LPK Yotsu Bagumi"
+                    class="inline-flex items-center gap-2 border border-[#141E16]/20 bg-white/80 px-3 py-1.5 text-xs font-semibold text-[#141E16] backdrop-blur-xs transition-colors hover:border-[#1B5C20] hover:bg-white hover:text-[#1B5C20]"
+                  >
+                                          <svg class="h-3.5 w-3.5 text-[#1B5C20]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+                      </svg>
+                                        <span>TikTok</span>
+                  </a>
+                                                    <a
+                    href="https://facebook.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook LPK Yotsu Bagumi"
+                    class="inline-flex items-center gap-2 border border-[#141E16]/20 bg-white/80 px-3 py-1.5 text-xs font-semibold text-[#141E16] backdrop-blur-xs transition-colors hover:border-[#1B5C20] hover:bg-white hover:text-[#1B5C20]"
+                  >
+                                          <svg class="h-3.5 w-3.5 text-[#1B5C20]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                      </svg>
+                                        <span>Facebook</span>
+                  </a>
+                              </div>
+            </div>
+
+            <div class="mt-5 flex flex-col items-start justify-between gap-2 text-xs text-[#2B372D] sm:flex-row sm:items-center">
+              <span>© 2026 LPK Yotsu Bagumi. Seluruh hak cipta dilindungi.</span>
+              <span>Terdaftar Resmi di Kemenkumham RI (SK AHU Tahun 2024)</span>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <!-- Design-Matched Editorial Floating WhatsApp Concierge -->
+    <div id="wa-float-wrap" class="fixed right-4 bottom-4 z-50 sm:right-7 sm:bottom-7">
+      <div
+        id="wa-float-popover"
+        role="dialog"
+        aria-label="Admin WhatsApp LPK Yotsu Bagumi"
+        class="panel-pop hidden absolute right-0 bottom-full mb-3 w-76 border border-[#DAD9D0] bg-white p-4 shadow-[0_22px_50px_-14px_rgba(20,30,22,0.22)]"
+      >
+        <div class="flex items-center justify-between border-b border-[#DAD9D0] pb-2.5">
+          <div>
+            <span class="block text-[10px] font-semibold tracking-[0.18em] text-[#2A8A24]">KONSULTASI RESMI</span>
+            <span class="block font-display text-base font-medium text-[#141E16]">Hubungi Admin WhatsApp</span>
+          </div>
+          <span class="font-[var(--font-jp)] text-xs text-[#5B665D]">相談</span>
+        </div>
+        <div class="mt-3 space-y-2.5">
+                                  <a
+              href="https://wa.me/6282174070452?text=Halo%20Admin%20LPK%20Yotsu%20Bagumi%20Medan%2C%20saya%20ingin%20konsultasi%20program%2C%20pendaftaran%2C%20dan%20jadwal%20kelas."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="group flex items-center justify-between gap-3 border border-[#1B5C20]/25 bg-[#FAFBF8] px-3.5 py-2.5 transition-colors hover:border-[#1B5C20] hover:bg-[#EAF4E8]/70"
+            >
+              <div>
+                <strong class="block text-xs font-bold text-[#141E16]">Admin Resmi · Konsultasi &amp; Kelas</strong>
+                <span class="block font-mono text-[11px] tabular-nums text-[#5B665D]">0821-7407-0452</span>
+              </div>
+              <span class="text-xs font-bold text-[#1B5C20] transition-transform group-hover:translate-x-0.5">Chat ↗</span>
+            </a>
+                  </div>
+      </div>
+
+      <button
+        id="wa-float-btn"
+        type="button"
+        aria-expanded="false"
+        aria-controls="wa-float-popover"
+        aria-label="Konsultasi melalui WhatsApp resmi LPK Yotsu Bagumi"
+        class="inline-flex min-h-[40px] items-center gap-2 border border-[#DAD9D0] bg-white/92 px-3.5 py-2 text-[#141E16] shadow-[0_8px_22px_-8px_rgba(20,30,22,0.14)] backdrop-blur-md transition-colors duration-150 hover:border-[#2A8A24]/60 hover:text-[#1B5C20]"
+      >
+        <svg class="h-4 w-4 shrink-0 text-[#2A8A24]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.11c-.25.7-1.44 1.34-2 1.42-.51.08-1.17.11-1.89-.12-.44-.14-1-.33-1.72-.64-3.02-1.31-4.99-4.35-5.14-4.55-.15-.2-1.22-1.63-1.22-3.1 0-1.47.77-2.19 1.04-2.49.27-.3.6-.38.8-.38h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.67 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.12.08.73-.17 1.43z" />
+        </svg>
+        <span class="hidden text-xs font-medium tracking-wide sm:inline">WhatsApp</span>
+      </button>
+    </div>
+
+    
+  

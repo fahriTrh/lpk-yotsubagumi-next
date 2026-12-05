@@ -1,0 +1,749 @@
+
+    <!-- Top Navigation Bar (3-Zone Contract — Airy Light Mist Header) -->
+    <header class="sticky top-0 z-40 border-b border-[#DAD9D0]/80 bg-white/90 backdrop-blur-md">
+      <div class="mx-auto flex h-20 max-w-7xl items-center justify-between gap-8 px-4 sm:px-8 lg:px-12">
+        <!-- Zone 1: Official Clover Logo (nama lembaga tampil di bawah navbar) -->
+        <a
+          href="/"
+          class="flex items-center whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#2A8A24]"
+          aria-label="LPK Yotsu Bagumi"
+        >
+          <img
+            src="/uploads/cms/brand/20261204011604-7pmr80fChAXe.webp"
+            alt="Logo LPK Yotsu Bagumi"
+            referrerpolicy="no-referrer"
+            class="h-16 w-16 rounded-full border border-[#2A8A24]/30 bg-white object-cover"
+          />
+          <span class="sr-only">LPK Yotsu Bagumi</span>
+        </a>
+
+        <!-- Zone 2: Single-line nav links with Tentang Kami Sub-Menu -->
+        <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-8">
+          <div class="relative flex h-20 items-center" id="about-dropdown-wrap">
+            <a
+              id="about-dropdown-btn"
+              href="/#about"
+              aria-expanded="false"
+              aria-haspopup="true"
+              class="inline-flex items-center gap-1.5 py-2 text-sm font-medium text-[#1B5C20] transition-colors duration-150 hover:text-[#1B5C20] whitespace-nowrap shrink-0"
+            >
+              <span>Tentang Kami</span>
+              <svg class="h-3.5 w-3.5 text-[#2A8A24] transition-transform duration-150" id="about-dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </a>
+
+            <div
+              id="about-dropdown-menu"
+              role="menu"
+              class="panel-pop hidden absolute left-0 top-full z-50 -mt-1 w-64 pt-2"
+            >
+              <div class="border border-[#DAD9D0] bg-white py-1.5 text-[#141E16] shadow-xl">
+                <a
+                  href="/#about"
+                  role="menuitem"
+                  class="about-dropdown-link block px-4 py-2.5 text-sm font-medium text-[#141E16] transition-colors hover:bg-[#EAF4E8] hover:text-[#1B5C20]"
+                >
+                  Profil &amp; Tentang Kami
+                </a>
+                <a
+                  href="/direksi"
+                  role="menuitem"
+                  class="about-dropdown-link block px-4 py-2.5 text-sm font-medium text-[#141E16] transition-colors hover:bg-[#EAF4E8] hover:text-[#1B5C20]"
+                >
+                  Jajaran Direksi &amp; Pengajar
+                </a>
+                <a
+                  href="/galeri"
+                  role="menuitem"
+                  class="about-dropdown-link block px-4 py-2.5 text-sm font-medium bg-[#EAF4E8] text-[#1B5C20] transition-colors hover:bg-[#EAF4E8] hover:text-[#1B5C20]"
+                >
+                  Galeri Kegiatan
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a
+            href="/#program"
+            class="relative py-1 text-sm font-medium text-[#141E16] transition-colors duration-150 hover:text-[#1B5C20] after:absolute after:inset-x-0 after:bottom-0 after:h-[1.5px] after:origin-left after:scale-x-0 after:bg-[#2A8A24] after:transition-transform after:duration-200 hover:after:scale-x-100 whitespace-nowrap shrink-0"
+          >
+            Program
+          </a>
+          <a
+            href="/#testimoni"
+            class="relative py-1 text-sm font-medium text-[#141E16] transition-colors duration-150 hover:text-[#1B5C20] after:absolute after:inset-x-0 after:bottom-0 after:h-[1.5px] after:origin-left after:scale-x-0 after:bg-[#2A8A24] after:transition-transform after:duration-200 hover:after:scale-x-100 whitespace-nowrap shrink-0"
+          >
+            Testimoni
+          </a>
+          <a
+            href="/#faq"
+            class="relative py-1 text-sm font-medium text-[#141E16] transition-colors duration-150 hover:text-[#1B5C20] after:absolute after:inset-x-0 after:bottom-0 after:h-[1.5px] after:origin-left after:scale-x-0 after:bg-[#2A8A24] after:transition-transform after:duration-200 hover:after:scale-x-100 whitespace-nowrap shrink-0"
+          >
+            FAQ
+          </a>
+        </nav>
+
+        <!-- Zone 3: 1 Primary CTA -->
+        <div class="flex items-center gap-3 shrink-0">
+          <a
+            href="/#kontak"
+            class="hidden sm:inline-flex items-center gap-2 bg-[#1B5C20] px-4 py-2 text-xs font-bold tracking-wide text-white transition-colors duration-150 hover:bg-[#2A8A24] whitespace-nowrap shrink-0"
+          >
+            <span>Daftar Sekarang</span>
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M7 17L17 7M7 7h10v10" />
+            </svg>
+          </a>
+
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Buka menu navigasi"
+            class="inline-flex h-11 w-11 items-center justify-center border border-[#DAD9D0] bg-white text-[#141E16] transition-colors hover:border-[#2A8A24] hover:text-[#1B5C20] md:hidden"
+          >
+            <svg id="icon-menu-open" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="icon-menu-close" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden border-t border-[#DAD9D0] bg-white px-4 py-4 md:hidden">
+        <nav aria-label="Navigasi seluler" class="flex flex-col gap-1">
+          <a href="/#about" class="mobile-nav-link flex min-h-[44px] items-center px-3 text-sm font-medium text-[#141E16] hover:bg-[#EAF4E8] hover:text-[#1B5C20]">Tentang Kami</a>
+          <div class="ml-4 flex flex-col border-l border-[#2A8A24]/30 pl-3">
+            <a href="/direksi" class="mobile-nav-link flex min-h-[40px] items-center px-3 text-xs font-medium text-[#5B665D] hover:bg-[#EAF4E8] hover:text-[#1B5C20]">Jajaran Direksi &amp; Pengajar</a>
+            <a href="/galeri" class="mobile-nav-link flex min-h-[40px] items-center px-3 text-xs bg-[#EAF4E8] font-semibold text-[#1B5C20] hover:bg-[#EAF4E8] hover:text-[#1B5C20]">Galeri Kegiatan</a>
+          </div>
+          <a href="/#program" class="mobile-nav-link flex min-h-[44px] items-center px-3 text-sm font-medium text-[#141E16] hover:bg-[#EAF4E8] hover:text-[#1B5C20]">Program</a>
+          <a href="/#testimoni" class="mobile-nav-link flex min-h-[44px] items-center px-3 text-sm font-medium text-[#141E16] hover:bg-[#EAF4E8] hover:text-[#1B5C20]">Testimoni</a>
+          <a href="/#faq" class="mobile-nav-link flex min-h-[44px] items-center px-3 text-sm font-medium text-[#141E16] hover:bg-[#EAF4E8] hover:text-[#1B5C20]">FAQ</a>
+          <a
+            href="/#kontak"
+            class="mobile-nav-link mt-2 flex min-h-[44px] items-center justify-center gap-2 bg-[#1B5C20] px-4 text-sm font-bold text-white hover:bg-[#2A8A24]"
+          >
+            <span>Daftar Sekarang</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Atmospheric Floral Japanese Horizon Header -->
+      <section class="relative overflow-hidden bg-[#F4F6F3] py-12 lg:py-16">
+        <div class="absolute inset-0">
+          <img
+            src="/assets/images/gallery_wagasa_sakura_1796228820865.webp"
+            alt=""
+            aria-hidden="true"
+            referrerpolicy="no-referrer"
+            class="h-full w-full object-cover object-[70%_48%] opacity-70"
+          />
+          <div class="absolute inset-0 bg-gradient-to-b from-white/80 via-white/55 to-transparent" aria-hidden="true"></div>
+          <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-white via-white/85 to-transparent" aria-hidden="true"></div>
+        </div>
+
+        <div class="relative mx-auto max-w-7xl px-4 sm:px-8 lg:px-12">
+          <div class="flex items-center justify-between gap-4 border-b border-[#DAD9D0] pb-4 text-[11px] font-medium tracking-[0.16em] text-[#5B665D]">
+            <div class="flex items-center gap-2">
+              <a href="/" class="hover:text-[#1B5C20]">Beranda</a>
+              <span aria-hidden="true">/</span>
+              <a href="/#about" class="hover:text-[#1B5C20]">Tentang Kami</a>
+              <span aria-hidden="true">/</span>
+              <span class="font-semibold text-[#1B5C20]">Galeri</span>
+            </div>
+            <span class="font-[var(--font-jp)] text-[#1B5C20]">ギャラリー</span>
+          </div>
+
+          <div class="mx-auto mt-10 max-w-3xl text-center">
+            <div class="hero-enter inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+              <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+              <span>DOKUMENTASI RESMI · KEGIATAN &amp; ALUMNI</span>
+              <span class="inline-block h-[1px] w-7 bg-[#2A8A24]/60" aria-hidden="true"></span>
+            </div>
+            <h1 class="hero-enter hero-delay-1 mt-3 font-display text-[clamp(2.1rem,3.8vw,3.35rem)] font-medium leading-[1.1] tracking-[-0.02em] text-[#141E16] text-balance">
+              Galeri Kegiatan &amp;
+                              <span class="italic text-[#1B5C20]">Alumni di Jepang</span>
+                          </h1>
+            <p class="hero-enter hero-delay-2 mx-auto mt-3 max-w-xl text-sm leading-relaxed text-[#2B372D]">
+              Dokumentasi asli tim pengajar, penyerahan kontrak, kebersamaan siswa, hingga aktivitas alumni di Jepang.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Photo-First Gallery Grid -->
+      <section class="relative overflow-hidden border-t border-[#DAD9D0] bg-white py-14 lg:py-20">
+        <div class="bg-wagara-kikko pointer-events-none absolute inset-0 opacity-35" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.95)_45%,rgba(255,255,255,0.6)_100%)]" aria-hidden="true"></div>
+
+        <div class="reveal-section relative mx-auto max-w-7xl px-4 sm:px-8 lg:px-12">
+          <!-- Interactive Category Filter Tabs -->
+          <div class="flex flex-col justify-between gap-4 border-b border-[#DAD9D0] pb-6 sm:flex-row sm:items-center">
+            <div role="tablist" aria-label="Filter galeri" class="inline-flex flex-wrap gap-1 border border-[#DAD9D0] bg-[#FAFBF8] p-1">
+              <button
+                type="button"
+                data-filter="all"
+                class="gallery-filter-btn min-h-[40px] bg-[#1B5C20] px-4 py-2 text-xs font-semibold text-white transition-colors sm:text-sm whitespace-nowrap"
+              >
+                Semua Foto (13)
+              </button>
+              <button
+                type="button"
+                data-filter="jepang"
+                class="gallery-filter-btn min-h-[40px] px-4 py-2 text-xs font-semibold text-[#5B665D] transition-colors hover:text-[#141E16] sm:text-sm whitespace-nowrap"
+              >
+                Kehidupan di Jepang
+              </button>
+              <button
+                type="button"
+                data-filter="lpk"
+                class="gallery-filter-btn min-h-[40px] px-4 py-2 text-xs font-semibold text-[#5B665D] transition-colors hover:text-[#141E16] sm:text-sm whitespace-nowrap"
+              >
+                Gedung LPK &amp; Pemberkasan
+              </button>
+              <button
+                type="button"
+                data-filter="kebersamaan"
+                class="gallery-filter-btn min-h-[40px] px-4 py-2 text-xs font-semibold text-[#5B665D] transition-colors hover:text-[#141E16] sm:text-sm whitespace-nowrap"
+              >
+                Kebersamaan Siswa
+              </button>
+            </div>
+            <span class="font-mono text-xs text-[#5B665D]">Klik foto untuk memperbesar</span>
+          </div>
+
+          <div class="reveal-stagger mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:auto-rows-[250px]">
+                                        <article
+                data-category="jepang"
+                data-item-id="item-1"
+                 data-tall="true"                 class="gallery-card group relative min-h-[300px] lg:row-span-2 lg:min-h-[500px] overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8]"
+              >
+                <button
+                  type="button"
+                  data-lightbox-index="0"
+                  aria-label="Perbesar foto Kunjungan Kuil Shizuoka Sengen, Jepang"
+                  class="lightbox-trigger relative block h-full w-full text-left"
+                >
+                  <img
+                    src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.47__2__638c53aa.webp"
+                    alt="Kunjungan Kuil Shizuoka Sengen, Jepang"
+                    referrerpolicy="no-referrer"
+                    class="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
+                  />
+                  <div class="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#141E16]/85 via-[#141E16]/35 to-transparent"></div>
+                  <div class="absolute right-4 bottom-4 left-4 text-white">
+                    <span class="block font-mono text-[10px] tracking-[0.16em] text-[#D8F7D3]">01 · KEHIDUPAN DI JEPANG</span>
+                    <h2 class="mt-0.5 font-display text-lg font-medium">Kunjungan Kuil Shizuoka Sengen, Jepang</h2>
+                  </div>
+                </button>
+              </article>
+                                        <article
+                data-category="lpk"
+                data-item-id="item-2"
+                                class="gallery-card group relative min-h-[260px] overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8]"
+              >
+                <button
+                  type="button"
+                  data-lightbox-index="1"
+                  aria-label="Perbesar foto Tim Pengajar &amp; Staf Resmi LPK Yotsu Bagumi"
+                  class="lightbox-trigger relative block h-full w-full text-left"
+                >
+                  <img
+                    src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.48__2__c6123158.webp"
+                    alt="Tim Pengajar &amp; Staf Resmi LPK Yotsu Bagumi"
+                    referrerpolicy="no-referrer"
+                    class="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
+                  />
+                  <div class="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#141E16]/85 via-[#141E16]/35 to-transparent"></div>
+                  <div class="absolute right-4 bottom-4 left-4 text-white">
+                    <span class="block font-mono text-[10px] tracking-[0.16em] text-[#D8F7D3]">02 · GEDUNG LPK &amp; PEMBERKASAN</span>
+                    <h2 class="mt-0.5 font-display text-lg font-medium">Tim Pengajar &amp; Staf Resmi LPK Yotsu Bagumi</h2>
+                  </div>
+                </button>
+              </article>
+                                        <article
+                data-category="lpk"
+                data-item-id="item-3"
+                                class="gallery-card group relative min-h-[260px] overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8]"
+              >
+                <button
+                  type="button"
+                  data-lightbox-index="2"
+                  aria-label="Perbesar foto Penyerahan Kontrak Kerja &amp; Pendampingan Orang Tua"
+                  class="lightbox-trigger relative block h-full w-full text-left"
+                >
+                  <img
+                    src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.48__1__b314ba55.webp"
+                    alt="Penyerahan Kontrak Kerja &amp; Pendampingan Orang Tua"
+                    referrerpolicy="no-referrer"
+                    class="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
+                  />
+                  <div class="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#141E16]/85 via-[#141E16]/35 to-transparent"></div>
+                  <div class="absolute right-4 bottom-4 left-4 text-white">
+                    <span class="block font-mono text-[10px] tracking-[0.16em] text-[#D8F7D3]">03 · GEDUNG LPK &amp; PEMBERKASAN</span>
+                    <h2 class="mt-0.5 font-display text-lg font-medium">Penyerahan Kontrak Kerja &amp; Pendampingan Orang Tua</h2>
+                  </div>
+                </button>
+              </article>
+                                        <article
+                data-category="jepang"
+                data-item-id="item-4"
+                                class="gallery-card group relative min-h-[260px] overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8]"
+              >
+                <button
+                  type="button"
+                  data-lightbox-index="3"
+                  aria-label="Perbesar foto Musim Semi Sakura di Jepang"
+                  class="lightbox-trigger relative block h-full w-full text-left"
+                >
+                  <img
+                    src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.45__3__0ea3478c.webp"
+                    alt="Musim Semi Sakura di Jepang"
+                    referrerpolicy="no-referrer"
+                    class="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
+                  />
+                  <div class="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#141E16]/85 via-[#141E16]/35 to-transparent"></div>
+                  <div class="absolute right-4 bottom-4 left-4 text-white">
+                    <span class="block font-mono text-[10px] tracking-[0.16em] text-[#D8F7D3]">04 · KEHIDUPAN DI JEPANG</span>
+                    <h2 class="mt-0.5 font-display text-lg font-medium">Musim Semi Sakura di Jepang</h2>
+                  </div>
+                </button>
+              </article>
+                                        <article
+                data-category="jepang"
+                data-item-id="item-5"
+                                class="gallery-card group relative min-h-[260px] overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8]"
+              >
+                <button
+                  type="button"
+                  data-lightbox-index="4"
+                  aria-label="Perbesar foto Kelulusan Sekolah Bahasa di Jepang"
+                  class="lightbox-trigger relative block h-full w-full text-left"
+                >
+                  <img
+                    src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.47__3__4207074e.webp"
+                    alt="Kelulusan Sekolah Bahasa di Jepang"
+                    referrerpolicy="no-referrer"
+                    class="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
+                  />
+                  <div class="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#141E16]/85 via-[#141E16]/35 to-transparent"></div>
+                  <div class="absolute right-4 bottom-4 left-4 text-white">
+                    <span class="block font-mono text-[10px] tracking-[0.16em] text-[#D8F7D3]">05 · KEHIDUPAN DI JEPANG</span>
+                    <h2 class="mt-0.5 font-display text-lg font-medium">Kelulusan Sekolah Bahasa di Jepang</h2>
+                  </div>
+                </button>
+              </article>
+                                        <article
+                data-category="jepang"
+                data-item-id="item-6"
+                                class="gallery-card group relative min-h-[260px] overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8]"
+              >
+                <button
+                  type="button"
+                  data-lightbox-index="5"
+                  aria-label="Perbesar foto Musim Dingin &amp; Snowboarding di Jepang"
+                  class="lightbox-trigger relative block h-full w-full text-left"
+                >
+                  <img
+                    src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.47_1dc1f506.webp"
+                    alt="Musim Dingin &amp; Snowboarding di Jepang"
+                    referrerpolicy="no-referrer"
+                    class="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
+                  />
+                  <div class="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#141E16]/85 via-[#141E16]/35 to-transparent"></div>
+                  <div class="absolute right-4 bottom-4 left-4 text-white">
+                    <span class="block font-mono text-[10px] tracking-[0.16em] text-[#D8F7D3]">06 · KEHIDUPAN DI JEPANG</span>
+                    <h2 class="mt-0.5 font-display text-lg font-medium">Musim Dingin &amp; Snowboarding di Jepang</h2>
+                  </div>
+                </button>
+              </article>
+                                        <article
+                data-category="jepang"
+                data-item-id="item-7"
+                                class="gallery-card group relative min-h-[260px] overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8]"
+              >
+                <button
+                  type="button"
+                  data-lightbox-index="6"
+                  aria-label="Perbesar foto Patung Hachiko, Shibuya Tokyo"
+                  class="lightbox-trigger relative block h-full w-full text-left"
+                >
+                  <img
+                    src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.46_12dfa3c0.webp"
+                    alt="Patung Hachiko, Shibuya Tokyo"
+                    referrerpolicy="no-referrer"
+                    class="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
+                  />
+                  <div class="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#141E16]/85 via-[#141E16]/35 to-transparent"></div>
+                  <div class="absolute right-4 bottom-4 left-4 text-white">
+                    <span class="block font-mono text-[10px] tracking-[0.16em] text-[#D8F7D3]">07 · KEHIDUPAN DI JEPANG</span>
+                    <h2 class="mt-0.5 font-display text-lg font-medium">Patung Hachiko, Shibuya Tokyo</h2>
+                  </div>
+                </button>
+              </article>
+                                        <article
+                data-category="jepang"
+                data-item-id="item-8"
+                                class="gallery-card group relative min-h-[260px] overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8]"
+              >
+                <button
+                  type="button"
+                  data-lightbox-index="7"
+                  aria-label="Perbesar foto Kebersamaan Pekerja Indonesia di Jepang"
+                  class="lightbox-trigger relative block h-full w-full text-left"
+                >
+                  <img
+                    src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.46__1__d62ce30f.webp"
+                    alt="Kebersamaan Pekerja Indonesia di Jepang"
+                    referrerpolicy="no-referrer"
+                    class="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
+                  />
+                  <div class="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#141E16]/85 via-[#141E16]/35 to-transparent"></div>
+                  <div class="absolute right-4 bottom-4 left-4 text-white">
+                    <span class="block font-mono text-[10px] tracking-[0.16em] text-[#D8F7D3]">08 · KEHIDUPAN DI JEPANG</span>
+                    <h2 class="mt-0.5 font-display text-lg font-medium">Kebersamaan Pekerja Indonesia di Jepang</h2>
+                  </div>
+                </button>
+              </article>
+                                        <article
+                data-category="lpk"
+                data-item-id="item-9"
+                 data-tall="true"                 class="gallery-card group relative min-h-[300px] lg:row-span-2 lg:min-h-[500px] overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8]"
+              >
+                <button
+                  type="button"
+                  data-lightbox-index="8"
+                  aria-label="Perbesar foto Perjanjian Kerja Program Tokutei Ginou"
+                  class="lightbox-trigger relative block h-full w-full text-left"
+                >
+                  <img
+                    src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.48_4812732f.webp"
+                    alt="Perjanjian Kerja Program Tokutei Ginou"
+                    referrerpolicy="no-referrer"
+                    class="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
+                  />
+                  <div class="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#141E16]/85 via-[#141E16]/35 to-transparent"></div>
+                  <div class="absolute right-4 bottom-4 left-4 text-white">
+                    <span class="block font-mono text-[10px] tracking-[0.16em] text-[#D8F7D3]">09 · GEDUNG LPK &amp; PEMBERKASAN</span>
+                    <h2 class="mt-0.5 font-display text-lg font-medium">Perjanjian Kerja Program Tokutei Ginou</h2>
+                  </div>
+                </button>
+              </article>
+                                        <article
+                data-category="lpk"
+                data-item-id="item-10"
+                                class="gallery-card group relative min-h-[260px] overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8]"
+              >
+                <button
+                  type="button"
+                  data-lightbox-index="9"
+                  aria-label="Perbesar foto Peserta Pelatihan &amp; Tim Pengajar di Halaman LPK"
+                  class="lightbox-trigger relative block h-full w-full text-left"
+                >
+                  <img
+                    src="/assets/aistudio/hero-yotsu-cropped.webp"
+                    alt="Peserta Pelatihan &amp; Tim Pengajar di Halaman LPK"
+                    referrerpolicy="no-referrer"
+                    class="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
+                  />
+                  <div class="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#141E16]/85 via-[#141E16]/35 to-transparent"></div>
+                  <div class="absolute right-4 bottom-4 left-4 text-white">
+                    <span class="block font-mono text-[10px] tracking-[0.16em] text-[#D8F7D3]">10 · GEDUNG LPK &amp; PEMBERKASAN</span>
+                    <h2 class="mt-0.5 font-display text-lg font-medium">Peserta Pelatihan &amp; Tim Pengajar di Halaman LPK</h2>
+                  </div>
+                </button>
+              </article>
+                                        <article
+                data-category="lpk"
+                data-item-id="item-11"
+                                class="gallery-card group relative min-h-[260px] overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8]"
+              >
+                <button
+                  type="button"
+                  data-lightbox-index="10"
+                  aria-label="Perbesar foto Gedung &amp; Papan Informasi Resmi LPK"
+                  class="lightbox-trigger relative block h-full w-full text-left"
+                >
+                  <img
+                    src="/assets/aistudio/galeri-gedung-lpk.webp"
+                    alt="Gedung &amp; Papan Informasi Resmi LPK"
+                    referrerpolicy="no-referrer"
+                    class="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
+                  />
+                  <div class="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#141E16]/85 via-[#141E16]/35 to-transparent"></div>
+                  <div class="absolute right-4 bottom-4 left-4 text-white">
+                    <span class="block font-mono text-[10px] tracking-[0.16em] text-[#D8F7D3]">11 · GEDUNG LPK &amp; PEMBERKASAN</span>
+                    <h2 class="mt-0.5 font-display text-lg font-medium">Gedung &amp; Papan Informasi Resmi LPK</h2>
+                  </div>
+                </button>
+              </article>
+                                        <article
+                data-category="kebersamaan"
+                data-item-id="item-12"
+                                class="gallery-card group relative min-h-[260px] overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8]"
+              >
+                <button
+                  type="button"
+                  data-lightbox-index="11"
+                  aria-label="Perbesar foto Gathering Kebersamaan Angkatan"
+                  class="lightbox-trigger relative block h-full w-full text-left"
+                >
+                  <img
+                    src="/assets/aistudio/galeri-gathering-angkatan.webp"
+                    alt="Gathering Kebersamaan Angkatan"
+                    referrerpolicy="no-referrer"
+                    class="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
+                  />
+                  <div class="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#141E16]/85 via-[#141E16]/35 to-transparent"></div>
+                  <div class="absolute right-4 bottom-4 left-4 text-white">
+                    <span class="block font-mono text-[10px] tracking-[0.16em] text-[#D8F7D3]">12 · KEBERSAMAAN SISWA</span>
+                    <h2 class="mt-0.5 font-display text-lg font-medium">Gathering Kebersamaan Angkatan</h2>
+                  </div>
+                </button>
+              </article>
+                                        <article
+                data-category="kebersamaan"
+                data-item-id="item-13"
+                                class="gallery-card group relative min-h-[260px] overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8]"
+              >
+                <button
+                  type="button"
+                  data-lightbox-index="12"
+                  aria-label="Perbesar foto Apresiasi &amp; Kekompakan Peserta"
+                  class="lightbox-trigger relative block h-full w-full text-left"
+                >
+                  <img
+                    src="/assets/aistudio/galeri-siswa-prestasi.webp"
+                    alt="Apresiasi &amp; Kekompakan Peserta"
+                    referrerpolicy="no-referrer"
+                    class="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
+                  />
+                  <div class="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#141E16]/85 via-[#141E16]/35 to-transparent"></div>
+                  <div class="absolute right-4 bottom-4 left-4 text-white">
+                    <span class="block font-mono text-[10px] tracking-[0.16em] text-[#D8F7D3]">13 · KEBERSAMAAN SISWA</span>
+                    <h2 class="mt-0.5 font-display text-lg font-medium">Apresiasi &amp; Kekompakan Peserta</h2>
+                  </div>
+                </button>
+              </article>
+                      </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div
+      id="lightbox-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightbox-title"
+      class="fixed inset-0 z-50 hidden items-center justify-center bg-[#141E16]/90 p-4 backdrop-blur-sm"
+    >
+      <div class="relative w-full max-w-4xl border border-white/15 bg-[#141E16] text-white shadow-2xl">
+        <div class="flex items-center justify-between border-b border-white/15 px-5 py-3.5">
+          <div>
+            <span id="lightbox-cat" class="block font-mono text-[10px] font-semibold tracking-[0.18em] text-[#9DD497]"></span>
+            <h3 id="lightbox-title" class="mt-0.5 font-display text-lg font-medium text-white"></h3>
+          </div>
+          <button
+            id="lightbox-close"
+            type="button"
+            aria-label="Tutup tampilan foto"
+            class="inline-flex h-10 w-10 items-center justify-center border border-white/20 text-white transition-colors hover:border-[#2A8A24] hover:bg-[#1B5C20]"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div class="relative flex max-h-[65vh] items-center justify-center overflow-hidden bg-black/50 p-3 sm:p-5">
+          <img
+            id="lightbox-img"
+            src=""
+            alt=""
+            referrerpolicy="no-referrer"
+            class="max-h-[58vh] w-auto max-w-full object-contain"
+          />
+          <button
+            id="lightbox-prev"
+            type="button"
+            aria-label="Foto sebelumnya"
+            class="absolute left-3 top-1/2 inline-flex h-11 w-11 -translate-y-1/2 items-center justify-center border border-white/20 bg-[#141E16]/80 text-white transition-colors hover:border-[#2A8A24] hover:bg-[#1B5C20]"
+          >
+            ←
+          </button>
+          <button
+            id="lightbox-next"
+            type="button"
+            aria-label="Foto berikutnya"
+            class="absolute right-3 top-1/2 inline-flex h-11 w-11 -translate-y-1/2 items-center justify-center border border-white/20 bg-[#141E16]/80 text-white transition-colors hover:border-[#2A8A24] hover:bg-[#1B5C20]"
+          >
+            →
+          </button>
+        </div>
+
+        <div class="border-t border-white/15 px-5 py-3.5">
+          <button
+            id="lightbox-desc-toggle"
+            type="button"
+            aria-expanded="false"
+            class="inline-flex items-center gap-2 text-xs font-semibold text-[#C6F3BF] hover:text-white"
+          >
+            <span id="lightbox-desc-toggle-label">Lihat Keterangan</span>
+            <span id="lightbox-desc-toggle-icon" class="font-mono text-sm">+</span>
+          </button>
+          <p id="lightbox-desc" class="mt-2 hidden text-xs leading-relaxed text-[#E5E7E4] sm:text-sm"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Atmospheric Torii Footer Horizon -->
+    <section class="relative overflow-hidden border-t border-[#DAD9D0] bg-white pt-14 pb-12">
+      <div class="pointer-events-none absolute inset-x-0 bottom-0 h-[360px]">
+        <img
+          src="/assets/images/footer_torii_mist_1796222042442.webp"
+          alt=""
+          aria-hidden="true"
+          referrerpolicy="no-referrer"
+          class="h-full w-full object-cover object-bottom opacity-80"
+        />
+        <div class="absolute inset-0 bg-gradient-to-b from-white via-white/75 to-white/15" aria-hidden="true"></div>
+      </div>
+
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-8 lg:px-12">
+        <footer class="mt-20 border-t border-[#141E16]/25 pt-8">
+            <div class="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
+              <a href="/" class="flex items-center gap-3">
+                <img
+                  src="/uploads/cms/brand/20261204011604-7pmr80fChAXe.webp"
+                  alt="Logo LPK Yotsu Bagumi"
+                  referrerpolicy="no-referrer"
+                  class="h-10 w-10 rounded-full border border-[#2A8A24]/30 bg-white object-cover"
+                />
+                <div>
+                  <span class="block font-display text-base font-medium tracking-wide text-[#141E16]">
+                    LPK Yotsu Bagumi
+                  </span>
+                  <span class="block font-[var(--font-jp)] text-xs text-[#1B5C20]">
+                    四つ葉組メダン
+                  </span>
+                </div>
+              </a>
+
+              <nav aria-label="Tautan bawah" class="flex flex-wrap items-center gap-6 text-xs font-semibold text-[#141E16]">
+                <a href="/#about" class="hover:text-[#1B5C20]">Tentang Kami</a>
+                <a href="/direksi" class="hover:text-[#1B5C20]">Direksi &amp; Pengajar</a>
+                <a href="/#program" class="hover:text-[#1B5C20]">Program</a>
+                <a href="/galeri" class="text-[#1B5C20]">Galeri</a>
+                                  <a href="/" class="text-[#1B5C20] hover:underline">Beranda ↗</a>
+                              </nav>
+            </div>
+
+            <div class="mt-6 flex flex-col items-start justify-between gap-4 border-t border-[#141E16]/12 pt-5 sm:flex-row sm:items-center">
+              <span class="text-[11px] font-semibold tracking-[0.16em] text-[#2B372D]">
+                MEDIA SOSIAL RESMI · 公式SNS
+              </span>
+              <div class="flex flex-wrap items-center gap-2.5">
+                                                    <a
+                    href="https://instagram.com/@lpkyotsubagumiedit"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram LPK Yotsu Bagumi"
+                    class="inline-flex items-center gap-2 border border-[#141E16]/20 bg-white/80 px-3 py-1.5 text-xs font-semibold text-[#141E16] backdrop-blur-xs transition-colors hover:border-[#1B5C20] hover:bg-white hover:text-[#1B5C20]"
+                  >
+                                          <svg class="h-3.5 w-3.5 text-[#1B5C20]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                      </svg>
+                                        <span>Instagram</span>
+                  </a>
+                                                    <a
+                    href="https://tiktok.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="TikTok LPK Yotsu Bagumi"
+                    class="inline-flex items-center gap-2 border border-[#141E16]/20 bg-white/80 px-3 py-1.5 text-xs font-semibold text-[#141E16] backdrop-blur-xs transition-colors hover:border-[#1B5C20] hover:bg-white hover:text-[#1B5C20]"
+                  >
+                                          <svg class="h-3.5 w-3.5 text-[#1B5C20]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+                      </svg>
+                                        <span>TikTok</span>
+                  </a>
+                                                    <a
+                    href="https://facebook.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook LPK Yotsu Bagumi"
+                    class="inline-flex items-center gap-2 border border-[#141E16]/20 bg-white/80 px-3 py-1.5 text-xs font-semibold text-[#141E16] backdrop-blur-xs transition-colors hover:border-[#1B5C20] hover:bg-white hover:text-[#1B5C20]"
+                  >
+                                          <svg class="h-3.5 w-3.5 text-[#1B5C20]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                      </svg>
+                                        <span>Facebook</span>
+                  </a>
+                              </div>
+            </div>
+
+            <div class="mt-5 flex flex-col items-start justify-between gap-2 text-xs text-[#2B372D] sm:flex-row sm:items-center">
+              <span>© 2026 LPK Yotsu Bagumi. Seluruh hak cipta dilindungi.</span>
+              <span>Terdaftar Resmi di Kemenkumham RI (SK AHU Tahun 2024)</span>
+            </div>
+          </footer>
+      </div>
+    </section>
+
+    <!-- Design-Matched Editorial Floating WhatsApp Concierge -->
+    <div id="wa-float-wrap" class="fixed right-4 bottom-4 z-50 sm:right-7 sm:bottom-7">
+      <div
+        id="wa-float-popover"
+        role="dialog"
+        aria-label="Admin WhatsApp LPK Yotsu Bagumi"
+        class="panel-pop hidden absolute right-0 bottom-full mb-3 w-76 border border-[#DAD9D0] bg-white p-4 shadow-[0_22px_50px_-14px_rgba(20,30,22,0.22)]"
+      >
+        <div class="flex items-center justify-between border-b border-[#DAD9D0] pb-2.5">
+          <div>
+            <span class="block text-[10px] font-semibold tracking-[0.18em] text-[#2A8A24]">KONSULTASI RESMI</span>
+            <span class="block font-display text-base font-medium text-[#141E16]">Hubungi Admin WhatsApp</span>
+          </div>
+          <span class="font-[var(--font-jp)] text-xs text-[#5B665D]">相談</span>
+        </div>
+        <div class="mt-3 space-y-2.5">
+                                  <a
+              href="https://wa.me/6282174070452?text=Halo%20Admin%20LPK%20Yotsu%20Bagumi%20Medan%2C%20saya%20ingin%20konsultasi%20program%2C%20pendaftaran%2C%20dan%20jadwal%20kelas."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="group flex items-center justify-between gap-3 border border-[#1B5C20]/25 bg-[#FAFBF8] px-3.5 py-2.5 transition-colors hover:border-[#1B5C20] hover:bg-[#EAF4E8]/70"
+            >
+              <div>
+                <strong class="block text-xs font-bold text-[#141E16]">Admin Resmi · Konsultasi &amp; Kelas</strong>
+                <span class="block font-mono text-[11px] tabular-nums text-[#5B665D]">0821-7407-0452</span>
+              </div>
+              <span class="text-xs font-bold text-[#1B5C20] transition-transform group-hover:translate-x-0.5">Chat ↗</span>
+            </a>
+                  </div>
+      </div>
+
+      <button
+        id="wa-float-btn"
+        type="button"
+        aria-expanded="false"
+        aria-controls="wa-float-popover"
+        aria-label="Konsultasi melalui WhatsApp resmi LPK Yotsu Bagumi"
+        class="inline-flex min-h-[40px] items-center gap-2 border border-[#DAD9D0] bg-white/92 px-3.5 py-2 text-[#141E16] shadow-[0_8px_22px_-8px_rgba(20,30,22,0.14)] backdrop-blur-md transition-colors duration-150 hover:border-[#2A8A24]/60 hover:text-[#1B5C20]"
+      >
+        <svg class="h-4 w-4 shrink-0 text-[#2A8A24]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.11c-.25.7-1.44 1.34-2 1.42-.51.08-1.17.11-1.89-.12-.44-.14-1-.33-1.72-.64-3.02-1.31-4.99-4.35-5.14-4.55-.15-.2-1.22-1.63-1.22-3.1 0-1.47.77-2.19 1.04-2.49.27-.3.6-.38.8-.38h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.67 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.12.08.73-.17 1.43z" />
+        </svg>
+        <span class="hidden text-xs font-medium tracking-wide sm:inline">WhatsApp</span>
+      </button>
+    </div>
+
+        
+  
