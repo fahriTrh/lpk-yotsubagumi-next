@@ -1,6 +1,6 @@
-import fs from "fs";
-import path from "path";
 import ScriptRunner from "@/components/ScriptRunner";
+import direksiBodyHtml from "@/data/direksi_body.html";
+import direksiMainJs from "@/data/direksi_main.txt";
 import { optimizeImages } from "@/lib/optimizeImages";
 import type { Metadata } from "next";
 
@@ -31,13 +31,8 @@ const jsonLd = {
 };
 
 export default function Direksi() {
-  const html = optimizeImages(
-    fs.readFileSync(path.join(process.cwd(), "src", "data", "direksi_body.html"), "utf8")
-  );
-  const script = fs.readFileSync(
-    path.join(process.cwd(), "src", "data", "direksi_main.js"),
-    "utf8"
-  );
+  const html = optimizeImages(direksiBodyHtml);
+  const script = direksiMainJs;
   return (
     <>
       <script

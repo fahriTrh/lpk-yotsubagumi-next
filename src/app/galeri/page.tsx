@@ -1,6 +1,6 @@
-import fs from "fs";
-import path from "path";
 import ScriptRunner from "@/components/ScriptRunner";
+import galeriBodyHtml from "@/data/galeri_body.html";
+import galeriMainJs from "@/data/galeri_main.txt";
 import { optimizeImages } from "@/lib/optimizeImages";
 import type { Metadata } from "next";
 
@@ -31,13 +31,8 @@ const jsonLd = {
 };
 
 export default function Galeri() {
-  const html = optimizeImages(
-    fs.readFileSync(path.join(process.cwd(), "src", "data", "galeri_body.html"), "utf8")
-  );
-  const script = fs.readFileSync(
-    path.join(process.cwd(), "src", "data", "galeri_main.js"),
-    "utf8"
-  );
+  const html = optimizeImages(galeriBodyHtml);
+  const script = galeriMainJs;
   return (
     <>
       <script

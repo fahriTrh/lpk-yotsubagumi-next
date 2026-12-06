@@ -1,6 +1,6 @@
-import fs from "fs";
-import path from "path";
 import ScriptRunner from "@/components/ScriptRunner";
+import homeBodyHtml from "@/data/home_body.html";
+import homeMainJs from "@/data/home_main.txt";
 import { optimizeImages } from "@/lib/optimizeImages";
 import type { Metadata } from "next";
 
@@ -48,13 +48,8 @@ const jsonLd = [
 ];
 
 export default function Home() {
-  const html = optimizeImages(
-    fs.readFileSync(path.join(process.cwd(), "src", "data", "home_body.html"), "utf8")
-  );
-  const script = fs.readFileSync(
-    path.join(process.cwd(), "src", "data", "home_main.js"),
-    "utf8"
-  );
+  const html = optimizeImages(homeBodyHtml);
+  const script = homeMainJs;
   return (
     <>
       <script
