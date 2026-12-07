@@ -1,2 +1,0 @@
-ORIGINAL: '<p>Hiragana, Katakana, Kanji, JFT-Basic &amp; JLPT N5-N4.</p><span>日本語教師・スタッフ</span>'
-DUMP: '<p>Hiragana, Katakana, Kanji, JFT-Basic &amp; JLPT N5-N4.</p><span>日本語教師・スタッフ</span>'

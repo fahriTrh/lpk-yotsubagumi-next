@@ -1,10 +1,13 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 
 const LOGO = "/uploads/cms/brand/20261204011604-7pmr80fChAXe.webp";
 
 export default function LoadingScreen() {
+  const pathname = usePathname() || "/";
+  const isJa = pathname === "/ja" || pathname.startsWith("/ja/");
   const [visible, setVisible] = useState(true);
   const [fading, setFading] = useState(false);
 
@@ -54,7 +57,7 @@ export default function LoadingScreen() {
       }`}
       role="status"
       aria-live="polite"
-      aria-label="Memuat halaman"
+              aria-label={isJa ? "ページを読み込み中" : "Memuat halaman"}
     >
       <img
         src={LOGO}
@@ -77,7 +80,7 @@ export default function LoadingScreen() {
         />
       </div>
       <p className="mt-5 text-sm font-medium tracking-wide text-[#5B665D]">
-        Memuat LPK Yotsu Bagumi Medan&hellip;
+        {isJa ? "LPK Yotsu Bagumi Medan を読み込み中…" : "Memuat LPK Yotsu Bagumi Medan…"}
       </p>
     </div>
   );

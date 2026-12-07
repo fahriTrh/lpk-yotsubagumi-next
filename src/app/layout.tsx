@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import LoadingScreen from "@/components/LoadingScreen";
+import LanguageToggle from "@/components/LanguageToggle";
 
 const SITE_NAME = "LPK Yotsu Bagumi Medan";
 const SITE_DESC =
@@ -69,6 +70,7 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col">
         {children}
         <LoadingScreen />
+        <LanguageToggle />
       </body>
     </html>
   );

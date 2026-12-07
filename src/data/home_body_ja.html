@@ -1,0 +1,1336 @@
+
+<!-- Top Navigation Bar (3-Zone Contract — Airy Light Mist Header) -->
+<header class="sticky top-0 z-40 border-b border-[#DAD9D0]/80 bg-white/90 backdrop-blur-md">
+<div class="mx-auto flex h-20 max-w-7xl items-center justify-between gap-8 px-4 sm:px-8 lg:px-12">
+<!-- Zone 1: Official Clover Logo (nama lembaga tampil di bawah navbar) -->
+<a aria-label="LPK Yotsu Bagumi" class="flex items-center whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#2A8A24]" href="#beranda">
+<img alt="ロゴ LPK Yotsu Bagumi" class="h-16 w-16 rounded-full border border-[#2A8A24]/30 bg-white object-cover" referrerpolicy="no-referrer" src="/uploads/cms/brand/20261204011604-7pmr80fChAXe.webp"/>
+<span class="sr-only">LPK Yotsu Bagumi</span>
+</a>
+<!-- Zone 2: Single-line nav links with Tentang Kami Sub-Menu -->
+<nav aria-label="メインナビゲーション" class="hidden md:flex items-center gap-8">
+<div class="relative flex h-20 items-center" id="about-dropdown-wrap">
+<a aria-expanded="false" aria-haspopup="true" class="inline-flex items-center gap-1.5 py-2 text-sm font-medium text-[#141E16] transition-colors duration-150 hover:text-[#1B5C20] whitespace-nowrap shrink-0" href="#about" id="about-dropdown-btn">
+<span>私たちについて</span>
+<svg aria-hidden="true" class="h-3.5 w-3.5 text-[#2A8A24] transition-transform duration-150" fill="none" id="about-dropdown-chevron" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M6 9l6 6 6-6"></path>
+</svg>
+</a>
+<div class="panel-pop hidden absolute left-0 top-full z-50 -mt-1 w-64 pt-2" id="about-dropdown-menu" role="menu">
+<div class="border border-[#DAD9D0] bg-white py-1.5 text-[#141E16] shadow-xl">
+<a class="about-dropdown-link block px-4 py-2.5 text-sm font-medium text-[#141E16] transition-colors hover:bg-[#EAF4E8] hover:text-[#1B5C20]" href="#about" role="menuitem">プロフィールと私たちについて</a>
+<a class="about-dropdown-link block px-4 py-2.5 text-sm font-medium text-[#141E16] transition-colors hover:bg-[#EAF4E8] hover:text-[#1B5C20]" href="/ja/direksi" role="menuitem">理事会・講師紹介</a>
+<a class="about-dropdown-link block px-4 py-2.5 text-sm font-medium text-[#141E16] transition-colors hover:bg-[#EAF4E8] hover:text-[#1B5C20]" href="/ja/galeri" role="menuitem">アクティビティギャラリー</a>
+</div>
+</div>
+</div>
+<a class="relative py-1 text-sm font-medium text-[#141E16] transition-colors duration-150 hover:text-[#1B5C20] after:absolute after:inset-x-0 after:bottom-0 after:h-[1.5px] after:origin-left after:scale-x-0 after:bg-[#2A8A24] after:transition-transform after:duration-200 hover:after:scale-x-100 whitespace-nowrap shrink-0" href="#program">プログラム</a>
+<a class="relative py-1 text-sm font-medium text-[#141E16] transition-colors duration-150 hover:text-[#1B5C20] after:absolute after:inset-x-0 after:bottom-0 after:h-[1.5px] after:origin-left after:scale-x-0 after:bg-[#2A8A24] after:transition-transform after:duration-200 hover:after:scale-x-100 whitespace-nowrap shrink-0" href="#testimoni">お客様の声</a>
+<a class="relative py-1 text-sm font-medium text-[#141E16] transition-colors duration-150 hover:text-[#1B5C20] after:absolute after:inset-x-0 after:bottom-0 after:h-[1.5px] after:origin-left after:scale-x-0 after:bg-[#2A8A24] after:transition-transform after:duration-200 hover:after:scale-x-100 whitespace-nowrap shrink-0" href="#faq">よくある質問</a>
+</nav>
+<!-- Zone 3: 1 Primary CTA -->
+<div class="flex items-center gap-3 shrink-0">
+<a class="hidden sm:inline-flex items-center gap-2 bg-[#1B5C20] px-4 py-2 text-xs font-bold tracking-wide text-white transition-colors duration-150 hover:bg-[#2A8A24] whitespace-nowrap shrink-0" href="#kontak">
+<span>今すぐ登録</span>
+<svg aria-hidden="true" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M7 17L17 7M7 7h10v10"></path>
+</svg>
+</a>
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="ナビゲーションメニューを開く" class="inline-flex h-11 w-11 items-center justify-center border border-[#DAD9D0] bg-white text-[#141E16] transition-colors hover:border-[#2A8A24] hover:text-[#1B5C20] md:hidden" id="mobile-menu-btn" type="button">
+<svg aria-hidden="true" class="h-5 w-5" fill="none" id="icon-menu-open" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M4 6h16M4 12h16M4 18h16"></path>
+</svg>
+<svg aria-hidden="true" class="hidden h-5 w-5" fill="none" id="icon-menu-close" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M18 6L6 18M6 6l12 12"></path>
+</svg>
+</button>
+</div>
+</div>
+<!-- Mobile Menu -->
+<div class="hidden border-t border-[#DAD9D0] bg-white px-4 py-4 md:hidden" id="mobile-menu">
+<nav aria-label="モバイルナビゲーション" class="flex flex-col gap-1">
+<a class="mobile-nav-link flex min-h-[44px] items-center px-3 text-sm font-medium text-[#141E16] hover:bg-[#EAF4E8] hover:text-[#1B5C20]" href="#about">私たちについて</a>
+<div class="ml-4 flex flex-col border-l border-[#2A8A24]/30 pl-3">
+<a class="mobile-nav-link flex min-h-[40px] items-center px-3 text-xs font-medium text-[#5B665D] hover:bg-[#EAF4E8] hover:text-[#1B5C20]" href="/ja/direksi">理事会・講師紹介</a>
+<a class="mobile-nav-link flex min-h-[40px] items-center px-3 text-xs font-medium text-[#5B665D] hover:bg-[#EAF4E8] hover:text-[#1B5C20]" href="/ja/galeri">アクティビティギャラリー</a>
+</div>
+<a class="mobile-nav-link flex min-h-[44px] items-center px-3 text-sm font-medium text-[#141E16] hover:bg-[#EAF4E8] hover:text-[#1B5C20]" href="#program">プログラム</a>
+<a class="mobile-nav-link flex min-h-[44px] items-center px-3 text-sm font-medium text-[#141E16] hover:bg-[#EAF4E8] hover:text-[#1B5C20]" href="#testimoni">お客様の声</a>
+<a class="mobile-nav-link flex min-h-[44px] items-center px-3 text-sm font-medium text-[#141E16] hover:bg-[#EAF4E8] hover:text-[#1B5C20]" href="#faq">よくある質問</a>
+<a class="mobile-nav-link mt-2 flex min-h-[44px] items-center justify-center gap-2 bg-[#1B5C20] px-4 text-sm font-bold text-white hover:bg-[#2A8A24]" href="#kontak">
+<span>今すぐ登録</span>
+</a>
+</nav>
+</div>
+</header>
+<main>
+<!-- Atmospheric Japanese Horizon Hero with Gallery-Matted Real LPK Photo -->
+<section class="relative overflow-hidden bg-[#F4F6F3]" id="beranda">
+<div class="absolute inset-0">
+<img alt="" aria-hidden="true" class="h-full w-full object-cover object-[72%_50%] opacity-85" referrerpolicy="no-referrer" src="/assets/images/hero_japan_mist_1796222041024.webp"/>
+<div aria-hidden="true" class="absolute inset-0 bg-gradient-to-r from-white/90 via-white/65 to-white/25"></div>
+<div aria-hidden="true" class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-white via-white/85 to-transparent sm:h-40"></div>
+</div>
+<div class="relative mx-auto max-w-7xl px-4 pt-8 pb-16 sm:px-8 lg:px-12 lg:pt-12 lg:pb-20">
+<!-- Quiet Top Coordinate Strip -->
+<div class="mb-8 flex w-full items-center justify-between gap-4 text-[11px] font-medium tracking-[0.18em] text-[#1B5C20] lg:mb-10">
+<div class="flex min-w-0 flex-wrap items-baseline gap-x-3 gap-y-1">
+<span class="font-display text-lg font-bold tracking-[0.08em] text-[#141E16] sm:text-xl">LPK よつばぐみ</span>
+<span class="font-[var(--font-jp)] text-xs font-medium text-[#1B5C20]">四つ葉組メダン · 日本へ</span>
+</div>
+<span class="hidden shrink-0 sm:inline">インドネシア — 日本</span>
+</div>
+<!-- Balanced 2-Column Editorial Hero Split -->
+<div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
+<!-- Left Column: Editorial Serif Typography -->
+<div class="flex flex-col justify-center lg:col-span-6">
+<p class="hero-enter text-[11px] font-semibold tracking-[0.22em] text-[#1B5C20]">RI Kemenkumham・SK AHU-0007874.AH.01.01.TAHUN 2026 によって正式に登録</p>
+<h1 class="hero-enter hero-delay-1 mt-4 font-display text-[clamp(2.45rem,4.5vw,4.15rem)] font-medium leading-[1.08] tracking-[-0.02em] text-[#141E16] text-balance">スキルの開発、<span class="block italic text-[#1B5C20]">未来を築く。</span>
+</h1>
+<p class="hero-enter hero-delay-2 mt-5 max-w-lg text-sm leading-[1.75] text-[#2B372D] sm:text-[15px]">日本語研修機関、5S規律の育成、Ginou JisshuuおよびTokutei Ginouチャンネルを通じた正式な職業紹介。</p>
+<div class="hero-enter hero-delay-3 mt-8 flex flex-wrap items-center gap-4">
+<a class="inline-flex min-h-[46px] items-center gap-3 bg-[#1B5C20] px-7 py-3 text-sm font-bold text-white shadow-sm transition-all duration-150 hover:-translate-y-0.5 hover:bg-[#2A8A24] whitespace-nowrap shrink-0" href="#kontak">
+<span>今すぐ登録</span>
+<svg aria-hidden="true" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M7 17L17 7M7 7h10v10"></path>
+</svg>
+</a>
+<a class="inline-flex min-h-[46px] items-center gap-2 border border-[#1B5C20]/35 bg-white/90 px-6 py-3 text-sm font-semibold text-[#141E16] backdrop-blur-xs transition-colors duration-150 hover:border-[#1B5C20] hover:text-[#1B5C20] whitespace-nowrap shrink-0" href="#program">
+<span>プログラムを見る</span>
+<svg aria-hidden="true" class="h-4 w-4 text-[#2A8A24]" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M12 5v14M19 12l-7 7-7-7"></path>
+</svg>
+</a>
+</div>
+</div>
+<!-- Right Column: Real LPK Group Photo Framed in Gallery White Mat & Clover Offset Wireframe -->
+<div class="hero-enter hero-delay-2 lg:col-span-6">
+<div class="relative mx-auto max-w-xl lg:max-w-none">
+<div aria-hidden="true" class="pointer-events-none absolute -top-3.5 right-3.5 bottom-3.5 -left-3.5 hidden border border-[#2A8A24]/50 sm:block"></div>
+<div class="relative border border-[#DAD9D0] bg-white/95 p-2.5 shadow-[0_22px_50px_-15px_rgba(20,30,22,0.18)] backdrop-blur-xs">
+<div class="overflow-hidden bg-[#EAF4E8]">
+<img alt="研修参加者と講師 LPK Yotsu Bagumi Medan 施設建物前" class="aspect-[6/5] w-full object-cover object-center transition-transform duration-700 ease-out hover:scale-[1.02]" referrerpolicy="no-referrer" src="/uploads/cms/heroes/20261204005555-SsIOchbXaCKF.webp"/>
+</div>
+<div class="mt-2.5 flex items-center justify-between px-1 pb-0.5 text-[10px] font-medium tracking-[0.16em] text-[#5B665D]">
+<span>LPK Yotsu Bagumi Medan</span>
+<span class="font-[var(--font-jp)] text-[#1B5C20]">四つ葉組メダン</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Quiet Scroll Cue Seated Inside the Mist Transition -->
+<div class="mt-12 flex items-center justify-center gap-3 text-[11px] font-medium tracking-[0.2em] text-[#5B665D]">
+<span aria-hidden="true" class="inline-block h-[1px] w-8 bg-[#2A8A24]/50"></span>
+<span class="font-[var(--font-jp)]">未来へ、一歩ずつ</span>
+<span aria-hidden="true" class="inline-block h-[1px] w-8 bg-[#2A8A24]/50"></span>
+</div>
+</div>
+</section>
+<!-- Architectural Quick Path Strip -->
+<section aria-label="情報への素早いアクセス" class="border-y border-[#DAD9D0] bg-white">
+<div class="mx-auto grid max-w-6xl grid-cols-1 divide-y divide-[#DAD9D0] sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+<a class="group flex items-center justify-between gap-4 px-6 py-5 transition-colors hover:bg-[#EAF4E8]/45" href="#about">
+<div>
+<span class="block font-mono text-[10px] font-semibold tracking-[0.18em] text-[#2A8A24]">01・機関概要</span>
+<span class="mt-1 block font-display text-lg font-medium text-[#141E16]">Yotsu Bagumiについて</span>
+</div>
+<span class="text-sm font-semibold text-[#2A8A24] transition-transform group-hover:translate-x-0.5">↗</span>
+</a>
+<a class="group flex items-center justify-between gap-4 px-6 py-5 transition-colors hover:bg-[#EAF4E8]/45" href="#program">
+<div>
+<span class="block font-mono text-[10px] font-semibold tracking-[0.18em] text-[#2A8A24]">02・オフィシャルトラック</span>
+<span class="mt-1 block font-display text-lg font-medium text-[#141E16]">Ginou Jisshuu &amp; SSW</span>
+</div>
+<span class="text-sm font-semibold text-[#2A8A24] transition-transform group-hover:translate-x-0.5">↗</span>
+</a>
+<a class="group flex items-center justify-between gap-4 px-6 py-5 transition-colors hover:bg-[#EAF4E8]/45" href="#testimoni">
+<div>
+<span class="block font-mono text-[10px] font-semibold tracking-[0.18em] text-[#2A8A24]">03・日本の卒業生</span>
+<span class="mt-1 block font-display text-lg font-medium text-[#141E16]">ストーリーと職業紹介</span>
+</div>
+<span class="text-sm font-semibold text-[#2A8A24] transition-transform group-hover:translate-x-0.5">↗</span>
+</a>
+</div>
+</section>
+<!-- 01 · Tentang Kami -->
+<section class="relative overflow-hidden bg-white py-20 lg:py-28" id="about">
+<div aria-hidden="true" class="bg-wagara-shippo pointer-events-none absolute inset-0 opacity-45"></div>
+<div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.94)_35%,rgba(255,255,255,0.55)_100%)]"></div>
+<svg aria-hidden="true" class="ornament-sway pointer-events-none absolute top-10 right-6 hidden h-44 w-44 text-[#2A8A24] opacity-[0.13] md:block lg:right-12" fill="none" stroke="currentColor" stroke-width="1.2" viewbox="0 0 180 180">
+<path d="M128 164C126 122 116 92 88 64" stroke-linecap="round"></path>
+<path d="M88 64C76 48 60 44 54 54C48 64 60 76 88 64Z"></path>
+<path d="M88 64C74 78 72 96 82 100C92 104 102 90 88 64Z"></path>
+<path d="M88 64C102 48 118 44 124 54C130 64 118 76 88 64Z"></path>
+<path d="M88 64C98 42 94 26 84 26C74 26 74 42 88 64Z"></path>
+<circle cx="144" cy="40" r="3.5"></circle>
+<circle cx="42" cy="112" r="2.5"></circle>
+</svg>
+<svg aria-hidden="true" class="pointer-events-none absolute bottom-10 left-4 hidden h-36 w-36 text-[#1B5C20] opacity-[0.11] md:block lg:left-10" fill="none" stroke="currentColor" stroke-width="1.1" viewbox="0 0 140 140">
+<path d="M12 128V36M12 128H104"></path>
+<path d="M12 82L58 36L104 82L58 128Z"></path>
+<path d="M35 105L81 59M35 59L81 105" stroke-dasharray="3 3"></path>
+<circle cx="58" cy="82" r="9"></circle>
+</svg>
+<div class="relative mx-auto max-w-6xl px-4 sm:px-8 lg:px-12">
+<div class="reveal-section">
+<div class="mx-auto max-w-2xl text-center">
+<div class="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]/60"></span>
+<span>01 · ABOUT US · 私たちについて</span>
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]/60"></span>
+</div>
+<h2 class="mt-4 font-display text-[clamp(2rem,3.6vw,3rem)] font-medium leading-[1.15] tracking-[-0.02em] text-[#141E16] text-balance">即戦力となる人材を形成し、<span class="text-[#2A8A24]">日本で生き残る。</span>
+</h2>
+<p class="mt-3 font-display text-base italic text-[#5B665D]">正式に認可されたSOと提携した公的職業訓練機関（非送出し機関）の資格を有します。</p>
+</div>
+<!-- Editorial Spread A -->
+<div class="mt-16 grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
+<div class="relative mx-auto w-full max-w-md lg:col-span-6 lg:max-w-none">
+<div aria-hidden="true" class="pointer-events-none absolute -top-3.5 right-3.5 bottom-3.5 -left-3.5 hidden border border-[#2A8A24]/45 sm:block"></div>
+<div class="relative overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8]" data-dot-active="w-6 bg-white" data-dot-inactive="w-1.5 bg-white/60" data-logo-slideshow="">
+<div class="relative aspect-[6/5] w-full">
+<img alt="オフィスビル LPK Yotsu Bagumi Medan" class="absolute inset-0 h-full w-full object-cover object-center transition-opacity duration-700 ease-out opacity-100" data-logo-slide="" referrerpolicy="no-referrer" src="/assets/aistudio/galeri-gedung-lpk.webp"/>
+<img alt="参加者グループの集会活動 LPK Yotsu Bagumi Medan" aria-hidden="true" class="absolute inset-0 h-full w-full object-cover object-center transition-opacity duration-700 ease-out opacity-0" data-logo-slide="" referrerpolicy="no-referrer" src="/assets/aistudio/galeri-gathering-angkatan.webp"/>
+<img alt="アチーブメント参加者 LPK Yotsu Bagumi Medan" aria-hidden="true" class="absolute inset-0 h-full w-full object-cover object-center transition-opacity duration-700 ease-out opacity-0" data-logo-slide="" referrerpolicy="no-referrer" src="/assets/aistudio/galeri-siswa-prestasi.webp"/>
+</div>
+<div class="pointer-events-none absolute inset-0 flex items-center justify-between p-3">
+<button aria-label="前の写真を表示" class="pointer-events-auto inline-flex h-9 w-9 items-center justify-center border border-white/60 bg-black/25 text-white backdrop-blur-xs transition-colors hover:bg-black/45 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" data-slide-prev="" type="button">
+<svg aria-hidden="true" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24">
+<path d="M15 18l-6-6 6-6"></path>
+</svg>
+</button>
+<button aria-label="次の写真を表示" class="pointer-events-auto inline-flex h-9 w-9 items-center justify-center border border-white/60 bg-black/25 text-white backdrop-blur-xs transition-colors hover:bg-black/45 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" data-slide-next="" type="button">
+<svg aria-hidden="true" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24">
+<path d="M9 18l6-6-6-6"></path>
+</svg>
+</button>
+</div>
+<div class="absolute inset-x-0 bottom-0 flex items-center justify-center gap-2 bg-gradient-to-t from-black/35 to-transparent pb-3 pt-8">
+<button aria-label="写真1を表示" class="h-1.5 rounded-full transition-all duration-300 w-6 bg-white" data-logo-dot="" type="button"></button>
+<button aria-label="写真2を表示" class="h-1.5 rounded-full transition-all duration-300 w-1.5 bg-white/60 hover:bg-white/85" data-logo-dot="" type="button"></button>
+<button aria-label="写真3を表示" class="h-1.5 rounded-full transition-all duration-300 w-1.5 bg-white/60 hover:bg-white/85" data-logo-dot="" type="button"></button>
+</div>
+</div>
+<p class="mt-3 flex items-center justify-between text-[11px] font-medium tracking-[0.14em] text-[#5B665D]">
+<span>アクティビティと建物 LPK</span>
+<span class="font-[var(--font-jp)] text-[#1B5C20]">四つ葉組メダン</span>
+</p>
+</div>
+<div class="lg:col-span-6">
+<span class="text-[11px] font-semibold tracking-[0.18em] text-[#2A8A24]">哲学とコーチング</span>
+<h3 class="mt-3 font-display text-[clamp(1.6rem,2.6vw,2.2rem)] font-medium leading-snug text-[#141E16]">基礎から就職までの総合的な指導。</h3>
+<p class="mt-4 text-sm leading-[1.8] text-[#5B665D] sm:text-[15px]">LPK Yotsu Bagumi Medanでの研修は、ゼロからの日本語教育、5Sの仕事規律の精神形成、就職面接シミュレーション、公文書処理などを組み合わせたものです。</p>
+<div class="mt-8 border-t border-[#DAD9D0] pt-6">
+<div class="flex flex-wrap items-center gap-x-7 gap-y-3">
+<a class="inline-flex items-center gap-2 border-b border-[#2A8A24] pb-1 text-sm font-semibold text-[#1B5C20] transition-colors hover:text-[#2A8A24]" href="#profile">
+<span>機関の完全なプロフィール</span>
+<span>↗</span>
+</a>
+<a class="inline-flex items-center gap-1.5 border-b border-transparent pb-1 text-sm font-semibold text-[#141E16] transition-colors hover:border-[#2A8A24] hover:text-[#1B5C20]" href="/ja/direksi">
+<span>理事会・講師 ↗</span>
+</a>
+<a class="inline-flex items-center gap-1.5 border-b border-transparent pb-1 text-sm font-semibold text-[#141E16] transition-colors hover:border-[#2A8A24] hover:text-[#1B5C20]" href="/ja/galeri">
+<span>アクティビティギャラリー ↗</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Editorial Spread B -->
+<div class="mt-20 grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
+<div class="order-2 lg:order-1 lg:col-span-6">
+<span class="text-[11px] font-semibold tracking-[0.18em] text-[#2A8A24]">機関の利点</span>
+<h3 class="mt-3 font-display text-[clamp(1.55rem,2.4vw,2.05rem)] font-medium leading-snug text-[#141E16]">国際的な仕事の世界で競争する準備ができています。</h3>
+<div class="mt-7 divide-y divide-[#DAD9D0] border-y border-[#DAD9D0]">
+<div class="py-4">
+<strong class="block font-display text-lg font-medium text-[#141E16]">01. 経験豊富な講師</strong>
+<span class="mt-1 block text-sm leading-relaxed text-[#5B665D]">日本のインターンシップ卒業生のほか、日本の労働文化を理解する実務家やビジネスパーソンが監修。</span>
+</div>
+<div class="py-4">
+<strong class="block font-display text-lg font-medium text-[#141E16]">02. 指導された集中カリキュラム</strong>
+<span class="mt-1 block text-sm leading-relaxed text-[#5B665D]">国語、数学、体育、面接、文化、規律・精神の教材が段階的に配置されています。</span>
+</div>
+<div class="py-4">
+<strong class="block font-display text-lg font-medium text-[#141E16]">03. 業務支援</strong>
+<span class="mt-1 block text-sm leading-relaxed text-[#5B665D]">ファイル作成、面接（ジョブマッチング）、MCU、日本での就職までサポート。</span>
+</div>
+<div class="py-4">
+<strong class="block font-display text-lg font-medium text-[#141E16]">04. 規律あるトレーニング環境</strong>
+<span class="mt-1 block text-sm leading-relaxed text-[#5B665D]">参加者の日常生活において、日本の規律、責任、労働倫理に慣れてください。</span>
+</div>
+<div class="py-4">
+<strong class="block font-display text-lg font-medium text-[#1B5C20]">05. 参加者の就職準備に焦点を当てる</strong>
+<span class="mt-1 block text-sm leading-relaxed text-[#5B665D]">このプログラムは、卒業生が労働倫理を理解し、積極的にコミュニケーションをとることができ、職業的に貢献し、退職後に家計を築く準備ができているように設計されています。</span>
+</div>
+</div>
+<div class="mt-6 border-l-2 border-[#2A8A24] bg-[#FAFBF8] p-5">
+<span class="text-[11px] font-semibold tracking-[0.18em] text-[#2A8A24]">私たちの取り組み</span>
+<p class="mt-2 text-sm leading-relaxed text-[#5B665D]">LPK Yotsu Bagumi Medan は、日本で即戦力となり競争できる人材の育成において、品質、誠実さ、責任を最優先にして、最高のトレーニング サービスを提供することに尽力しています。</p>
+</div>
+</div>
+<div class="relative order-1 mx-auto w-full max-w-md lg:order-2 lg:col-span-6 lg:max-w-none">
+<div aria-hidden="true" class="pointer-events-none absolute -top-4 -right-4 bottom-5 left-5 hidden border border-[#2A8A24]/45 sm:block"></div>
+<div class="relative overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8]" data-about-slideshow="">
+<div class="relative aspect-[6/5] w-full">
+<img alt="オフィスLPK Yotsu Bagumi Medanにて参加者と保護者とともに日本への正式な労働契約書を提出" class="absolute inset-0 h-full w-full object-cover object-[50%_22%] transition-opacity duration-700 ease-out opacity-100" data-about-slide="" data-caption="PENYERAHAN KONTRAK KERJA &amp; PENDAMPINGAN KELUARGA" referrerpolicy="no-referrer" src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.48__1__b314ba55.webp"/>
+<img alt="静岡浅間神社を訪問" aria-hidden="true" class="absolute inset-0 h-full w-full object-cover object-[50%_22%] transition-opacity duration-700 ease-out opacity-0" data-about-slide="" data-caption="KUNJUNGAN KUIL SHIZUOKA SENGEN, JEPANG" referrerpolicy="no-referrer" src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.47__2__638c53aa.webp"/>
+<img alt="公式ティーチング＆スタッフチーム LPK Yotsu Bagumi" aria-hidden="true" class="absolute inset-0 h-full w-full object-cover object-[50%_22%] transition-opacity duration-700 ease-out opacity-0" data-about-slide="" data-caption="TIM PENGAJAR &amp; STAF RESMI LPK YOTSU BAGUMI" referrerpolicy="no-referrer" src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.48__2__c6123158.webp"/>
+</div>
+<div class="pointer-events-none absolute inset-0 flex items-center justify-between p-3">
+<button aria-label="前の写真を表示" class="pointer-events-auto inline-flex h-9 w-9 items-center justify-center border border-white/60 bg-black/25 text-white backdrop-blur-xs transition-colors hover:bg-black/45 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" data-slide-prev="" type="button">
+<svg aria-hidden="true" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24">
+<path d="M15 18l-6-6 6-6"></path>
+</svg>
+</button>
+<button aria-label="次の写真を表示" class="pointer-events-auto inline-flex h-9 w-9 items-center justify-center border border-white/60 bg-black/25 text-white backdrop-blur-xs transition-colors hover:bg-black/45 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" data-slide-next="" type="button">
+<svg aria-hidden="true" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24">
+<path d="M9 18l6-6-6-6"></path>
+</svg>
+</button>
+</div>
+<div class="absolute inset-x-0 bottom-0 flex items-center justify-center gap-2 bg-gradient-to-t from-black/35 to-transparent pb-3 pt-8">
+<button aria-label="写真1を表示" class="h-1.5 rounded-full transition-all duration-300 w-6 bg-white" data-slide-dot="" type="button"></button>
+<button aria-label="写真2を表示" class="h-1.5 rounded-full transition-all duration-300 w-1.5 bg-white/60 hover:bg-white/85" data-slide-dot="" type="button"></button>
+<button aria-label="写真3を表示" class="h-1.5 rounded-full transition-all duration-300 w-1.5 bg-white/60 hover:bg-white/85" data-slide-dot="" type="button"></button>
+</div>
+</div>
+<p class="mt-3 text-right text-[11px] font-medium tracking-[0.14em] text-[#5B665D]" data-slide-caption="">雇用契約書の提出と家族の代理</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 02 · Standar & Fondasi Pendidikan -->
+<section class="relative overflow-hidden border-y border-[#DAD9D0] bg-[#F7F6F0] py-20 lg:py-28" id="standards">
+<img alt="" aria-hidden="true" class="pointer-events-none absolute inset-0 h-full w-full object-cover object-[center_65%] opacity-30 sm:opacity-45 lg:object-center lg:opacity-55" referrerpolicy="no-referrer" src="/assets/images/fuji_pagoda_sakura_dim.webp"/>
+<div aria-hidden="true" class="bg-wagara-asanoha pointer-events-none absolute inset-0 opacity-10 sm:opacity-15"></div>
+<div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-gradient-to-b from-white/85 via-[#F7F6F0]/75 to-white/85 sm:from-white/55 sm:via-[#F7F6F0]/40 sm:to-white/55 lg:from-white/40 lg:via-[#F7F6F0]/30 lg:to-white/40"></div>
+<svg aria-hidden="true" class="pointer-events-none absolute top-10 left-4 hidden h-40 w-40 text-[#1B5C20] opacity-[0.13] lg:block lg:left-10" fill="none" stroke="currentColor" stroke-width="1.15" viewbox="0 0 160 160">
+<path d="M18 140C38 112 52 94 74 72" stroke-linecap="round"></path>
+<path d="M58 88L28 46M58 88L46 38M58 88L68 42" stroke-linecap="round"></path>
+<path d="M74 72L66 24M74 72L92 22M74 72L112 36" stroke-linecap="round"></path>
+<circle cx="118" cy="64" r="2.5"></circle>
+</svg>
+<svg aria-hidden="true" class="pointer-events-none absolute right-4 bottom-8 hidden h-44 w-56 text-[#2A8A24] opacity-[0.12] md:block lg:right-10" fill="none" stroke="currentColor" stroke-width="1.1" viewbox="0 0 220 150">
+<path d="M22 126A96 96 0 0 1 198 126L154 136A52 52 0 0 0 66 136Z"></path>
+<path d="M110 132L38 96M110 132L62 66M110 132L92 46M110 132L128 46M110 132L158 66M110 132L182 96"></path>
+</svg>
+<div class="relative mx-auto max-w-6xl px-4 sm:px-8 lg:px-12">
+<div class="reveal-section">
+<div class="mx-auto max-w-2xl text-center">
+<div class="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]/60"></span>
+<span>02 · 基準と基礎 · 教育基準</span>
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]/60"></span>
+</div>
+<h2 class="mt-4 font-display text-[clamp(2rem,3.6vw,3rem)] font-medium leading-[1.12] tracking-[-0.02em] text-[#141E16] text-balance">準備が整い、<span class="text-[#2A8A24]">加速されていない。</span>
+</h2>
+<p class="mt-3 font-display text-base italic text-[#5B665D]">参加者が日本企業の面接選考に参加する前の 3 つの主要なベンチマーク。</p>
+</div>
+<div class="reveal-stagger mt-12 grid grid-cols-1 divide-y divide-[#DAD9D0] border border-[#DAD9D0] bg-white md:grid-cols-3 md:divide-x md:divide-y-0">
+<article class="p-7 sm:p-8">
+<div class="flex items-center justify-between text-[10px] font-mono font-semibold tracking-[0.16em] text-[#2A8A24]">
+<span>01・日本語</span>
+<span class="font-[var(--font-jp)] text-[#5B665D]">日本語</span>
+</div>
+<div class="mt-5 flex items-baseline gap-3">
+<span class="font-display text-4xl font-normal tracking-tight text-[#1B5C20] tabular-nums sm:text-5xl">N5～N4</span>
+<span class="text-[10px] font-medium tracking-[0.14em] text-[#5B665D]">コミュニケーションの対象</span>
+</div>
+<h3 class="mt-4 font-display text-xl font-medium text-[#141E16]">基礎から丁寧に指導。</h3>
+<p class="mt-2 text-sm leading-relaxed text-[#5B665D]">ひらがな・カタカナ・漢字の基本から、面接や仕事での実践会話まで。</p>
+</article>
+<article class="p-7 sm:p-8">
+<div class="flex items-center justify-between text-[10px] font-mono font-semibold tracking-[0.16em] text-[#2A8A24]">
+<span>02 · 性格と規律</span>
+<span class="font-[var(--font-jp)] text-[#5B665D]">規律・5S</span>
+</div>
+<div class="mt-5 flex items-baseline gap-3">
+<span class="font-display text-4xl font-normal tracking-tight text-[#1B5C20] tabular-nums sm:text-5xl">5S</span>
+<span class="text-[10px] font-medium tracking-[0.14em] text-[#5B665D]">倫理と精神</span>
+</div>
+<h3 class="mt-4 font-display text-xl font-medium text-[#141E16]">プロフェッショナルな態度を形成します。</h3>
+<p class="mt-2 text-sm leading-relaxed text-[#5B665D]">契約期間中に耐えられるよう、時間の規律、体力、日本人の労働倫理を養います。</p>
+</article>
+<article class="p-7 sm:p-8">
+<div class="flex items-center justify-between text-[10px] font-mono font-semibold tracking-[0.16em] text-[#2A8A24]">
+<span>03 · 完全なメンタリング</span>
+<span class="font-[var(--font-jp)] text-[#5B665D]">手続き</span>
+</div>
+<div class="mt-5 flex items-baseline gap-3">
+<span class="font-display text-4xl font-normal tracking-tight text-[#1B5C20] tabular-nums sm:text-5xl">
+                    100%
+                  </span>
+<span class="text-[10px] font-medium tracking-[0.14em] text-[#5B665D]">正式な手続き</span>
+</div>
+<h3 class="mt-4 font-display text-xl font-medium text-[#141E16]">選択から出発まで。</h3>
+<p class="mt-2 text-sm leading-relaxed text-[#5B665D]">面接シミュレーション、MCU、書類作成、出発まで完全サポート。</p>
+</article>
+</div>
+<!-- Interactive 3-Pillar Education Frame -->
+<div class="mt-12" id="education">
+<div aria-label="教育の柱 LPK Yotsu Bagumi" class="grid grid-cols-1 border border-[#DAD9D0] bg-white sm:grid-cols-3 sm:divide-x sm:divide-[#DAD9D0]" role="tablist">
+<button aria-selected="true" class="edu-tab flex min-h-[56px] items-center gap-3 bg-[#1B5C20] px-5 py-3.5 text-left text-white transition-colors duration-150" data-edu-tab="0" role="tab" type="button">
+<span class="edu-tab-num font-mono text-xs tabular-nums text-[#C6F3BF]">01</span>
+<span class="font-display text-base font-medium whitespace-nowrap">日本語</span>
+</button>
+<button aria-selected="false" class="edu-tab flex min-h-[56px] items-center gap-3 px-5 py-3.5 text-left text-[#5B665D] transition-colors duration-150 hover:bg-[#EAF4E8]/70 hover:text-[#141E16]" data-edu-tab="1" role="tab" type="button">
+<span class="edu-tab-num font-mono text-xs tabular-nums text-[#2A8A24]">02</span>
+<span class="font-display text-base font-medium whitespace-nowrap">精神的、肉体的、倫理的</span>
+</button>
+<button aria-selected="false" class="edu-tab flex min-h-[56px] items-center gap-3 px-5 py-3.5 text-left text-[#5B665D] transition-colors duration-150 hover:bg-[#EAF4E8]/70 hover:text-[#141E16]" data-edu-tab="2" role="tab" type="button">
+<span class="edu-tab-num font-mono text-xs tabular-nums text-[#2A8A24]">03</span>
+<span class="font-display text-base font-medium whitespace-nowrap">インタビューとファイル</span>
+</button>
+</div>
+<div class="grid grid-cols-1 items-stretch border-x border-b border-[#DAD9D0] bg-white lg:grid-cols-12">
+<div class="relative min-h-[260px] overflow-hidden border-b border-[#DAD9D0] bg-[#1B5C20] lg:col-span-5 lg:border-r lg:border-b-0">
+<img alt="LPK Yotsu Bagumi Medan コーチング活動の参加者" class="h-full w-full object-cover object-center opacity-92" referrerpolicy="no-referrer" src="/assets/aistudio/galeri-siswa-prestasi.webp"/>
+<div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-[#1B5C20]/80 via-transparent to-transparent"></div>
+<div class="absolute right-5 bottom-4 left-5 flex items-baseline justify-between text-xs text-white">
+<span class="font-[var(--font-jp)] tracking-wider text-[#D8F7D3]" id="edu-panel-jp">日本語教育</span>
+<span class="font-mono tabular-nums text-[#E5F4E3]" id="edu-panel-count">01 / 03</span>
+</div>
+</div>
+<div class="flex flex-col justify-center p-6 sm:p-10 lg:col-span-7">
+<div class="edu-panel" data-edu-panel="0">
+<span class="font-[var(--font-jp)] text-xs font-semibold tracking-wider text-[#2A8A24]">日本語教育</span>
+<h3 class="mt-2 font-display text-2xl font-medium leading-snug text-[#141E16] sm:text-3xl">毎日練習する言語。</h3>
+<p class="mt-3 text-sm leading-relaxed text-[#5B665D]">職場でのリーディング、リスニング、スピーキングのスキルを身につけるために初級レベルから構成されています。</p>
+<ul class="mt-5 space-y-2 border-t border-[#DAD9D0] pt-5 text-sm text-[#141E16]">
+<li class="flex items-start gap-3"><span class="text-[#2A8A24]">✓</span><span>ひらがな・カタカナ・漢字の基本入門</span></li>
+<li class="flex items-start gap-3"><span class="text-[#2A8A24]">✓</span><span>業界で通用する語彙と活発な会話</span></li>
+<li class="flex items-start gap-3"><span class="text-[#2A8A24]">✓</span><span>試験の準備と選択の定期的な評価</span></li>
+</ul>
+</div>
+<div class="edu-panel hidden" data-edu-panel="1">
+<span class="font-[var(--font-jp)] text-xs font-semibold tracking-wider text-[#2A8A24]">日本文化・マナー</span>
+<h3 class="mt-2 font-display text-2xl font-medium leading-snug text-[#141E16] sm:text-3xl">出発する前に規律に慣れてください。</h3>
+<p class="mt-3 text-sm leading-relaxed text-[#5B665D]">参加者は体力と日本の労働文化について訓練を受けているため、ホスト企業にすぐに適応できます。</p>
+<ul class="mt-5 space-y-2 border-t border-[#DAD9D0] pt-5 text-sm text-[#141E16]">
+<li class="flex items-start gap-3"><span class="text-[#2A8A24]">✓</span><span>5S文化（整備・整頓・整備・清ケツ・しつけ）</span></li>
+<li class="flex items-start gap-3"><span class="text-[#2A8A24]">✓</span><span>コミュニケーションの原則Horenso&amp;時間規律</span></li>
+<li class="flex items-start gap-3"><span class="text-[#2A8A24]">✓</span><span>参加者の身体的発達と自立</span></li>
+</ul>
+</div>
+<div class="edu-panel hidden" data-edu-panel="2">
+<span class="font-[var(--font-jp)] text-xs font-semibold tracking-wider text-[#2A8A24]">面接・書類手続き</span>
+<h3 class="mt-2 font-display text-2xl font-medium leading-snug text-[#141E16] sm:text-3xl">面接から正式書類作成までサポート。</h3>
+<p class="mt-3 text-sm leading-relaxed text-[#5B665D]">ユーザーインタビューでガイド<em>マッチングジョブ</em>)、MCU、出発ファイルの処理へ。</p>
+<ul class="mt-5 space-y-2 border-t border-[#DAD9D0] pt-5 text-sm text-[#141E16]">
+<li class="flex items-start gap-3"><span class="text-[#2A8A24]">✓</span><span>自己紹介シミュレーション（自工商会）＆面接</span></li>
+<li class="flex items-start gap-3"><span class="text-[#2A8A24]">✓</span><span>健康診断（MCU）の調整</span></li>
+<li class="flex items-start gap-3"><span class="text-[#2A8A24]">✓</span><span>パスポート、CoE、ビザおよび準備金の処理</span></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 03 · Program Pelatihan -->
+<section class="relative overflow-hidden border-b border-[#DAD9D0] bg-white py-20 lg:py-28" id="program">
+<div aria-hidden="true" class="bg-wagara-kikko pointer-events-none absolute inset-0 opacity-45"></div>
+<div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.94)_35%,rgba(255,255,255,0.52)_100%)]"></div>
+<svg aria-hidden="true" class="ornament-sway pointer-events-none absolute top-12 left-4 hidden h-44 w-44 text-[#2A8A24] opacity-[0.14] lg:block lg:left-10" fill="none" stroke="currentColor" stroke-width="1.15" viewbox="0 0 180 180">
+<path d="M14 34C54 44 82 64 114 96" stroke-linecap="round"></path>
+<g transform="translate(64 46)">
+<circle cx="0" cy="0" r="3"></circle>
+<path d="M0-5C4-14 10-12 7-4C16-7 17 1 8 2C14 10 8 15 2 8C-2 16-9 13-5 4C-14 5-15-3-6-3C-10-11-4-15 0-5Z"></path>
+</g>
+<g transform="translate(118 98) scale(0.75)">
+<circle cx="0" cy="0" r="3"></circle>
+<path d="M0-5C4-14 10-12 7-4C16-7 17 1 8 2C14 10 8 15 2 8C-2 16-9 13-5 4C-14 5-15-3-6-3C-10-11-4-15 0-5Z"></path>
+</g>
+</svg>
+<svg aria-hidden="true" class="pointer-events-none absolute right-6 bottom-12 hidden h-36 w-36 text-[#1B5C20] opacity-[0.12] lg:block lg:right-12" fill="none" stroke="currentColor" stroke-width="1.15" viewbox="0 0 140 140">
+<path d="M98 26C106 34 104 48 94 52C86 46 88 32 98 26Z"></path>
+<path d="M52 62C64 66 68 78 58 86C48 82 44 70 52 62Z"></path>
+<path d="M104 94C112 102 108 114 98 116C92 108 94 98 104 94Z"></path>
+<circle cx="78" cy="48" r="2"></circle>
+<circle cx="42" cy="104" r="2.5"></circle>
+</svg>
+<div class="relative mx-auto max-w-6xl px-4 sm:px-8 lg:px-12">
+<div class="reveal-section">
+<div class="mx-auto max-w-2xl text-center">
+<div class="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]/60"></span>
+<span>03・トレーニングプログラム・プログラム</span>
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]/60"></span>
+</div>
+<h2 class="mt-4 font-display text-[clamp(2rem,3.6vw,3rem)] font-medium leading-[1.12] tracking-[-0.02em] text-[#141E16] text-balance">日本への研修プログラムには主に 2 つの選択肢があります。</h2>
+<p class="mt-3 font-display text-base italic text-[#5B665D]">プログラム カードをクリックすると、利用可能なトレーニング プログラムの詳細が表示されます。</p>
+</div>
+<div class="reveal-stagger mt-14 grid grid-cols-1 gap-6 md:grid-cols-2">
+<div class="program-card relative flex flex-col justify-between border border-[#DAD9D0] bg-[#FAFBF8] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#2A8A24]/60">
+<button aria-expanded="false" class="program-card-btn flex w-full flex-col p-7 text-left sm:p-8" type="button">
+<div class="flex w-full items-center justify-between gap-2 text-[10px] font-semibold tracking-[0.16em]">
+<span class="font-mono tabular-nums text-[#2A8A24]">プログラム・01</span>
+<span class="text-[#5B665D]">インターンシップ / インターンシップ</span>
+</div>
+<span class="mt-5 block font-[var(--font-jp)] text-sm font-medium text-[#2A8A24]">技能実習生</span>
+<h3 class="mt-1.5 font-display text-2xl font-medium tracking-tight text-[#141E16]">Ginou Jisshuu</h3>
+<p class="mt-2 text-sm leading-relaxed text-[#5B665D]">必須の初期スキル証明書のない初心者向けの 3 ～ 5 年の見習いコース。</p>
+<div class="mt-6 flex w-full items-center justify-between border-t border-[#DAD9D0] pt-4 text-xs font-semibold text-[#141E16]">
+<span class="program-toggle-label">番組を見る</span>
+<span class="program-toggle-symbol font-mono text-base text-[#2A8A24]">+</span>
+</div>
+</button>
+<div class="program-card-body accordion-panel">
+<div>
+<div class="border-t border-[#DAD9D0] bg-white px-7 py-5 sm:px-8">
+<ul class="space-y-2 text-xs leading-relaxed text-[#141E16] sm:text-sm">
+<li class="flex items-start gap-2"><span class="text-[#2A8A24]">·</span><span>ゼロからユーザーインタビューまでの日本語トレーニング。</span></li>
+<li class="flex items-start gap-2"><span class="text-[#2A8A24]">·</span><span>すべての専攻を卒業した SMA/K、ディプロマ、または S1 卒業生が対象です。</span></li>
+<li class="flex items-start gap-2"><span class="text-[#2A8A24]">·</span><span>公式の職歴、将来の貯蓄、日本の産業精神を追加します。</span></li>
+</ul>
+<a class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-[#1B5C20] hover:text-[#2A8A24]" href="#kontak">
+<span>Ginou Jisshuu に相談してください ↗</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="program-card relative flex flex-col justify-between border border-[#DAD9D0] bg-[#FAFBF8] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#2A8A24]/60">
+<button aria-expanded="false" class="program-card-btn flex w-full flex-col p-7 text-left sm:p-8" type="button">
+<div class="flex w-full items-center justify-between gap-2 text-[10px] font-semibold tracking-[0.16em]">
+<span class="font-mono tabular-nums text-[#2A8A24]">プログラム・02</span>
+<span class="text-[#5B665D]">専門技能労働者</span>
+</div>
+<span class="mt-5 block font-[var(--font-jp)] text-sm font-medium text-[#2A8A24]">特定技能</span>
+<h3 class="mt-1.5 font-display text-2xl font-medium tracking-tight text-[#141E16]">Tokutei Ginou (独立)</h3>
+<p class="mt-2 text-sm leading-relaxed text-[#5B665D]">最長 5 年以上の雇用契約を持つ特殊技能労働者パスウェイ (SSW)。</p>
+<div class="mt-6 flex w-full items-center justify-between border-t border-[#DAD9D0] pt-4 text-xs font-semibold text-[#141E16]">
+<span class="program-toggle-label">番組を見る</span>
+<span class="program-toggle-symbol font-mono text-base text-[#2A8A24]">+</span>
+</div>
+</button>
+<div class="program-card-body accordion-panel">
+<div>
+<div class="border-t border-[#DAD9D0] bg-white px-7 py-5 sm:px-8">
+<ul class="space-y-2 text-xs leading-relaxed text-[#141E16] sm:text-sm">
+<li class="flex items-start gap-2"><span class="text-[#2A8A24]">·</span><span>語学証明書の準備 (JFT-Basic A2 / JLPT N4) とスキル試験 SSW。</span></li>
+<li class="flex items-start gap-2"><span class="text-[#2A8A24]">·</span><span>新規参加者および元日本人インターン生を対象としています。</span></li>
+<li class="flex items-start gap-2"><span class="text-[#2A8A24]">·</span><span>現地日本人労働者の雇用権と同一賃金基準。</span></li>
+</ul>
+<a class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-[#1B5C20] hover:text-[#2A8A24]" href="#kontak">
+<span>Tokutei Ginou に相談してください ↗</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Materi Pelatihan -->
+<div class="mt-16 border-t border-[#DAD9D0] pt-12">
+<div class="mx-auto max-w-2xl text-center">
+<div class="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]/60"></span>
+<span>トレーニング資料・カリキュラム</span>
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]/60"></span>
+</div>
+<h3 class="mt-4 font-display text-[clamp(1.6rem,2.8vw,2.2rem)] font-medium leading-snug tracking-[-0.01em] text-[#141E16] text-balance">参加者は 6 つの主要な教材を学びます。</h3>
+</div>
+<div class="reveal-stagger mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+<div class="border border-[#DAD9D0] bg-[#FAFBF8] p-6">
+<div class="flex items-baseline justify-between gap-2 border-b border-[#DAD9D0] pb-3">
+<span class="font-mono text-xs font-bold tabular-nums text-[#2A8A24]">01</span>
+<span class="font-[var(--font-jp)] text-xs text-[#5B665D]">日本語</span>
+</div>
+<h4 class="mt-4 font-display text-lg font-medium text-[#141E16]">日本語</h4>
+<p class="mt-2 text-sm leading-relaxed text-[#5B665D]">ひらがな・カタカナ、語彙、漢字、日常会話（Kaiwa）、文法（文経）、リスニング練習（鳥海）はN5～N4レベルまで。</p>
+</div>
+<div class="border border-[#DAD9D0] bg-[#FAFBF8] p-6">
+<div class="flex items-baseline justify-between gap-2 border-b border-[#DAD9D0] pb-3">
+<span class="font-mono text-xs font-bold tabular-nums text-[#2A8A24]">02</span>
+<span class="font-[var(--font-jp)] text-xs text-[#5B665D]">数学</span>
+</div>
+<h4 class="mt-4 font-display text-lg font-medium text-[#141E16]">数学</h4>
+<p class="mt-2 text-sm leading-relaxed text-[#5B665D]">日本の企業の選考や試験に向けた基礎的な算数トレーニング。</p>
+</div>
+<div class="border border-[#DAD9D0] bg-[#FAFBF8] p-6">
+<div class="flex items-baseline justify-between gap-2 border-b border-[#DAD9D0] pb-3">
+<span class="font-mono text-xs font-bold tabular-nums text-[#2A8A24]">03</span>
+<span class="font-[var(--font-jp)] text-xs text-[#5B665D]">体育</span>
+</div>
+<h4 class="mt-4 font-display text-lg font-medium text-[#141E16]">体格</h4>
+<p class="mt-2 text-sm leading-relaxed text-[#5B665D]">ランニング、腕立て伏せ、腹筋運動などのフィットネスと持久力トレーニング。</p>
+</div>
+<div class="border border-[#DAD9D0] bg-[#FAFBF8] p-6">
+<div class="flex items-baseline justify-between gap-2 border-b border-[#DAD9D0] pb-3">
+<span class="font-mono text-xs font-bold tabular-nums text-[#2A8A24]">04</span>
+<span class="font-[var(--font-jp)] text-xs text-[#5B665D]">面接</span>
+</div>
+<h4 class="mt-4 font-display text-lg font-medium text-[#141E16]">インタビュー</h4>
+<p class="mt-2 text-sm leading-relaxed text-[#5B665D]">就職面接シミュレーション、自己紹介（自工商会）、質問に答える際のマナーなど。</p>
+</div>
+<div class="border border-[#DAD9D0] bg-[#FAFBF8] p-6">
+<div class="flex items-baseline justify-between gap-2 border-b border-[#DAD9D0] pb-3">
+<span class="font-mono text-xs font-bold tabular-nums text-[#2A8A24]">05</span>
+<span class="font-[var(--font-jp)] text-xs text-[#5B665D]">文化</span>
+</div>
+<h4 class="mt-4 font-display text-lg font-medium text-[#141E16]">日本文化</h4>
+<p class="mt-2 text-sm leading-relaxed text-[#5B665D]">参加者がすぐに適応できるよう、日本での日常生活と習慣を学びます。</p>
+</div>
+<div class="border border-[#DAD9D0] bg-[#FAFBF8] p-6">
+<div class="flex items-baseline justify-between gap-2 border-b border-[#DAD9D0] pb-3">
+<span class="font-mono text-xs font-bold tabular-nums text-[#2A8A24]">06</span>
+<span class="font-[var(--font-jp)] text-xs text-[#5B665D]">規律</span>
+</div>
+<h4 class="mt-4 font-display text-lg font-medium text-[#141E16]">規律と精神</h4>
+<p class="mt-2 text-sm leading-relaxed text-[#5B665D]">規律、責任、プロフェッショナルな仕事精神を植え付けます。</p>
+</div>
+</div>
+</div>
+<!-- Manfaat Program -->
+<div class="mt-16 border-t border-[#DAD9D0] pt-12">
+<div class="mx-auto max-w-2xl text-center">
+<div class="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]/60"></span>
+<span>プログラム特典・特典</span>
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]/60"></span>
+</div>
+<h3 class="mt-4 font-display text-[clamp(1.6rem,2.8vw,2.2rem)] font-medium leading-snug tracking-[-0.01em] text-[#141E16] text-balance">日本での正式な雇用契約は3年から5年。</h3>
+<p class="mt-3 font-display text-base italic text-[#5B665D]">参加者の福祉をサポートする施設で正式かつ専門的に働く機会。</p>
+</div>
+<div class="mt-10 grid grid-cols-1 gap-4 md:grid-cols-2">
+<div class="flex items-start gap-3 border border-[#DAD9D0] bg-white p-5 text-sm leading-relaxed text-[#5B665D]">
+<span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">01</span>
+<span>日本企業での雇用期間中、きちんとした快適な生活施設（アパートまたは同等の宿泊施設）を受け取ります。</span>
+</div>
+<div class="flex items-start gap-3 border border-[#DAD9D0] bg-white p-5 text-sm leading-relaxed text-[#5B665D]">
+<span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">02</span>
+<span>少なくとも月額IDR 15,000,000のお小遣いまたは給与に加えて、ボーナスや残業を通じて追加収入を得る機会も得られます。</span>
+</div>
+<div class="flex items-start gap-3 border border-[#DAD9D0] bg-white p-5 text-sm leading-relaxed text-[#5B665D]">
+<span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">03</span>
+<span>日本で適用される規定に従って、健康保険と労災保険に加入してください。</span>
+</div>
+<div class="flex items-start gap-3 border border-[#DAD9D0] bg-white p-5 text-sm leading-relaxed text-[#5B665D]">
+<span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">04</span>
+<span>契約期間終了後は、50,000,000 IDR ～ 100,000,000 IDR の追加保険給付金をお受け取りいただけます。</span>
+</div>
+<div class="flex items-start gap-3 border border-[#DAD9D0] bg-white p-5 text-sm leading-relaxed text-[#5B665D]">
+<span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">05</span>
+<span>専門的に認められたスキルの証明として、従事する作業分野に応じたコンピテンシー証明書を受け取ります。</span>
+</div>
+<div class="flex items-start gap-3 border border-[#DAD9D0] bg-white p-5 text-sm leading-relaxed text-[#5B665D]">
+<span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">06</span>
+<span>国際的な労働倫理の向上。</span>
+</div>
+<div class="md:col-span-2 flex justify-center bg-white">
+<div class="flex w-full items-start gap-3 border border-[#DAD9D0] bg-white p-5 text-sm leading-relaxed text-[#5B665D] md:w-1/2">
+<span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">07</span>
+<span>インドネシアの仕事の世界で再び適用できる規律、労働文化、世界標準のスキルの構築を支援します。</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 04 · Testimoni Alumni -->
+<section class="relative overflow-hidden border-b border-[#DAD9D0] bg-[#F7F6F0] py-20 lg:py-28" id="testimoni">
+<img alt="" aria-hidden="true" class="pointer-events-none absolute inset-0 h-full w-full object-cover object-[center_40%] opacity-30 sm:opacity-45 lg:object-center lg:opacity-55" referrerpolicy="no-referrer" src="/assets/images/torii_sakura_fuji_dim.webp"/>
+<div aria-hidden="true" class="bg-wagara-seigaiha pointer-events-none absolute inset-0 opacity-10 sm:opacity-15"></div>
+<div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-gradient-to-b from-white/90 via-[#F7F6F0]/80 to-white/90 sm:from-white/60 sm:via-[#F7F6F0]/40 sm:to-white/60 lg:from-white/45 lg:via-[#F7F6F0]/30 lg:to-white/45"></div>
+<svg aria-hidden="true" class="pointer-events-none absolute top-12 right-6 hidden h-40 w-40 text-[#2A8A24] opacity-[0.12] md:block lg:right-14" fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 160 160">
+<path d="M118 42A48 48 0 1 0 124 98" stroke-linecap="round"></path>
+<circle cx="80" cy="80" r="34" stroke-dasharray="4 5" stroke-width="0.9"></circle>
+</svg>
+<svg aria-hidden="true" class="pointer-events-none absolute bottom-12 left-6 hidden h-36 w-36 text-[#1B5C20] opacity-[0.12] lg:block lg:left-14" fill="none" stroke="currentColor" stroke-width="1.15" viewbox="0 0 150 150">
+<path d="M24 92L74 74L118 32L96 86L128 96L74 102L46 122L58 88Z" stroke-linejoin="round"></path>
+<path d="M74 74L74 102M96 86L74 74"></path>
+<path d="M118 32L132 38" stroke-linecap="round"></path>
+</svg>
+<div class="relative mx-auto max-w-5xl px-4 sm:px-8 lg:px-12">
+<div class="reveal-section">
+<div class="mx-auto max-w-2xl text-center">
+<div class="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]/60"></span>
+<span>04 ・ 卒業生の声 ・ 卒業生の声</span>
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]/60"></span>
+</div>
+<h2 class="mt-4 font-display text-[clamp(2rem,3.6vw,3rem)] font-medium leading-[1.12] tracking-[-0.02em] text-[#141E16] text-balance">日本の各都道府県に卒業生の足跡を残す。</h2>
+<p class="mt-2 font-display text-base italic text-[#5B665D]">コーチング中の感想から現職分野の情報まで。</p>
+</div>
+<div class="mt-12 transition-opacity duration-300" id="testi-stage">
+<div class="flex items-center justify-center gap-6 sm:gap-14">
+<button aria-label="以前の体験談" class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#1B5C20] text-white shadow-sm transition-all duration-150 hover:scale-105 hover:bg-[#2A8A24]" id="testi-prev" type="button">
+<svg aria-hidden="true" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M15 18l-6-6 6-6"></path>
+</svg>
+</button>
+<div class="relative flex h-40 w-40 items-center justify-center sm:h-48 sm:w-48">
+<div aria-hidden="true" class="pointer-events-none absolute -inset-2.5 rounded-full border border-[#2A8A24]/35"></div>
+<div class="relative h-full w-full overflow-hidden rounded-full border-2 border-[#1B5C20]/30 bg-white shadow-md">
+<img alt="リコ・ギンティン — 食品加工" class="hidden h-full w-full object-cover object-center" id="testi-photo" referrerpolicy="no-referrer" src=""/>
+<div class="flex h-full w-full flex-col items-center justify-center bg-[#1B5C20] p-4 text-center text-white" id="testi-photo-fallback" style="background: radial-gradient(circle at 30% 25%, rgba(198, 243, 191, 0.22), transparent 60%), linear-gradient(155deg, #1B5C20 0%, #24782B 100%);">
+<span class="font-[var(--font-jp)] text-[11px] tracking-[0.16em] text-[#C6F3BF]" id="testi-jp-badge">食品製造</span>
+<span class="mt-1 font-display text-4xl font-normal tracking-wide text-white sm:text-5xl" id="testi-initials">RG</span>
+<span class="mt-1 font-mono text-[10px] tracking-[0.16em] text-[#D8F7D3]" id="testi-photo-badge">卒業生・01</span>
+</div>
+</div>
+</div>
+<button aria-label="次の体験談" class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#1B5C20] text-white shadow-sm transition-all duration-150 hover:scale-105 hover:bg-[#2A8A24]" id="testi-next" type="button">
+<svg aria-hidden="true" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M9 18l6-6-6-6"></path>
+</svg>
+</button>
+</div>
+<div class="mx-auto mt-8 max-w-3xl border border-[#DAD9D0] bg-white p-7 text-center sm:p-10">
+<div class="flex flex-wrap items-center justify-center gap-3 text-xs">
+<h3 class="font-display text-2xl font-medium text-[#141E16]" id="testi-name">リコ・ギンティン</h3>
+<span aria-hidden="true" class="text-[#2A8A24]">·</span>
+<span class="font-semibold text-[#2A8A24]" id="testi-program">プログラム Ginou Jisshuu · 卒業生 Medan</span>
+</div>
+<blockquote class="mt-5 font-display text-[clamp(1.25rem,2.1vw,1.65rem)] font-normal leading-[1.45] text-[#141E16]" id="testi-quote">「LPK Yotsu Bagumi で基礎から言語を学び、5S の規律に慣れ親しんだことで、愛知の食品加工工場で働き始めたときにすぐに適応できました。」</blockquote>
+<dl class="mt-7 grid grid-cols-1 gap-4 border-t border-[#DAD9D0] pt-6 text-left text-xs sm:grid-cols-3">
+<div>
+<dt class="text-[#5B665D]">仕事の分野</dt>
+<dd class="mt-1 font-semibold text-[#141E16]" id="testi-job">食品加工</dd>
+</div>
+<div>
+<dt class="text-[#5B665D]">配置</dt>
+<dd class="mt-1 font-medium text-[#141E16]" id="testi-location">愛知県</dd>
+</div>
+<div>
+<dt class="text-[#5B665D]">雇用形態</dt>
+<dd class="mt-1 font-mono font-semibold text-[#2A8A24]" id="testi-status">活動中・2024年出発予定</dd>
+</div>
+</dl>
+<div class="mt-6 flex items-center justify-between border-t border-[#DAD9D0] pt-4 text-xs">
+<span class="font-mono font-semibold tabular-nums text-[#5B665D]" id="testi-counter">
+                      01 / 05
+                    </span>
+<a class="font-bold text-[#1B5C20] hover:text-[#2A8A24]" href="#kontak">このプログラムのコンサルティングを開始する ↗</a>
+</div>
+</div>
+</div>
+<div aria-label="卒業生の声を選択してください" class="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-5" role="tablist">
+<button class="testi-tab flex flex-col border border-[#2A8A24] bg-[#EAF4E8]/80 px-4 py-3 text-left transition-colors hover:border-[#2A8A24]/60" data-testi-index="0" type="button">
+<span class="font-mono text-[11px] font-bold tabular-nums text-[#2A8A24]">01</span>
+<span class="mt-1 text-xs font-semibold text-[#141E16] truncate">リコ・ギンティン</span>
+<span class="text-[11px] text-[#5B665D] truncate">食品加工</span>
+</button>
+<button class="testi-tab flex flex-col border border-[#DAD9D0] bg-white px-4 py-3 text-left transition-colors hover:border-[#2A8A24]/60" data-testi-index="1" type="button">
+<span class="font-mono text-[11px] font-bold tabular-nums text-[#2A8A24]">02</span>
+<span class="mt-1 text-xs font-semibold text-[#141E16] truncate">センビリング王女</span>
+<span class="text-[11px] text-[#5B665D] truncate">老看護師（かいご）</span>
+</button>
+<button class="testi-tab flex flex-col border border-[#DAD9D0] bg-white px-4 py-3 text-left transition-colors hover:border-[#2A8A24]/60" data-testi-index="2" type="button">
+<span class="font-mono text-[11px] font-bold tabular-nums text-[#2A8A24]">03</span>
+<span class="mt-1 text-xs font-semibold text-[#141E16] truncate">ダニエル・タリガン</span>
+<span class="text-[11px] text-[#5B665D] truncate">製造および機械</span>
+</button>
+<button class="testi-tab flex flex-col border border-[#DAD9D0] bg-white px-4 py-3 text-left transition-colors hover:border-[#2A8A24]/60" data-testi-index="3" type="button">
+<span class="font-mono text-[11px] font-bold tabular-nums text-[#2A8A24]">04</span>
+<span class="mt-1 text-xs font-semibold text-[#141E16] truncate">アンディカ・バルス</span>
+<span class="text-[11px] text-[#5B665D] truncate">建築工事</span>
+</button>
+<button class="testi-tab flex flex-col border border-[#DAD9D0] bg-white px-4 py-3 text-left transition-colors hover:border-[#2A8A24]/60" data-testi-index="4" type="button">
+<span class="font-mono text-[11px] font-bold tabular-nums text-[#2A8A24]">05</span>
+<span class="mt-1 text-xs font-semibold text-[#141E16] truncate">古代サリー</span>
+<span class="text-[11px] text-[#5B665D] truncate">現代農業</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 05 · Alur Keberangkatan & 06 · Galeri Triptych -->
+<section class="relative overflow-hidden border-b border-[#DAD9D0] bg-white py-20 lg:py-28" id="alur">
+<div aria-hidden="true" class="bg-wagara-shippo pointer-events-none absolute inset-0 opacity-40"></div>
+<div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.95)_40%,rgba(255,255,255,0.55)_100%)]"></div>
+<svg aria-hidden="true" class="pointer-events-none absolute top-10 right-6 hidden h-36 w-40 text-[#2A8A24] opacity-[0.11] lg:block lg:right-12" fill="none" stroke="currentColor" stroke-width="1.3" viewbox="0 0 160 140">
+<path d="M22 34C56 42 104 42 138 34" stroke-linecap="round"></path>
+<path d="M32 48H128"></path>
+<path d="M52 40V116M108 40V116" stroke-linecap="round"></path>
+<path d="M80 39V48"></path>
+</svg>
+<svg aria-hidden="true" class="pointer-events-none absolute bottom-14 left-6 hidden h-36 w-36 text-[#1B5C20] opacity-[0.12] lg:block lg:left-12" fill="none" stroke="currentColor" stroke-width="1.15" viewbox="0 0 140 140">
+<path d="M70 18L122 70L70 122L18 70Z"></path>
+<circle cx="70" cy="70" r="24"></circle>
+<path d="M70 46V94M46 70H94" stroke-dasharray="2 3"></path>
+</svg>
+<div class="relative mx-auto max-w-6xl px-4 sm:px-8 lg:px-12">
+<div class="reveal-section">
+<div class="mx-auto max-w-2xl text-center">
+<div class="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]/60"></span>
+<span>05・DEPARTURE FLOW・入学から出発まで</span>
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]/60"></span>
+</div>
+<h2 class="mt-4 font-display text-[clamp(2rem,3.6vw,3rem)] font-medium leading-[1.12] tracking-[-0.02em] text-[#141E16] text-balance">登録からフライトまでを監督。</h2>
+</div>
+<ol class="reveal-stagger mt-12 grid grid-cols-1 gap-px border border-[#DAD9D0] bg-[#DAD9D0] md:grid-cols-2 lg:grid-cols-5">
+<li class="flex flex-col justify-between bg-[#FAFBF8] p-6">
+<div>
+<div class="flex items-center justify-between border-b border-[#DAD9D0] pb-3">
+<span class="font-mono text-sm font-bold tabular-nums text-[#2A8A24]">01</span>
+<span class="font-[var(--font-jp)] text-xs text-[#5B665D]">登録</span>
+</div>
+<h3 class="mt-4 font-display text-lg font-medium text-[#141E16]">登録</h3>
+<p class="mt-2 text-xs leading-relaxed text-[#5B665D]">要件の相談と最初の書類の提出（KTP、KK、証書、卒業証書）。</p>
+</div>
+</li>
+<li class="flex flex-col justify-between bg-[#FAFBF8] p-6">
+<div>
+<div class="flex items-center justify-between border-b border-[#DAD9D0] pb-3">
+<span class="font-mono text-sm font-bold tabular-nums text-[#2A8A24]">02</span>
+<span class="font-[var(--font-jp)] text-xs text-[#5B665D]">基礎訓練</span>
+</div>
+<h3 class="mt-4 font-display text-lg font-medium text-[#141E16]">基礎訓練</h3>
+<p class="mt-2 text-xs leading-relaxed text-[#5B665D]">基本的な日本語、時間の規律、体力づくりを学びます。</p>
+</div>
+</li>
+<li class="flex flex-col justify-between bg-[#FAFBF8] p-6">
+<div>
+<div class="flex items-center justify-between border-b border-[#DAD9D0] pb-3">
+<span class="font-mono text-sm font-bold tabular-nums text-[#2A8A24]">03</span>
+<span class="font-[var(--font-jp)] text-xs text-[#5B665D]">面接練習</span>
+</div>
+<h3 class="mt-4 font-display text-lg font-medium text-[#141E16]">高度なトレーニング</h3>
+<p class="mt-2 text-xs leading-relaxed text-[#5B665D]">仕事上の会話を深めたり、ユーザーインタビューをシミュレーションしたりできます。</p>
+</div>
+</li>
+<li class="flex flex-col justify-between bg-[#FAFBF8] p-6">
+<div>
+<div class="flex items-center justify-between border-b border-[#DAD9D0] pb-3">
+<span class="font-mono text-sm font-bold tabular-nums text-[#2A8A24]">04</span>
+<span class="font-[var(--font-jp)] text-xs text-[#5B665D]">面接・健診</span>
+</div>
+<h3 class="mt-4 font-display text-lg font-medium text-[#141E16]">インタビューとMCU</h3>
+<p class="mt-2 text-xs leading-relaxed text-[#5B665D]">日本企業の共同選考と健康診断。</p>
+</div>
+</li>
+<li class="flex flex-col justify-between bg-[#FAFBF8] p-6">
+<div>
+<div class="flex items-center justify-between border-b border-[#DAD9D0] pb-3">
+<span class="font-mono text-sm font-bold tabular-nums text-[#2A8A24]">05</span>
+<span class="font-[var(--font-jp)] text-xs text-[#5B665D]">書類・出発</span>
+</div>
+<h3 class="mt-4 font-display text-lg font-medium text-[#141E16]">書類と出発</h3>
+<p class="mt-2 text-xs leading-relaxed text-[#5B665D]">パスポートの手続き、CoE、就労ビザ、出国まで。</p>
+</div>
+</li>
+</ol>
+<!-- Gallery Triptych Subsection -->
+<div class="mt-20 pt-14 border-t border-[#DAD9D0]" id="galeri">
+<div class="mx-auto max-w-2xl text-center">
+<div class="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]/60"></span>
+<span>06 · アクティビティギャラリー · ギャラリー</span>
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]/60"></span>
+</div>
+<h2 class="mt-4 font-display text-[clamp(1.85rem,3.4vw,2.75rem)] font-medium leading-[1.14] tracking-[-0.02em] text-[#141E16]">日本での活動と生活の記録。</h2>
+<p class="mt-2 font-display text-base italic text-[#5B665D]">Medan で集まった学生たちと日本での同窓会の活動の映像。</p>
+</div>
+<div class="relative mt-12 grid grid-cols-1 items-center gap-5 transition-opacity duration-200 md:grid-cols-12" id="triptych-grid">
+<a class="group relative block overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8] md:col-span-3" href="/ja/galeri?item=item-2">
+<img alt="公式ティーチング＆スタッフチーム LPK Yotsu Bagumi" class="aspect-[4/3] w-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" referrerpolicy="no-referrer" src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.48__2__c6123158.webp"/>
+<div class="bg-white px-4 py-3 text-left border-t border-[#DAD9D0]">
+<span class="block font-display text-sm font-medium text-[#141E16]">公式ティーチング＆スタッフチーム LPK Yotsu Bagumi</span>
+</div>
+</a>
+<div class="relative md:col-span-6">
+<div aria-hidden="true" class="pointer-events-none absolute -top-3 -right-3 bottom-3 left-3 hidden border border-[#2A8A24]/45 sm:block"></div>
+<a class="group relative block overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8] shadow-sm" href="/ja/galeri?item=item-1">
+<img alt="静岡浅間神社を訪問" class="aspect-[4/3] w-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03] md:aspect-[6/5]" referrerpolicy="no-referrer" src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.47__2__638c53aa.webp"/>
+<div class="flex items-center justify-between border-t border-[#DAD9D0] bg-white px-5 py-3.5">
+<span class="font-display text-base font-medium text-[#141E16]">静岡浅間神社を訪問</span>
+<span class="text-xs font-semibold text-[#2A8A24] shrink-0">見る ↗</span>
+</div>
+</a>
+</div>
+<a class="group relative block overflow-hidden border border-[#DAD9D0] bg-[#EAF4E8] md:col-span-3" href="/ja/galeri?item=item-3">
+<img alt="雇用契約書の提出と親の援助" class="aspect-[4/3] w-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" referrerpolicy="no-referrer" src="/assets/aistudio/WhatsApp_Image_2026-12-02_at_10.27.48__1__b314ba55.webp"/>
+<div class="bg-white px-4 py-3 text-left border-t border-[#DAD9D0]">
+<span class="block font-display text-sm font-medium text-[#141E16]">雇用契約書の提出と親の援助</span>
+</div>
+</a>
+</div>
+<div class="mt-8 flex flex-col items-center gap-5">
+<a class="inline-flex min-h-[44px] items-center gap-2 border border-[#1B5C20] bg-white px-6 py-2.5 text-xs font-bold tracking-wide text-[#1B5C20] transition-colors hover:bg-[#1B5C20] hover:text-white" href="/ja/galeri">
+<span>すべてのアクティビティのフォトギャラリーを開く</span>
+<span>↗</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 07 · Profil Lembaga & 08 · FAQ Accordion -->
+<section class="relative overflow-hidden border-b border-[#DAD9D0] bg-[#FAFBF8] py-20 lg:py-24" id="profile">
+<div aria-hidden="true" class="bg-wagara-kikko pointer-events-none absolute inset-0 opacity-45"></div>
+<div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#FAFBF8]/80 via-[#FAFBF8]/65 to-[#FAFBF8]/85"></div>
+<svg aria-hidden="true" class="pointer-events-none absolute top-10 right-6 hidden h-52 w-36 text-[#1B5C20] opacity-[0.11] lg:block lg:right-12" fill="none" stroke="currentColor" stroke-width="1.2" viewbox="0 0 140 210">
+<path d="M88 196V24M104 196V42" stroke-linecap="round"></path>
+<path d="M83 68H93M83 118H93M83 164H93M99 88H109M99 138H109"></path>
+<path d="M88 68C64 58 50 42 42 28C58 34 74 48 88 68Z"></path>
+<path d="M88 94C62 96 42 106 30 120C48 118 68 110 88 94Z"></path>
+<path d="M104 88C118 72 128 54 134 38C122 50 112 68 104 88Z"></path>
+</svg>
+<svg aria-hidden="true" class="pointer-events-none absolute bottom-14 left-6 hidden h-36 w-36 text-[#2A8A24] opacity-[0.12] lg:block lg:left-12" fill="none" stroke="currentColor" stroke-width="1.2" viewbox="0 0 140 140">
+<rect height="88" rx="6" width="88" x="26" y="26"></rect>
+<rect height="72" rx="3" stroke-dasharray="3 3" width="72" x="34" y="34"></rect>
+<circle cx="70" cy="70" r="16"></circle>
+</svg>
+<div class="relative mx-auto max-w-6xl px-4 sm:px-8 lg:px-12">
+<div class="reveal-section">
+<div class="grid grid-cols-1 gap-10 lg:grid-cols-12">
+<div class="lg:col-span-4">
+<div class="flex items-center gap-3 text-[11px] font-semibold tracking-[0.18em] text-[#2A8A24]">
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]"></span>
+<span>07 · 機関概要</span>
+</div>
+<h2 class="mt-4 font-display text-[clamp(1.85rem,3.2vw,2.65rem)] font-normal leading-[1.15] tracking-[-0.02em] text-[#141E16] text-balance">機関の正式なアイデンティティと合法性。</h2>
+<p class="mt-3 text-sm leading-relaxed text-[#5B665D]">デリ セルダンのパンクール バトゥにあるスキル トレーニング インスティテュート (LPK) Yotsu Bagumi Medan の公式データ。</p>
+</div>
+<div class="border border-[#DAD9D0] bg-white p-6 sm:p-8 lg:col-span-8">
+<dl class="divide-y divide-[#DAD9D0]">
+<div class="grid grid-cols-1 gap-2 py-3.5 first:pt-0 sm:grid-cols-12 sm:gap-6">
+<dt class="text-sm font-semibold text-[#141E16] sm:col-span-4">機関名</dt>
+<dd class="text-sm leading-relaxed text-[#5B665D] sm:col-span-8">技能研修所 (LPK) Yotsu Bagumi Medan (四つ葉組メダン)</dd>
+</div>
+<div class="grid grid-cols-1 gap-2 py-3.5 sm:grid-cols-12 sm:gap-6">
+<dt class="text-sm font-semibold text-[#141E16] sm:col-span-4">RI 法と人権省の法令</dt>
+<dd class="text-sm leading-relaxed text-[#5B665D] sm:col-span-8">インドネシア法と人権省に正式に登録されました (RI 法と人権省の政令番号 AHU-0007874.AH.01.01.2026 年)</dd>
+</div>
+<div class="grid grid-cols-1 gap-2 py-3.5 sm:grid-cols-12 sm:gap-6">
+<dt class="text-sm font-semibold text-[#141E16] sm:col-span-4">研修プログラム</dt>
+<dd class="text-sm leading-relaxed text-[#5B665D] sm:col-span-8">Ginou Jisshuu（技能実習・インターンシップ）・Tokutei Ginou（特定技能）</dd>
+</div>
+<div class="grid grid-cols-1 gap-2 py-3.5 sm:grid-cols-12 sm:gap-6">
+<dt class="text-sm font-semibold text-[#141E16] sm:col-span-4">一般的な要件</dt>
+<dd class="text-sm leading-relaxed text-[#5B665D] sm:col-span-8">最低学歴SMA/K、ディプロマ、または S1 のすべての専攻 · 年齢 17 ～ 30 歳 · 身長 15 歳以上150cm(女性) / 160cm(男性) ・心身ともに健康で、ピアス、タトゥーはありません。</dd>
+</div>
+<div class="grid grid-cols-1 gap-2 py-3.5 sm:grid-cols-12 sm:gap-6">
+<dt class="text-sm font-semibold text-[#141E16] sm:col-span-4">オフィスアドレス LPK</dt>
+<dd class="text-sm leading-relaxed text-[#5B665D] sm:col-span-8">Jl. GGの利点。ジンティング セリア ドゥスン IV、バル村 / サブディストリクト、ケチ。パンクール・バトゥ、カブ。デリ セルダン、北スマトラ州 20353</dd>
+</div>
+<div class="grid grid-cols-1 gap-2 py-3.5 sm:grid-cols-12 sm:gap-6">
+<dt class="text-sm font-semibold text-[#141E16] sm:col-span-4">サービス時間</dt>
+<dd class="text-sm leading-relaxed text-[#5B665D] sm:col-span-8">月曜～金曜：08.00～17.00 WIB・土曜：09.00～14.00 WIB</dd>
+</div>
+<div class="grid grid-cols-1 gap-2 pt-3.5 sm:grid-cols-12 sm:gap-6">
+<dt class="text-sm font-semibold text-[#141E16] sm:col-span-4">公式連絡先</dt>
+<dd class="text-sm leading-relaxed text-[#5B665D] sm:col-span-8">管理者1：0821-7407-0452・管理者2：0887-4608-9638・メール：Lpk.Yotsubaguchi@gmail.com</dd>
+</div>
+</dl>
+</div>
+</div>
+<!-- Profil Singkat, Visi & Misi -->
+<div class="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-12">
+<div class="border border-[#DAD9D0] bg-white p-6 sm:p-8 lg:col-span-12">
+<span class="text-[11px] font-semibold tracking-[0.18em] text-[#2A8A24]">簡単なプロフィール</span>
+<p class="mt-3 text-sm leading-[1.8] text-[#5B665D]">LPK Yotsu Bagumi Medan は、国内外の仕事の世界で競争できる、熟練した規律ある労働者の育成、特に日本の職業紹介プログラムに力を入れている労働スキル訓練機関です。私たちは業界のニーズに合わせた体系的なトレーニングを提供し、学生の性格、労働倫理、職業意識を形成します。</p>
+</div>
+<div class="border border-[#DAD9D0] border-t-2 border-t-[#1B5C20] bg-white p-6 sm:p-8 lg:col-span-5">
+<div class="flex items-center gap-3 text-[11px] font-semibold tracking-[0.18em] text-[#2A8A24]">
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]"></span>
+<span>ビジョン</span>
+</div>
+<p class="mt-3 font-display text-lg leading-relaxed text-[#141E16]">質の高い、世界的に競争力のある労働力を形成する上で、専門的で信頼される優れた職業訓練機関となること。</p>
+</div>
+<div class="border border-[#DAD9D0] border-t-2 border-t-[#2A8A24] bg-white p-6 sm:p-8 lg:col-span-7">
+<div class="flex items-center gap-3 text-[11px] font-semibold tracking-[0.18em] text-[#2A8A24]">
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]"></span>
+<span>ミッション</span>
+</div>
+<ul class="mt-4 space-y-3 text-sm leading-relaxed text-[#5B665D]">
+<li class="flex items-start gap-3">
+<span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">01</span>
+<span>体系的かつ質の高い職業スキルトレーニングを組織します。</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">02</span>
+<span>参加者に技術的能力とソフトスキルを身につけてもらいます。</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">03</span>
+<span>規律、責任、高い労働倫理を教え込みます。</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="mt-0.5 font-mono text-xs font-bold tabular-nums text-[#2A8A24]">04</span>
+<span>就職準備プロセスと日本での就職の斡旋をお手伝いします。</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- 08 · FAQ Accordion -->
+<div class="mt-20 border-t border-[#DAD9D0] pt-16 grid grid-cols-1 gap-10 lg:grid-cols-12" id="faq">
+<div class="lg:col-span-4">
+<div class="flex items-center gap-3 text-[11px] font-semibold tracking-[0.18em] text-[#2A8A24]">
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]"></span>
+<span>08・一般的な質問（FAQ）</span>
+</div>
+<h2 class="mt-4 font-display text-[clamp(1.85rem,3.2vw,2.65rem)] font-medium leading-tight tracking-[-0.02em] text-[#141E16] text-balance">参加予定者からよく寄せられる質問。</h2>
+<p class="mt-3 text-sm leading-relaxed text-[#5B665D]">次の質問をクリックすると、要件、寮、救済資金、登録に関する短い回答が表示されます。</p>
+</div>
+<div class="divide-y divide-[#DAD9D0] border border-[#DAD9D0] bg-white px-6 lg:col-span-8">
+<div>
+<button aria-expanded="false" class="faq-btn flex min-h-[58px] w-full items-center justify-between gap-6 py-4 text-left transition-colors hover:text-[#2A8A24]" type="button">
+<span class="font-display text-base font-medium text-[#141E16]">日本への就労プログラムに参加するための要件は何ですか?</span>
+<svg aria-hidden="true" class="faq-chevron ml-1 h-5 w-5 shrink-0 text-[#5B665D] transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24">
+<path d="M6 9l6 6 6-6"></path>
+</svg>
+</button>
+<div class="faq-body accordion-panel">
+<div>
+<div class="space-y-1 pb-5 text-sm leading-relaxed text-[#5B665D]">
+<span class="block">男性 女性;高等学校/専門学校相当の卒業証書または学士号。最低年齢は 18 歳、最高年齢は 30 歳。最低身長は男性160cm、女性150cm以上。身体障害者ではなく、色盲でもなく、近視でもなく、ピアスやタトゥーを入れていないこと。肉体的にも精神的にも健康で、薬物を摂取していません。</span>
+</div>
+</div>
+</div>
+</div>
+<div>
+<button aria-expanded="false" class="faq-btn flex min-h-[58px] w-full items-center justify-between gap-6 py-4 text-left transition-colors hover:text-[#2A8A24]" type="button">
+<span class="font-display text-base font-medium text-[#141E16]">どのような分野の仕事が利用可能ですか?</span>
+<svg aria-hidden="true" class="faq-chevron ml-1 h-5 w-5 shrink-0 text-[#5B665D] transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24">
+<path d="M6 9l6 6 6-6"></path>
+</svg>
+</button>
+<div class="faq-body accordion-panel">
+<div>
+<div class="space-y-1 pb-5 text-sm leading-relaxed text-[#5B665D]">
+<span class="block">介護、農業、食品加工、レストラン、工場・工業、建設、畜産、接客業、ビルクリーニング。</span>
+</div>
+</div>
+</div>
+</div>
+<div>
+<button aria-expanded="false" class="faq-btn flex min-h-[58px] w-full items-center justify-between gap-6 py-4 text-left transition-colors hover:text-[#2A8A24]" type="button">
+<span class="font-display text-base font-medium text-[#141E16]">参加者はどの段階を通過しますか?</span>
+<svg aria-hidden="true" class="faq-chevron ml-1 h-5 w-5 shrink-0 text-[#5B665D] transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24">
+<path d="M6 9l6 6 6-6"></path>
+</svg>
+</button>
+<div class="faq-body accordion-panel">
+<div>
+<div class="space-y-1 pb-5 text-sm leading-relaxed text-[#5B665D]">
+<span class="block">登録<strong class="font-bold text-[#141E16]">→</strong>基礎訓練<strong class="font-bold text-[#141E16]">→</strong>高度なトレーニング<strong class="font-bold text-[#141E16]">→</strong>面接（ジョブマッチング）<strong class="font-bold text-[#141E16]">→</strong>MCU<strong class="font-bold text-[#141E16]">→</strong>書類の準備<strong class="font-bold text-[#141E16]">→</strong>出発。</span>
+</div>
+</div>
+</div>
+</div>
+<div>
+<button aria-expanded="false" class="faq-btn flex min-h-[58px] w-full items-center justify-between gap-6 py-4 text-left transition-colors hover:text-[#2A8A24]" type="button">
+<span class="font-display text-base font-medium text-[#141E16]">LPK Yotsu Bagumi Medanにドミトリーはありますか？</span>
+<svg aria-hidden="true" class="faq-chevron ml-1 h-5 w-5 shrink-0 text-[#5B665D] transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24">
+<path d="M6 9l6 6 6-6"></path>
+</svg>
+</button>
+<div class="faq-body accordion-panel">
+<div>
+<div class="space-y-1 pb-5 text-sm leading-relaxed text-[#5B665D]">
+<span class="block">はい、参加者用の寮が用意されています（任意/必須ではありません）。エリア外からの参加者にとって便利です。</span>
+</div>
+</div>
+</div>
+</div>
+<div>
+<button aria-expanded="false" class="faq-btn flex min-h-[58px] w-full items-center justify-between gap-6 py-4 text-left transition-colors hover:text-[#2A8A24]" type="button">
+<span class="font-display text-base font-medium text-[#141E16]">LPK は救済手段を提供していますか?</span>
+<svg aria-hidden="true" class="faq-chevron ml-1 h-5 w-5 shrink-0 text-[#5B665D] transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24">
+<path d="M6 9l6 6 6-6"></path>
+</svg>
+</button>
+<div class="faq-body accordion-panel">
+<div>
+<div class="space-y-1 pb-5 text-sm leading-relaxed text-[#5B665D]">
+<span class="block">はい、救済制度のサポートは、機関の管理要件に従って利用できます。条件の説明については管理者に問い合わせてください。</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 09 · Daftar Sekarang & Kontak (#kontak) + Atmospheric Torii Horizon Backdrop -->
+<section class="relative overflow-hidden bg-white pt-20 pb-14 lg:pt-28 lg:pb-16" id="kontak">
+<div class="pointer-events-none absolute inset-x-0 bottom-0 h-[560px] sm:h-[620px]">
+<img alt="" aria-hidden="true" class="h-full w-full object-cover object-bottom opacity-80" referrerpolicy="no-referrer" src="/assets/images/footer_torii_mist_1796222042442.webp"/>
+<div aria-hidden="true" class="absolute inset-0 bg-gradient-to-b from-white via-white/80 to-white/35"></div>
+</div>
+<svg aria-hidden="true" class="pointer-events-none absolute top-12 left-6 hidden h-40 w-40 text-[#1B5C20] opacity-[0.11] lg:block lg:left-14" fill="none" stroke="currentColor" stroke-width="1.15" viewbox="0 0 160 160">
+<path d="M16 42C44 50 66 64 92 86" stroke-linecap="round"></path>
+<path d="M52 58L42 22M52 58L66 24M52 58L82 34" stroke-linecap="round"></path>
+<path d="M84 78L88 44M84 78L108 54M84 78L114 74" stroke-linecap="round"></path>
+</svg>
+<div class="relative mx-auto max-w-6xl px-4 sm:px-8 lg:px-12">
+<div class="reveal-section">
+<div class="mx-auto max-w-2xl text-center">
+<div class="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.2em] text-[#2A8A24]">
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]/60"></span>
+<span>09・今すぐ登録・お問い合わせ</span>
+<span aria-hidden="true" class="inline-block h-[1px] w-7 bg-[#2A8A24]/60"></span>
+</div>
+<h2 class="mt-4 font-display text-[clamp(2.1rem,4vw,3.3rem)] font-medium leading-[1.1] tracking-[-0.02em] text-[#141E16] text-balance">次のステップ、<span class="text-[#1B5C20]">会話から始まります。</span>
+</h2>
+<p class="mt-3 font-display text-base italic text-[#5B665D]">WhatsApp の公式管理者に問い合わせるか、最初の相談データを以下に送信してください。</p>
+</div>
+<!-- Single Official WhatsApp Route Card -->
+<div class="mt-12">
+<a class="group relative flex flex-col justify-between border border-[#1B5C20]/30 bg-[#1B5C20] p-7 text-white transition-all duration-150 hover:-translate-y-0.5 hover:bg-[#24782B] sm:p-8" href="https://wa.me/6282174070452?text=Halo%20Admin%20LPK%20Yotsu%20Bagumi%20Medan%2C%20saya%20ingin%20konsultasi%20program%2C%20pendaftaran%2C%20dan%20jadwal%20kelas." rel="noopener noreferrer" target="_blank">
+<div>
+<div class="flex items-center justify-between gap-2">
+<span class="text-[10px] font-semibold tracking-[0.18em] text-[#C6F3BF]">入学予定の学生、ご家族、オフィス訪問</span>
+<svg aria-hidden="true" class="h-4 w-4 text-[#C6F3BF]" fill="currentColor" viewbox="0 0 24 24">
+<path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.11c-.25.7-1.44 1.34-2 1.42-.51.08-1.17.11-1.89-.12-.44-.14-1-.33-1.72-.64-3.02-1.31-4.99-4.35-5.14-4.55-.15-.2-1.22-1.63-1.22-3.1 0-1.47.77-2.19 1.04-2.49.27-.3.6-.38.8-.38h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.67 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.12.08.73-.17 1.43z"></path>
+</svg>
+</div>
+<strong class="mt-2.5 block font-display text-2xl font-medium text-white">プログラムの相談、登録、クラススケジュール。</strong>
+<p class="mt-2 max-w-2xl text-sm leading-relaxed text-[#E5F4E3]">Ginou Jisshuu、Tokutei Ginou プログラム、ファイル要件、新しいクラス開始スケジュールについて質問するか、公式 WhatsApp 管理者経由でパンクール バトゥの LPK オフィスへの直接訪問を確認してください。</p>
+</div>
+<span class="mt-7 inline-flex items-center justify-between border-t border-white/20 pt-4 text-sm font-bold text-[#C6F3BF] group-hover:text-white">
+<span>WhatsApp公式管理者とチャット（0821-7407-0452）</span>
+<span>↗</span>
+</span>
+</a>
+</div>
+<!-- Contact Info + Consultation Form -->
+<div class="mt-8 grid grid-cols-1 items-start gap-8 border border-[#DAD9D0] bg-white/95 p-6 backdrop-blur-sm sm:p-10 lg:grid-cols-12">
+<div class="space-y-4 lg:col-span-5">
+<h3 class="font-display text-xl font-medium text-[#141E16]">公式情報チャンネル</h3>
+<p class="text-sm leading-relaxed text-[#5B665D]">以下の公式チャネルにお問い合わせいただくか、以下の相談フォームにご記入ください。</p>
+<div class="divide-y divide-[#DAD9D0] border-y border-[#DAD9D0]">
+<a class="flex items-center justify-between gap-4 py-3.5 transition-colors hover:text-[#1B5C20]" href="https://wa.me/6282174070452" rel="noopener noreferrer" target="_blank">
+<div>
+<span class="block text-xs text-[#5B665D]">公式 WhatsApp 管理者</span>
+<strong class="font-mono text-sm tabular-nums text-[#141E16]">0821-7407-0452</strong>
+</div>
+<span class="text-[#2A8A24]">↗</span>
+</a>
+<a class="flex items-center justify-between gap-4 py-3.5 transition-colors hover:text-[#1B5C20]" href="mailto:lpk.yotsubagumi@gmail.com">
+<div>
+<span class="block text-xs text-[#5B665D]">公式メールLPK</span>
+<strong class="text-sm text-[#141E16]">lpk.yotsubaguchi@gmail.com</strong>
+</div>
+<span class="text-[#2A8A24]">↗</span>
+</a>
+<div class="py-3.5">
+<span class="block text-xs text-[#5B665D]">オフィスサービス時間</span>
+<strong class="mt-0.5 block text-sm text-[#141E16]">月曜～金曜：08.00～17.00 WIB・土曜：09.00～14.00 WIB</strong>
+</div>
+<div class="py-3.5">
+<span class="block text-xs text-[#5B665D]">オフィスアドレス LPK</span>
+<p class="mt-0.5 text-sm leading-relaxed text-[#141E16]">Jl. GGの利点。ジンティング セリア ドゥスン IV、バル村 / サブディストリクト、ケチ。パンクール・バトゥ、カブ。デリ セルダン、北スマトラ州 20353</p>
+</div>
+<div class="py-3.5">
+<span class="block text-xs text-[#5B665D]">公式ソーシャルメディア</span>
+<div class="mt-2.5 grid grid-cols-2 gap-2">
+<a aria-label="公式インスタグラム LPK Yotsu Bagumi" class="flex items-center justify-between gap-2 border border-[#DAD9D0] bg-[#FAFBF8] px-3 py-2 text-xs font-semibold text-[#141E16] transition-colors hover:border-[#2A8A24] hover:text-[#1B5C20]" href="https://instagram.com/@lpkyotsubagumiedit" rel="noopener noreferrer" target="_blank">
+<span class="inline-flex items-center gap-2">
+<svg aria-hidden="true" class="h-3.5 w-3.5 shrink-0 text-[#2A8A24]" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect>
+<path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+<line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+</svg>
+<span>インスタグラム</span>
+</span>
+<span class="text-[#2A8A24]">↗</span>
+</a>
+<a aria-label="公式TikTok LPK Yotsu Bagumi" class="flex items-center justify-between gap-2 border border-[#DAD9D0] bg-[#FAFBF8] px-3 py-2 text-xs font-semibold text-[#141E16] transition-colors hover:border-[#2A8A24] hover:text-[#1B5C20]" href="https://tiktok.com/" rel="noopener noreferrer" target="_blank">
+<span class="inline-flex items-center gap-2">
+<svg aria-hidden="true" class="h-3.5 w-3.5 shrink-0 text-[#2A8A24]" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+</svg>
+<span>TikTok</span>
+</span>
+<span class="text-[#2A8A24]">↗</span>
+</a>
+<a aria-label="公式フェイスブック LPK Yotsu Bagumi" class="flex items-center justify-between gap-2 border border-[#DAD9D0] bg-[#FAFBF8] px-3 py-2 text-xs font-semibold text-[#141E16] transition-colors hover:border-[#2A8A24] hover:text-[#1B5C20]" href="https://facebook.com/" rel="noopener noreferrer" target="_blank">
+<span class="inline-flex items-center gap-2">
+<svg aria-hidden="true" class="h-3.5 w-3.5 shrink-0 text-[#2A8A24]" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+</svg>
+<span>フェイスブック</span>
+</span>
+<span class="text-[#2A8A24]">↗</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Consultation Form (Direct 1-Click Send to Primary WhatsApp Admin) -->
+<div class="border border-[#DAD9D0] bg-[#FAFBF8] p-6 sm:p-8 lg:col-span-7">
+<form class="space-y-5" id="consult-form" novalidate="">
+<div class="flex flex-wrap items-start justify-between gap-2">
+<div>
+<h3 class="font-display text-2xl font-medium text-[#141E16]">登録相談フォーム</h3>
+<p class="mt-1 text-sm text-[#5B665D]">以下のデータを入力すると、メッセージが公式 WhatsApp 管理者に直接送信されます。</p>
+</div>
+<span class="font-[var(--font-jp)] text-[11px] font-medium tracking-wider text-[#2A8A24]">直接送信</span>
+</div>
+<div class="hidden border border-[#C93B32]/40 bg-[#C93B32]/5 px-4 py-3 text-sm font-medium text-[#9F241D]" id="consult-error" role="alert"></div>
+<div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+<div>
+<label class="block text-xs font-bold tracking-wide text-[#141E16]" for="fullName">フルネーム</label>
+<input class="mt-2 w-full border border-[#DAD9D0] bg-white px-3.5 py-2.5 text-sm text-[#141E16] placeholder:text-[#5B665D]/60 focus:border-[#2A8A24] focus:outline-none" id="fullName" placeholder="例: ブディ・サントソ" required="" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-bold tracking-wide text-[#141E16]" for="whatsapp">WhatsApp 番号</label>
+<input class="mt-2 w-full border border-[#DAD9D0] bg-white px-3.5 py-2.5 font-mono text-sm tabular-nums text-[#141E16] placeholder:font-sans placeholder:text-[#5B665D]/60 focus:border-[#2A8A24] focus:outline-none" id="whatsapp" placeholder="08xxxxxxxxx" required="" type="tel"/>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+<div>
+<label class="block text-xs font-bold tracking-wide text-[#141E16]" for="education">最終学歴</label>
+<select class="mt-2 w-full border border-[#DAD9D0] bg-white px-3.5 py-2.5 text-sm text-[#141E16] focus:border-[#2A8A24] focus:outline-none" id="education">
+<option value="SMA / SMK Sederajat">SMA/SMK相当</option>
+<option value="Diploma (D3)">ディプロマ (D3)</option>
+<option value="Sarjana (S1)">学士号）</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-bold tracking-wide text-[#141E16]" for="programSelect">プログラムオプション</label>
+<select class="mt-2 w-full border border-[#DAD9D0] bg-white px-3.5 py-2.5 text-sm text-[#141E16] focus:border-[#2A8A24] focus:outline-none" id="programSelect">
+<option value="Ginou Jisshuu">Ginou Jisshuu</option>
+<option value="Tokutei Ginou (Mandiri)">Tokutei Ginou (独立)</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block text-xs font-bold tracking-wide text-[#141E16]" for="notes">質問/メモ (オプション)</label>
+<textarea class="mt-2 w-full border border-[#DAD9D0] bg-white px-3.5 py-2.5 text-sm text-[#141E16] placeholder:text-[#5B665D]/60 focus:border-[#2A8A24] focus:outline-none" id="notes" placeholder="例：今月の新規クラス開設のスケジュールについて聞きたいです。" rows="3"></textarea>
+</div>
+<button class="inline-flex min-h-[48px] w-full items-center justify-center gap-2.5 bg-[#1B5C20] px-6 py-3 text-sm font-bold text-white shadow-sm transition-all duration-150 hover:-translate-y-0.5 hover:bg-[#2A8A24] sm:w-auto whitespace-nowrap" type="submit">
+<svg aria-hidden="true" class="h-4 w-4 shrink-0" fill="currentColor" viewbox="0 0 24 24">
+<path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.11c-.25.7-1.44 1.34-2 1.42-.51.08-1.17.11-1.89-.12-.44-.14-1-.33-1.72-.64-3.02-1.31-4.99-4.35-5.14-4.55-.15-.2-1.22-1.63-1.22-3.1 0-1.47.77-2.19 1.04-2.49.27-.3.6-.38.8-.38h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.67 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.12.08.73-.17 1.43z"></path>
+</svg>
+<span>WhatsAppに直接送信</span>
+<span>↗</span>
+</button>
+</form>
+<div class="hidden space-y-5 py-4" id="consult-success">
+<div class="flex items-center gap-3 text-[#2A8A24]">
+<svg aria-hidden="true" class="h-6 w-6 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<circle cx="12" cy="12" r="10"></circle>
+<path d="M9 12l2 2 4-4"></path>
+</svg>
+<h3 class="font-display text-2xl font-medium text-[#141E16]">WhatsApp管理者に転送</h3>
+</div>
+<p class="text-sm leading-relaxed text-[#5B665D]">名前のデータ<strong class="text-[#141E16]" id="confirm-name"></strong>プログラム用<strong class="text-[#141E16]" id="confirm-program"></strong>する準備ができています<strong class="text-[#141E16]" id="confirm-admin"></strong>。 WhatsApp ページが自動的に開かない場合は、下のボタンをクリックしてください。</p>
+<div class="border border-[#DAD9D0] bg-white p-4 text-sm">
+<dl class="space-y-2">
+<div class="flex justify-between gap-4">
+<dt class="text-[#5B665D]">WhatsApp送信者</dt>
+<dd class="font-mono tabular-nums text-[#141E16]" id="confirm-phone"></dd>
+</div>
+<div class="flex justify-between gap-4">
+<dt class="text-[#5B665D]">教育</dt>
+<dd class="font-medium text-[#141E16]" id="confirm-edu"></dd>
+</div>
+</dl>
+</div>
+<div class="flex flex-wrap gap-3">
+<a class="inline-flex min-h-[44px] items-center gap-2 bg-[#1B5C20] px-5 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#2A8A24] whitespace-nowrap" href="https://wa.me/6282174070452?text=Halo%20Admin%20LPK%20Yotsu%20Bagumi%20Medan%2C%20saya%20ingin%20konsultasi%20program%2C%20pendaftaran%2C%20dan%20jadwal%20kelas." id="confirm-wa-link" rel="noopener noreferrer" target="_blank">
+<span>今すぐ WhatsApp を開く</span>
+<span>↗</span>
+</a>
+<button class="inline-flex min-h-[44px] items-center border border-[#DAD9D0] bg-white px-5 py-2.5 text-sm font-semibold text-[#141E16] transition-colors hover:border-[#2A8A24] whitespace-nowrap" id="consult-reset-btn" type="button">変更/新しい質問を送信</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Lokasi Kantor · Google Maps -->
+<div class="mt-16 border-t border-[#DAD9D0] pt-10">
+<div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+<div>
+<span class="text-[11px] font-semibold tracking-[0.18em] text-[#2A8A24]">オフィス所在地・アクセス</span>
+<h2 class="mt-2 font-display text-[clamp(1.5rem,2.6vw,2.1rem)] font-medium leading-snug tracking-[-0.01em] text-[#141E16]">LPK Yotsu Bagumi オフィスを見つけてください。</h2>
+</div>
+<a class="inline-flex shrink-0 items-center gap-1.5 border-b border-[#2A8A24] pb-1 text-sm font-semibold text-[#1B5C20] transition-colors hover:text-[#2A8A24]" href="https://www.google.com/maps/place/?q=place_id:ChIJz0qcVdUlMTARyLt_BkJwFs4" rel="noopener noreferrer" target="_blank">
+<span>Google マップで開く</span>
+<span aria-hidden="true">↗</span>
+</a>
+</div>
+<div class="mt-5 overflow-hidden border border-[#DAD9D0] bg-[#F7F6F0]">
+<iframe allowfullscreen="" class="h-[320px] w-full sm:h-[400px]" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=3.4922026,98.5978546(LPK+Yotsu+Bagumi+Medan)&amp;t=&amp;z=17&amp;ie=UTF8&amp;iwloc=&amp;output=embed" title="位置図 LPK Yotsu Bagumi"></iframe>
+</div>
+<p class="mt-3 text-xs leading-relaxed text-[#5B665D]">Jl. GGの利点。ジンティング セリア ドゥスン IV、バル村 / サブディストリクト、ケチ。パンクール・バトゥ、カブ。デリ セルダン、北スマトラ州 20353</p>
+</div>
+<footer class="mt-20 border-t border-[#141E16]/25 pt-8">
+<div class="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
+<a class="flex items-center gap-3" href="/ja">
+<img alt="ロゴ LPK Yotsu Bagumi" class="h-10 w-10 rounded-full border border-[#2A8A24]/30 bg-white object-cover" referrerpolicy="no-referrer" src="/uploads/cms/brand/20261204011604-7pmr80fChAXe.webp"/>
+<div>
+<span class="block font-display text-base font-medium tracking-wide text-[#141E16]">LPK Yotsu Bagumi</span>
+<span class="block font-[var(--font-jp)] text-xs text-[#1B5C20]">
+                    四つ葉組メダン
+                  </span>
+</div>
+</a>
+<nav aria-label="一番下のリンク" class="flex flex-wrap items-center gap-6 text-xs font-semibold text-[#141E16]">
+<a class="hover:text-[#1B5C20]" href="#about">私たちについて</a>
+<a class="hover:text-[#1B5C20]" href="/ja/direksi">理事と教師</a>
+<a class="hover:text-[#1B5C20]" href="#program">プログラム</a>
+<a class="hover:text-[#1B5C20]" href="/ja/galeri">ギャラリー</a>
+<a class="text-[#1B5C20] hover:underline" href="#beranda">上へ ↑</a>
+</nav>
+</div>
+<div class="mt-6 flex flex-col items-start justify-between gap-4 border-t border-[#141E16]/12 pt-5 sm:flex-row sm:items-center">
+<span class="text-[11px] font-semibold tracking-[0.16em] text-[#2B372D]">公式ソーシャルメディア・公式SNS</span>
+<div class="flex flex-wrap items-center gap-2.5">
+<a aria-label="インスタグラム LPK Yotsu Bagumi" class="inline-flex items-center gap-2 border border-[#141E16]/20 bg-white/80 px-3 py-1.5 text-xs font-semibold text-[#141E16] backdrop-blur-xs transition-colors hover:border-[#1B5C20] hover:bg-white hover:text-[#1B5C20]" href="https://instagram.com/@lpkyotsubagumiedit" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="h-3.5 w-3.5 text-[#1B5C20]" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect>
+<path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+<line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+</svg>
+<span>インスタグラム</span>
+</a>
+<a aria-label="TikTok LPK Yotsu Bagumi" class="inline-flex items-center gap-2 border border-[#141E16]/20 bg-white/80 px-3 py-1.5 text-xs font-semibold text-[#141E16] backdrop-blur-xs transition-colors hover:border-[#1B5C20] hover:bg-white hover:text-[#1B5C20]" href="https://tiktok.com/" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="h-3.5 w-3.5 text-[#1B5C20]" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+</svg>
+<span>TikTok</span>
+</a>
+<a aria-label="フェイスブック LPK Yotsu Bagumi" class="inline-flex items-center gap-2 border border-[#141E16]/20 bg-white/80 px-3 py-1.5 text-xs font-semibold text-[#141E16] backdrop-blur-xs transition-colors hover:border-[#1B5C20] hover:bg-white hover:text-[#1B5C20]" href="https://facebook.com/" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="h-3.5 w-3.5 text-[#1B5C20]" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+</svg>
+<span>フェイスブック</span>
+</a>
+</div>
+</div>
+<div class="mt-5 flex flex-col items-start justify-between gap-2 text-xs text-[#2B372D] sm:flex-row sm:items-center">
+<span>© 2026 LPK Yotsu Bagumi.無断転載を禁じます。</span>
+<span>インドネシア共和国法と人権省に正式に登録 (RI 法と人権省の政令番号 AHU-0007874.AH.01.01.2026 年)</span>
+</div>
+</footer>
+</div>
+</section>
+</main>
+<!-- Design-Matched Editorial Floating WhatsApp Concierge -->
+<div class="fixed right-4 bottom-4 z-50 sm:right-7 sm:bottom-7" id="wa-float-wrap">
+<div aria-label="WhatsApp 管理者 LPK Yotsu Bagumi" class="panel-pop hidden absolute right-0 bottom-full mb-3 w-76 border border-[#DAD9D0] bg-white p-4 shadow-[0_22px_50px_-14px_rgba(20,30,22,0.22)]" id="wa-float-popover" role="dialog">
+<div class="flex items-center justify-between border-b border-[#DAD9D0] pb-2.5">
+<div>
+<span class="block text-[10px] font-semibold tracking-[0.18em] text-[#2A8A24]">公式相談</span>
+<span class="block font-display text-base font-medium text-[#141E16]">WhatsApp管理者に連絡する</span>
+</div>
+<span class="font-[var(--font-jp)] text-xs text-[#5B665D]">相談</span>
+</div>
+<div class="mt-3 space-y-2.5">
+<a class="group flex items-center justify-between gap-3 border border-[#1B5C20]/25 bg-[#FAFBF8] px-3.5 py-2.5 transition-colors hover:border-[#1B5C20] hover:bg-[#EAF4E8]/70" href="https://wa.me/6282174070452?text=Halo%20Admin%20LPK%20Yotsu%20Bagumi%20Medan%2C%20saya%20ingin%20konsultasi%20program%2C%20pendaftaran%2C%20dan%20jadwal%20kelas." rel="noopener noreferrer" target="_blank">
+<div>
+<strong class="block text-xs font-bold text-[#141E16]">公式管理者・相談＆クラス</strong>
+<span class="block font-mono text-[11px] tabular-nums text-[#5B665D]">0821-7407-0452</span>
+</div>
+<span class="text-xs font-bold text-[#1B5C20] transition-transform group-hover:translate-x-0.5">チャット ↗</span>
+</a>
+</div>
+</div>
+<button aria-controls="wa-float-popover" aria-expanded="false" aria-label="公式WhatsAppLPK Yotsu Bagumiでご相談ください" class="inline-flex min-h-[40px] items-center gap-2 border border-[#DAD9D0] bg-white/92 px-3.5 py-2 text-[#141E16] shadow-[0_8px_22px_-8px_rgba(20,30,22,0.14)] backdrop-blur-md transition-colors duration-150 hover:border-[#2A8A24]/60 hover:text-[#1B5C20]" id="wa-float-btn" type="button">
+<svg aria-hidden="true" class="h-4 w-4 shrink-0 text-[#2A8A24]" fill="currentColor" viewbox="0 0 24 24">
+<path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.11c-.25.7-1.44 1.34-2 1.42-.51.08-1.17.11-1.89-.12-.44-.14-1-.33-1.72-.64-3.02-1.31-4.99-4.35-5.14-4.55-.15-.2-1.22-1.63-1.22-3.1 0-1.47.77-2.19 1.04-2.49.27-.3.6-.38.8-.38h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.67 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.12.08.73-.17 1.43z"></path>
+</svg>
+<span class="hidden text-xs font-medium tracking-wide sm:inline">ワッツアップ</span>
+</button>
+</div>
