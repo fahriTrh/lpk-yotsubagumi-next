@@ -43,3 +43,48 @@
  GET /direksi 200 in 137ms (next.js: 7ms, application-code: 131ms)
 ✓ Compiled in 222ms
  GET /direksi 200 in 180ms (next.js: 7ms, application-code: 173ms)
+ GET /direksi 200 in 154ms (next.js: 4ms, application-code: 150ms)
+✓ Compiled in 270ms
+ GET /direksi 200 in 278ms (next.js: 4ms, application-code: 274ms)
+ GET /direksi 200 in 160ms (next.js: 28ms, application-code: 133ms)
+✓ Compiled in 161ms
+ GET /direksi 200 in 108ms (next.js: 4ms, application-code: 104ms)
+✓ Compiled in 169ms
+ GET /direksi 200 in 117ms (next.js: 7ms, application-code: 110ms)
+✓ Compiled in 183ms
+ GET /direksi 200 in 145ms (next.js: 6ms, application-code: 138ms)
+✓ Compiled in 312ms
+ GET /direksi 200 in 134ms (next.js: 7ms, application-code: 127ms)
+✓ Compiled in 226ms
+ GET /direksi 200 in 164ms (next.js: 6ms, application-code: 159ms)
+✓ Compiled in 206ms
+ GET /direksi 200 in 139ms (next.js: 7ms, application-code: 132ms)
+✓ Compiled in 141ms
+ GET /direksi 200 in 103ms (next.js: 4ms, application-code: 98ms)
+✓ Compiled in 286ms
+ GET /direksi 200 in 110ms (next.js: 12ms, application-code: 98ms)
+ GET / 200 in 271ms (next.js: 4ms, application-code: 267ms)
+ GET /direksi 200 in 285ms (next.js: 9ms, application-code: 275ms)
+✓ Compiled in 270ms
+ GET /direksi 200 in 190ms (next.js: 11ms, application-code: 179ms)
+ GET / 200 in 335ms (next.js: 8ms, application-code: 328ms)
+ GET /ja 200 in 127ms (next.js: 6ms, application-code: 121ms)
+✓ Compiled in 191ms
+ GET /ja 200 in 128ms (next.js: 7ms, application-code: 122ms)
+✓ Compiled in 248ms
+ GET /ja 200 in 129ms (next.js: 4ms, application-code: 125ms)
+ GET /ja 200 in 198ms (next.js: 4ms, application-code: 194ms)
+ GET /ja/galeri 200 in 222ms (next.js: 12ms, application-code: 209ms)
+ GET /ja 200 in 204ms (next.js: 7ms, application-code: 197ms)
+ GET / 200 in 133ms (next.js: 4ms, application-code: 129ms)
+✓ Compiled in 215ms
+ GET / 200 in 92ms (next.js: 6ms, application-code: 85ms)
+ GET / 200 in 232ms (next.js: 6ms, application-code: 226ms)
+✓ Compiled in 144ms
+ GET / 200 in 138ms (next.js: 4ms, application-code: 134ms)
+ GET /direksi 200 in 160ms (next.js: 3ms, application-code: 157ms)
+ GET /galeri 200 in 127ms (next.js: 8ms, application-code: 119ms)
+✓ Compiled in 185ms
+ GET /galeri 200 in 96ms (next.js: 5ms, application-code: 92ms)
+✓ Compiled in 160ms
+ GET /galeri 200 in 104ms (next.js: 4ms, application-code: 100ms)
