@@ -88,3 +88,6 @@
  GET /galeri 200 in 96ms (next.js: 5ms, application-code: 92ms)
 ✓ Compiled in 160ms
  GET /galeri 200 in 104ms (next.js: 4ms, application-code: 100ms)
+ GET / 200 in 313ms (next.js: 9ms, application-code: 304ms)
+ GET / 200 in 266ms (next.js: 7ms, application-code: 259ms)
+ GET / 200 in 303ms (next.js: 5ms, application-code: 297ms)
