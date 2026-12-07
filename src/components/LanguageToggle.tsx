@@ -2,6 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
+import { useSyncExternalStore } from "react";
 
 export default function LanguageToggle() {
   const pathname = usePathname() || "/";
@@ -11,9 +12,20 @@ export default function LanguageToggle() {
     document.documentElement.lang = isJa ? "ja" : "id";
   }, [isJa]);
 
+  const ready = useSyncExternalStore(
+    (callback) => {
+      window.addEventListener("lpk:loaded", callback);
+      return () => window.removeEventListener("lpk:loaded", callback);
+    },
+    () => (window as unknown as { __lpkLoaded?: boolean }).__lpkLoaded === true,
+    () => false
+  );
+
   const toggleHref = isJa
     ? pathname.replace(/^\/ja/, "") || "/"
     : `/ja${pathname === "/" ? "" : pathname}`;
+
+  if (!ready) return null;
 
   return (
     <a

@@ -23,7 +23,11 @@ export default function LoadingScreen() {
       if (minTimer) clearTimeout(minTimer);
       document.body.style.overflow = prevOverflow;
       setFading(true);
-      setTimeout(() => setVisible(false), 420);
+      setTimeout(() => {
+        setVisible(false);
+        (window as unknown as { __lpkLoaded?: boolean }).__lpkLoaded = true;
+        window.dispatchEvent(new Event("lpk:loaded"));
+      }, 420);
     };
 
     const startHide = () => {
